@@ -73667,8 +73667,8 @@
     "originId": "saramin:55657622",
     "originUrl": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55657622",
     "originEvidence": "공개 제휴 원문 링크",
-    "originSourceCheckedAt": "2026-11-27T21:29:15.932Z",
-    "checkedAt": "2026-11-27T21:29:17.560Z"
+    "originSourceCheckedAt": "2026-11-29T07:44:17.473Z",
+    "checkedAt": "2026-11-29T07:44:18.758Z"
   },
   "work24:CSI:55658193": {
     "sites": [
@@ -76166,7 +76166,7 @@
         "lat": 36.5003253257,
         "lng": 126.61362605030001,
         "source": "사람인 근무지",
-        "confirmedAt": "2026-11-27T21:29:15.280Z"
+        "confirmedAt": "2026-11-29T07:44:16.369Z"
       }
     ],
     "address": "(32288) 충남 홍성군 광천읍 홍남로 578-46",
@@ -76180,8 +76180,8 @@
     "originId": "saramin:55689127",
     "originUrl": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55689127",
     "originEvidence": "공개 제휴 원문 링크",
-    "originSourceCheckedAt": "2026-11-27T21:29:12.336Z",
-    "checkedAt": "2026-11-27T21:29:15.304Z"
+    "originSourceCheckedAt": "2026-11-29T07:44:10.320Z",
+    "checkedAt": "2026-11-29T07:44:16.381Z"
   },
   "work24:CJK:52009135": {
     "sites": [],
@@ -76662,7 +76662,7 @@
     "employment": "CONTRACTOR",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-11-27T21:29:57.107Z"
+    "checkedAt": "2026-11-29T07:44:55.072Z"
   },
   "jobkorea:ALBAMON:120510975": {
     "sites": [],
@@ -76684,7 +76684,7 @@
         "lat": 36.64838409423828,
         "lng": 126.67501068115234,
         "source": "잡코리아 제휴 알바몬 근무지",
-        "confirmedAt": "2026-11-27T21:30:03.868Z"
+        "confirmedAt": "2026-11-29T07:44:58.258Z"
       }
     ],
     "address": "충남 홍성군 청사로 42 (신경리, 내포씨에스빌딩) 2층 미래인재학원",
@@ -76696,7 +76696,7 @@
     "employment": "계약직, 정규직",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-11-27T21:30:03.881Z"
+    "checkedAt": "2026-11-29T07:44:58.266Z"
   },
   "jobkorea:WN:5761450": {
     "sites": [
@@ -76705,7 +76705,7 @@
         "lat": 36.6235551386516,
         "lng": 126.654175339072,
         "source": "고용24 근무예정지",
-        "confirmedAt": "2026-11-27T08:49:53.018Z"
+        "confirmedAt": "2026-11-28T20:22:04.854Z"
       }
     ],
     "address": "충청남도 홍성군 홍북읍 도청대로93번길 104-174, 용봉산한돈",
@@ -76716,11 +76716,11 @@
     "employment": "기간의 정함이 없는 근로계약",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-11-27T21:30:08.188Z",
+    "checkedAt": "2026-11-29T07:45:02.633Z",
     "originId": "work24:VALIDATION:K172222611270017",
     "originUrl": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=K172222611270017&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet",
     "originEvidence": "공개 제휴 원문 링크",
-    "originSourceCheckedAt": "2026-11-27T21:30:08.188Z"
+    "originSourceCheckedAt": "2026-11-29T07:45:02.633Z"
   },
   "jobkorea:50448030": {
     "sites": [],
