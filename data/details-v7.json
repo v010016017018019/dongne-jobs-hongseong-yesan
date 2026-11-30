@@ -64608,7 +64608,7 @@
     "employment": "CONTRACTOR",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-11-28T08:25:51.516Z"
+    "checkedAt": "2026-11-30T08:46:15.687Z"
   },
   "jobkorea:50366761": {
     "sites": [],
@@ -73667,8 +73667,8 @@
     "originId": "saramin:55657622",
     "originUrl": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55657622",
     "originEvidence": "공개 제휴 원문 링크",
-    "originSourceCheckedAt": "2026-11-29T07:44:17.473Z",
-    "checkedAt": "2026-11-29T07:44:18.758Z"
+    "originSourceCheckedAt": "2026-11-30T08:44:43.714Z",
+    "checkedAt": "2026-11-30T08:44:45.280Z"
   },
   "work24:CSI:55658193": {
     "sites": [
@@ -76166,7 +76166,7 @@
         "lat": 36.5003253257,
         "lng": 126.61362605030001,
         "source": "사람인 근무지",
-        "confirmedAt": "2026-11-29T07:44:16.369Z"
+        "confirmedAt": "2026-11-30T08:44:43.050Z"
       }
     ],
     "address": "(32288) 충남 홍성군 광천읍 홍남로 578-46",
@@ -76180,8 +76180,8 @@
     "originId": "saramin:55689127",
     "originUrl": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55689127",
     "originEvidence": "공개 제휴 원문 링크",
-    "originSourceCheckedAt": "2026-11-29T07:44:10.320Z",
-    "checkedAt": "2026-11-29T07:44:16.381Z"
+    "originSourceCheckedAt": "2026-11-30T08:44:40.326Z",
+    "checkedAt": "2026-11-30T08:44:43.072Z"
   },
   "work24:CJK:52009135": {
     "sites": [],
@@ -76662,7 +76662,7 @@
     "employment": "CONTRACTOR",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-11-29T07:44:55.072Z"
+    "checkedAt": "2026-11-30T08:45:40.857Z"
   },
   "jobkorea:ALBAMON:120510975": {
     "sites": [],
@@ -76684,7 +76684,7 @@
         "lat": 36.64838409423828,
         "lng": 126.67501068115234,
         "source": "잡코리아 제휴 알바몬 근무지",
-        "confirmedAt": "2026-11-29T07:44:58.258Z"
+        "confirmedAt": "2026-11-30T08:45:43.884Z"
       }
     ],
     "address": "충남 홍성군 청사로 42 (신경리, 내포씨에스빌딩) 2층 미래인재학원",
@@ -76696,7 +76696,7 @@
     "employment": "계약직, 정규직",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-11-29T07:44:58.266Z"
+    "checkedAt": "2026-11-30T08:45:43.889Z"
   },
   "jobkorea:WN:5761450": {
     "sites": [
@@ -76705,7 +76705,7 @@
         "lat": 36.6235551386516,
         "lng": 126.654175339072,
         "source": "고용24 근무예정지",
-        "confirmedAt": "2026-11-28T20:22:04.854Z"
+        "confirmedAt": "2026-11-29T20:43:35.389Z"
       }
     ],
     "address": "충청남도 홍성군 홍북읍 도청대로93번길 104-174, 용봉산한돈",
@@ -76716,11 +76716,11 @@
     "employment": "기간의 정함이 없는 근로계약",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-11-29T07:45:02.633Z",
+    "checkedAt": "2026-11-30T08:45:51.020Z",
     "originId": "work24:VALIDATION:K172222611270017",
     "originUrl": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=K172222611270017&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet",
     "originEvidence": "공개 제휴 원문 링크",
-    "originSourceCheckedAt": "2026-11-29T07:45:02.633Z"
+    "originSourceCheckedAt": "2026-11-30T08:45:51.019Z"
   },
   "jobkorea:50448030": {
     "sites": [],
@@ -76826,5 +76826,442 @@
       }
     ],
     "checkedAt": "2026-11-29T21:04:14.266Z"
+  },
+  "work24:VALIDATION:K172222611300014": {
+    "sites": [
+      {
+        "address": "충청남도 홍성군 광천읍 홍남동로126번길 64 -, 산들푸드",
+        "lat": 36.511169057260695,
+        "lng": 126.65529722467402,
+        "source": "고용24 근무예정지",
+        "confirmedAt": "2026-11-30T08:44:36.887Z"
+      }
+    ],
+    "address": "충청남도 홍성군 광천읍 홍남동로126번길 64 -, 산들푸드",
+    "closed": false,
+    "locationNote": "",
+    "factsVersion": 5,
+    "salary": "시급 12,000원 ~ 12,000원 이하",
+    "employment": "기간의 정함이 없는 근로계약",
+    "education": "학력무관",
+    "conditions": [],
+    "checkedAt": "2026-11-30T08:44:36.944Z"
+  },
+  "work24:VALIDATION:K172222611300009": {
+    "sites": [
+      {
+        "address": "충청남도 홍성군 구항면 충서로966번길 41-66",
+        "lat": 36.56673566446511,
+        "lng": 126.65338528320001,
+        "source": "고용24 근무예정지",
+        "confirmedAt": "2026-11-30T08:44:38.106Z"
+      }
+    ],
+    "address": "충청남도 홍성군 구항면 충서로966번길 41-66",
+    "closed": false,
+    "locationNote": "",
+    "factsVersion": 5,
+    "salary": "연봉 3,000만원 이상",
+    "employment": "기간의 정함이 없는 근로계약",
+    "education": "학력무관",
+    "conditions": [],
+    "checkedAt": "2026-11-30T08:44:38.157Z"
+  },
+  "work24:VALIDATION:K172222611300001": {
+    "sites": [],
+    "address": "충청남도 홍성군 홍북읍 홍북로453번길 50, 내포현대서비스",
+    "closed": false,
+    "locationNote": "공개 상세공고에서 이 지역의 정확한 근무예정지 좌표를 확인하지 못했습니다.",
+    "factsVersion": 5,
+    "salary": "월급 250만원 ~ 270만원 이하 (기본급 기준 상여금 별도 : 10%)",
+    "employment": "기간의 정함이 없는 근로계약",
+    "education": "학력무관",
+    "conditions": [],
+    "checkedAt": "2026-11-30T08:44:39.314Z"
+  },
+  "work24:VALIDATION:K172112611300044": {
+    "sites": [],
+    "address": "충청남도 예산군 삽교읍 역리2길 23-12",
+    "closed": false,
+    "locationNote": "공개 상세공고에서 이 지역의 정확한 근무예정지 좌표를 확인하지 못했습니다.",
+    "factsVersion": 5,
+    "salary": "월급 240만원 ~ 300만원 이하",
+    "employment": "기간의 정함이 없는 근로계약",
+    "education": "학력무관",
+    "conditions": [],
+    "checkedAt": "2026-11-30T08:44:45.934Z"
+  },
+  "work24:VALIDATION:K172112611300037": {
+    "sites": [
+      {
+        "address": "충청남도 예산군 고덕면 예당산단4길 19, 대달산업(주)",
+        "lat": 36.767970669408506,
+        "lng": 126.721132291507,
+        "source": "고용24 근무예정지",
+        "confirmedAt": "2026-11-30T08:44:47.102Z"
+      }
+    ],
+    "address": "충청남도 예산군 고덕면 예당산단4길 19, 대달산업(주)",
+    "closed": false,
+    "locationNote": "",
+    "factsVersion": 5,
+    "salary": "연봉 5,000만원 이상",
+    "employment": "기간의 정함이 없는 근로계약",
+    "education": "대졸(2~3년)~석사",
+    "conditions": [],
+    "checkedAt": "2026-11-30T08:44:47.146Z"
+  },
+  "work24:VALIDATION:K172112611300030": {
+    "sites": [],
+    "address": "충청남도 예산군 삽교읍 산단3길 78, 오성화학공업(주)",
+    "closed": false,
+    "locationNote": "공개 상세공고에서 이 지역의 정확한 근무예정지 좌표를 확인하지 못했습니다.",
+    "factsVersion": 5,
+    "salary": "연봉 3,000만원 이상 협의가능",
+    "employment": "기간의 정함이 없는 근로계약",
+    "education": "고졸~대졸(4년)",
+    "conditions": [],
+    "checkedAt": "2026-11-30T08:44:48.386Z"
+  },
+  "jobkorea:50451284": {
+    "sites": [],
+    "address": "충남 천안시 동남구 충절로 11 (신부동, 한화생명보험(주)) 한화생명금융서비스",
+    "closed": false,
+    "locationNote": "공개 상세공고에서 이 지역의 정확한 근무지 좌표를 확인하지 못했습니다.",
+    "title": "[한화생명금융서비스 소속] 지점 보험총무 경력 채용(충남 천안)",
+    "company": "㈜우송에이치알컨설팅",
+    "expiresAt": "2027-01-29T14:59:59.000Z",
+    "experience": "경력",
+    "factsVersion": 5,
+    "salary": "연봉 4,285~4,285만원",
+    "employment": "CONTRACTOR",
+    "education": "고졸 이상",
+    "conditions": [],
+    "checkedAt": "2026-11-30T08:45:19.820Z"
+  },
+  "jobkorea:50456877": {
+    "sites": [
+      {
+        "address": "충남 홍성군 구항면 충서로966번길 41-57 (청광리)",
+        "lat": 36.5661,
+        "lng": 126.6525,
+        "source": "잡코리아 근무지",
+        "confirmedAt": "2026-11-30T08:45:23.382Z"
+      }
+    ],
+    "address": "충남 홍성군 구항면 충서로966번길 41-57 (청광리)",
+    "closed": false,
+    "locationNote": "",
+    "title": "포장 적재 등 수당 100만 이상 및 파트수당 지급",
+    "company": "㈜케이에이치에스",
+    "expiresAt": "2027-01-29T14:59:59.000Z",
+    "experience": "경력무관",
+    "factsVersion": 5,
+    "salary": "월급 360~400만원",
+    "employment": "FULL_TIME · CONTRACTOR",
+    "education": "학력무관",
+    "conditions": [],
+    "checkedAt": "2026-11-30T08:45:23.394Z"
+  },
+  "jobkorea:50452564": {
+    "sites": [
+      {
+        "address": "충남 홍성군 구항면 청광리 26-8",
+        "lat": 36.55843,
+        "lng": 126.6412,
+        "source": "잡코리아 근무지",
+        "confirmedAt": "2026-11-30T08:45:26.879Z"
+      }
+    ],
+    "address": "충남 홍성군 구항면 청광리 26-8",
+    "closed": false,
+    "locationNote": "",
+    "title": "생산팀 사원모집 상여금 성과급 수당 별도 지급",
+    "company": "㈜에스제이와이",
+    "expiresAt": "2026-12-30T14:59:59.000Z",
+    "experience": "경력무관",
+    "factsVersion": 5,
+    "salary": "연봉 5,000~5,500만원",
+    "employment": "FULL_TIME",
+    "education": "학력무관",
+    "conditions": [],
+    "checkedAt": "2026-11-30T08:45:26.890Z"
+  },
+  "jobkorea:50451544": {
+    "sites": [
+      {
+        "address": "충남 홍성군 구항면 충서로966번길 41-41 (청광리)",
+        "lat": 36.56532,
+        "lng": 126.6522,
+        "source": "잡코리아 근무지",
+        "confirmedAt": "2026-11-30T08:45:30.328Z"
+      }
+    ],
+    "address": "충남 홍성군 구항면 충서로966번길 41-41 (청광리)",
+    "closed": false,
+    "locationNote": "",
+    "title": "[홍성] 주간고정 생산직 사원 모집 상여금 400프로 및 각종 수당 지급",
+    "company": "㈜에스제이와이",
+    "expiresAt": "2026-12-30T14:59:59.000Z",
+    "experience": "경력무관",
+    "factsVersion": 5,
+    "salary": "월급 300~420만원",
+    "employment": "FULL_TIME · CONTRACTOR",
+    "education": "고졸 이상",
+    "conditions": [
+      {
+        "id": "day",
+        "label": "주간 근무",
+        "evidence": "주간고정 생산직 사원 모집 상여금 400프로 및 각",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50451544"
+      }
+    ],
+    "checkedAt": "2026-11-30T08:45:30.333Z"
+  },
+  "jobkorea:50450660": {
+    "sites": [
+      {
+        "address": "충청남도 홍성군 구항면 충서로966번길 41-41 ㈜대성산업",
+        "lat": 36.56532,
+        "lng": 126.6522,
+        "source": "잡코리아 근무지",
+        "confirmedAt": "2026-11-30T08:45:34.008Z"
+      }
+    ],
+    "address": "충청남도 홍성군 구항면 충서로966번길 41-41 ㈜대성산업",
+    "closed": false,
+    "locationNote": "",
+    "title": "(상여400프로)국내1위 타일 제조업 2교대 생산직 사원모집",
+    "company": "(주)대성산업",
+    "expiresAt": "2026-12-30T14:59:59.000Z",
+    "experience": "신입",
+    "factsVersion": 5,
+    "salary": "회사 내규에 따름",
+    "employment": "FULL_TIME",
+    "education": "고졸 이상",
+    "conditions": [
+      {
+        "id": "shift",
+        "label": "교대 근무",
+        "evidence": "2교대 생산직 사원모집",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50450660"
+      }
+    ],
+    "checkedAt": "2026-11-30T08:45:34.019Z"
+  },
+  "jobkorea:50450654": {
+    "sites": [
+      {
+        "address": "충청남도 홍성군 구항면 충서로966번길 41-41 ㈜대성산업",
+        "lat": 36.56532,
+        "lng": 126.6522,
+        "source": "잡코리아 근무지",
+        "confirmedAt": "2026-11-30T08:45:37.173Z"
+      }
+    ],
+    "address": "충청남도 홍성군 구항면 충서로966번길 41-41 ㈜대성산업",
+    "closed": false,
+    "locationNote": "",
+    "title": "(상여400프로)PVC ART TILE 제조업 2교대 대규모 채용",
+    "company": "(주)대성산업",
+    "expiresAt": "2026-12-30T14:59:59.000Z",
+    "experience": "신입",
+    "factsVersion": 5,
+    "salary": "회사 내규에 따름",
+    "employment": "FULL_TIME",
+    "education": "고졸 이상",
+    "conditions": [
+      {
+        "id": "shift",
+        "label": "교대 근무",
+        "evidence": "2교대 대규모 채용",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50450654"
+      }
+    ],
+    "checkedAt": "2026-11-30T08:45:37.178Z"
+  },
+  "jobkorea:WN:5763688": {
+    "sites": [
+      {
+        "address": "충청남도 홍성군 구항면 충서로966번길 41-66",
+        "lat": 36.56673566446511,
+        "lng": 126.65338528320001,
+        "source": "고용24 근무예정지",
+        "confirmedAt": "2026-11-30T08:44:38.106Z"
+      }
+    ],
+    "address": "충청남도 홍성군 구항면 충서로966번길 41-66",
+    "closed": false,
+    "locationNote": "",
+    "factsVersion": 5,
+    "salary": "연봉 3,000만원 이상",
+    "employment": "기간의 정함이 없는 근로계약",
+    "education": "학력무관",
+    "conditions": [],
+    "checkedAt": "2026-11-30T08:45:48.235Z",
+    "originId": "work24:VALIDATION:K172222611300009",
+    "originUrl": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=K172222611300009&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet",
+    "originEvidence": "공개 제휴 원문 링크",
+    "originSourceCheckedAt": "2026-11-30T08:45:48.235Z"
+  },
+  "jobkorea:50455192": {
+    "sites": [],
+    "address": "충남 서산시 대산읍 평신2로 182 (대죽리) HD현대오일뱅크",
+    "closed": false,
+    "locationNote": "공개 상세공고에서 이 지역의 정확한 근무지 좌표를 확인하지 못했습니다.",
+    "title": "[충남 서산/연4,454] 대기업 HD현대오일뱅크 공용 의전기사 채용",
+    "company": "동호에이치알㈜",
+    "expiresAt": "2026-12-04T02:00:00.000Z",
+    "experience": "경력무관",
+    "factsVersion": 5,
+    "salary": "연봉 4,454~4,454만원",
+    "employment": "CONTRACTOR · TEMPORARY",
+    "education": "고졸 이상",
+    "conditions": [],
+    "checkedAt": "2026-11-30T08:45:54.437Z"
+  },
+  "jobkorea:50454554": {
+    "sites": [
+      {
+        "address": "충남 예산군 덕산면 온천단지3로 45-7 (사동리, 스플라스리솜) 스플라스 리솜",
+        "lat": 36.694,
+        "lng": 126.6565,
+        "source": "잡코리아 근무지",
+        "confirmedAt": "2026-11-30T08:45:58.286Z"
+      }
+    ],
+    "address": "충남 예산군 덕산면 온천단지3로 45-7 (사동리, 스플라스리솜) 스플라스 리솜",
+    "closed": false,
+    "locationNote": "",
+    "title": "[호반호텔앤리조트] 스플라스 리솜 워터파크 안전요원 신입/경력 채용",
+    "company": "㈜호반호텔앤리조트",
+    "expiresAt": "2027-01-29T14:59:59.000Z",
+    "experience": "경력무관",
+    "factsVersion": 5,
+    "salary": "회사 내규에 따름(면접 후 결정)",
+    "employment": "FULL_TIME · CONTRACTOR",
+    "education": "학력무관",
+    "conditions": [],
+    "checkedAt": "2026-11-30T08:45:58.295Z"
+  },
+  "jobkorea:50454522": {
+    "sites": [
+      {
+        "address": "충남 예산군 덕산면 온천단지3로 45-7 (사동리, 스플라스리솜) 스플라스 리솜",
+        "lat": 36.694,
+        "lng": 126.6565,
+        "source": "잡코리아 근무지",
+        "confirmedAt": "2026-11-30T08:46:01.773Z"
+      }
+    ],
+    "address": "충남 예산군 덕산면 온천단지3로 45-7 (사동리, 스플라스리솜) 스플라스 리솜",
+    "closed": false,
+    "locationNote": "",
+    "title": "[호반호텔앤리조트] 스플라스 리솜 조리사, 찬조리 신입 및 경력사원 채용",
+    "company": "㈜호반호텔앤리조트",
+    "expiresAt": "2027-01-29T14:59:59.000Z",
+    "experience": "경력무관",
+    "factsVersion": 5,
+    "salary": "회사 내규에 따름(면접 후 결정)",
+    "employment": "FULL_TIME · CONTRACTOR",
+    "education": "학력무관",
+    "conditions": [],
+    "checkedAt": "2026-11-30T08:46:01.794Z"
+  },
+  "jobkorea:50454484": {
+    "sites": [
+      {
+        "address": "충남 예산군 덕산면 온천단지3로 45-7 (사동리, 스플라스리솜) 스플라스 리솜",
+        "lat": 36.694,
+        "lng": 126.6565,
+        "source": "잡코리아 근무지",
+        "confirmedAt": "2026-11-30T08:46:04.901Z"
+      }
+    ],
+    "address": "충남 예산군 덕산면 온천단지3로 45-7 (사동리, 스플라스리솜) 스플라스 리솜",
+    "closed": false,
+    "locationNote": "",
+    "title": "[호반호텔앤리조트] 스플라스 리솜 객실팀 신입/경력 채용",
+    "company": "㈜호반호텔앤리조트",
+    "expiresAt": "2027-01-29T14:59:59.000Z",
+    "experience": "경력무관",
+    "factsVersion": 5,
+    "salary": "회사 내규에 따름(면접 후 결정)",
+    "employment": "FULL_TIME · CONTRACTOR",
+    "education": "학력무관",
+    "conditions": [],
+    "checkedAt": "2026-11-30T08:46:04.909Z"
+  },
+  "jobkorea:50450398": {
+    "sites": [],
+    "address": "충남 천안시 동남구 청수9로 47 (청당동) 엠피스비즈니스센터 5층 AIA프리미어파트너스 Aone본부",
+    "closed": false,
+    "locationNote": "공개 상세공고에서 이 지역의 정확한 근무지 좌표를 확인하지 못했습니다.",
+    "title": "[천안시-직전연봉 60프로/리쿨비 900만] 지점장,사업단장,본부장 채용",
+    "company": "에이아이프리미어파트너스㈜",
+    "expiresAt": "2026-12-30T14:59:59.000Z",
+    "experience": "경력무관",
+    "factsVersion": 5,
+    "salary": "회사 내규에 따름",
+    "employment": "CONTRACTOR",
+    "education": "학력무관",
+    "conditions": [],
+    "checkedAt": "2026-11-30T08:46:09.021Z"
+  },
+  "jobkorea:50450033": {
+    "sites": [],
+    "address": "충남 천안시 서북구 입장면 기로리 40-4 한국생산기술연구원",
+    "closed": false,
+    "locationNote": "공개 상세공고에서 이 지역의 정확한 근무지 좌표를 확인하지 못했습니다.",
+    "title": "한국생산기술연구원 보안 상주 엔지니어 채용",
+    "company": "㈜솔리드이엔지",
+    "expiresAt": "2026-12-29T14:59:59.000Z",
+    "experience": "경력",
+    "factsVersion": 5,
+    "salary": "회사 내규에 따름(면접 후 결정)",
+    "employment": "FULL_TIME · CONTRACTOR",
+    "education": "초대졸 이상",
+    "conditions": [],
+    "checkedAt": "2026-11-30T08:46:12.698Z"
+  },
+  "jobkorea:WN:5763536": {
+    "sites": [],
+    "address": "충청남도 예산군 삽교읍 산단3길 78, 오성화학공업(주)",
+    "closed": false,
+    "locationNote": "공개 상세공고에서 이 지역의 정확한 근무예정지 좌표를 확인하지 못했습니다.",
+    "factsVersion": 5,
+    "salary": "연봉 3,000만원 이상 협의가능",
+    "employment": "기간의 정함이 없는 근로계약",
+    "education": "고졸~대졸(4년)",
+    "conditions": [],
+    "checkedAt": "2026-11-30T08:46:18.877Z",
+    "originId": "work24:VALIDATION:K172112611300030",
+    "originUrl": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=K172112611300030&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet",
+    "originEvidence": "공개 제휴 원문 링크",
+    "originSourceCheckedAt": "2026-11-30T08:46:18.876Z"
+  },
+  "jobkorea:WN:5763554": {
+    "sites": [
+      {
+        "address": "충청남도 예산군 고덕면 예당산단4길 19, 대달산업(주)",
+        "lat": 36.767970669408506,
+        "lng": 126.721132291507,
+        "source": "고용24 근무예정지",
+        "confirmedAt": "2026-11-30T08:44:47.102Z"
+      }
+    ],
+    "address": "충청남도 예산군 고덕면 예당산단4길 19, 대달산업(주)",
+    "closed": false,
+    "locationNote": "",
+    "factsVersion": 5,
+    "salary": "연봉 5,000만원 이상",
+    "employment": "기간의 정함이 없는 근로계약",
+    "education": "대졸(2~3년)~석사",
+    "conditions": [],
+    "checkedAt": "2026-11-30T08:46:22.334Z",
+    "originId": "work24:VALIDATION:K172112611300037",
+    "originUrl": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=K172112611300037&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet",
+    "originEvidence": "공개 제휴 원문 링크",
+    "originSourceCheckedAt": "2026-11-30T08:46:22.334Z"
   }
 }
