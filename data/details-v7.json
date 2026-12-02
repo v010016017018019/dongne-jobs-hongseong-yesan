@@ -79731,5 +79731,526 @@
     "originUrl": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=K172112612020036&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet",
     "originEvidence": "공개 제휴 원문 링크",
     "originSourceCheckedAt": "2026-12-02T04:25:33.253Z"
+  },
+  "work24:VALIDATION:K172222612020029": {
+    "sites": [
+      {
+        "address": "충청남도 홍성군 홍북읍 청사로150번길 20, 215호 (광명헤세드)",
+        "lat": 36.65703945146019,
+        "lng": 126.68075410632498,
+        "source": "고용24 근무예정지",
+        "confirmedAt": "2026-12-02T06:53:25.131Z"
+      }
+    ],
+    "address": "충청남도 홍성군 홍북읍 청사로150번길 20, 215호 (광명헤세드)",
+    "closed": false,
+    "locationNote": "",
+    "factsVersion": 5,
+    "salary": "월급 350만원 이상",
+    "employment": "기간의 정함이 없는 근로계약",
+    "education": "학력무관",
+    "conditions": [],
+    "checkedAt": "2026-12-02T06:53:25.206Z"
+  },
+  "work24:VALIDATION:K172222612020026": {
+    "sites": [
+      {
+        "address": "충청남도 홍성군 갈산면 산단로388번길 100, 산단로 500 벽산2공장",
+        "lat": 36.629757360101,
+        "lng": 126.53430644862601,
+        "source": "고용24 근무예정지",
+        "confirmedAt": "2026-12-02T06:53:26.342Z"
+      }
+    ],
+    "address": "충청남도 홍성군 갈산면 산단로388번길 100, 산단로 500 벽산2공장",
+    "closed": false,
+    "locationNote": "",
+    "factsVersion": 5,
+    "salary": "연봉 5,000만원 이상",
+    "employment": "기간의 정함이 없는 근로계약",
+    "education": "학력무관",
+    "conditions": [
+      {
+        "id": "shift",
+        "label": "교대 근무",
+        "evidence": "2교대",
+        "url": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=K172222612020026&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet"
+      }
+    ],
+    "checkedAt": "2026-12-02T06:53:26.408Z"
+  },
+  "work24:VALIDATION:K172222612020025": {
+    "sites": [
+      {
+        "address": "충청남도 홍성군 홍북읍 의향로 273 (세움펠리피아)",
+        "lat": 36.6585427182354,
+        "lng": 126.68129292581,
+        "source": "고용24 근무예정지",
+        "confirmedAt": "2026-12-02T06:53:27.512Z"
+      }
+    ],
+    "address": "충청남도 홍성군 홍북읍 의향로 273 (세움펠리피아)",
+    "closed": false,
+    "locationNote": "",
+    "factsVersion": 5,
+    "salary": "연봉 6,000만원 이상",
+    "employment": "기간의 정함이 없는 근로계약",
+    "education": "학력무관",
+    "conditions": [],
+    "checkedAt": "2026-12-02T06:53:27.568Z"
+  },
+  "work24:VALIDATION:K172222612020024": {
+    "sites": [],
+    "address": "충청남도 홍성군 문화로72번길 41, 홍성대우아파트 (대우아파트)",
+    "closed": false,
+    "locationNote": "공개 상세공고에서 이 지역의 정확한 근무예정지 좌표를 확인하지 못했습니다.",
+    "factsVersion": 5,
+    "salary": "월급 268만원 이상",
+    "employment": "기간의 정함이 있는 근로계약 · 12개월",
+    "education": "학력무관",
+    "conditions": [],
+    "checkedAt": "2026-12-02T06:53:28.773Z"
+  },
+  "work24:VALIDATION:K172222612020023": {
+    "sites": [],
+    "address": "충청남도 홍성군 문화로80번길 32-14, 경성큰마을아파트 (경성큰마을아파트)",
+    "closed": false,
+    "locationNote": "공개 상세공고에서 이 지역의 정확한 근무예정지 좌표를 확인하지 못했습니다.",
+    "factsVersion": 5,
+    "salary": "월급 167만원 이상",
+    "employment": "기간의 정함이 있는 근로계약 · 12개월",
+    "education": "학력무관",
+    "conditions": [],
+    "checkedAt": "2026-12-02T06:53:30.025Z"
+  },
+  "work24:VALIDATION:K172222612020022": {
+    "sites": [],
+    "address": "충청남도 홍성군 홍성읍 충절로953번길 20, 신동아파밀리에아파트 (신동아파밀리에아파트)",
+    "closed": false,
+    "locationNote": "공개 상세공고에서 이 지역의 정확한 근무예정지 좌표를 확인하지 못했습니다.",
+    "factsVersion": 5,
+    "salary": "월급 181만원 이상",
+    "employment": "기간의 정함이 있는 근로계약 · 12개월",
+    "education": "학력무관",
+    "conditions": [],
+    "checkedAt": "2026-12-02T06:53:31.174Z"
+  },
+  "work24:VALIDATION:K172222612020020": {
+    "sites": [],
+    "address": "충청남도 홍성군 홍북읍 신대로 86, 203동 323호 (내포신도시 반도유보라 마크에디션)",
+    "closed": false,
+    "locationNote": "공개 상세공고에서 이 지역의 정확한 근무예정지 좌표를 확인하지 못했습니다.",
+    "factsVersion": 5,
+    "salary": "시급 10,500원 이상 협의가능",
+    "employment": "기간의 정함이 없는 근로계약(시간(선택)제)",
+    "education": "학력무관",
+    "conditions": [],
+    "checkedAt": "2026-12-02T06:53:32.375Z"
+  },
+  "work24:VALIDATION:K172222612020016": {
+    "sites": [
+      {
+        "address": "충청남도 홍성군 홍북읍 충서로 2524, 제일산업(주)",
+        "lat": 36.6431931300263,
+        "lng": 126.75030991989202,
+        "source": "고용24 근무예정지",
+        "confirmedAt": "2026-12-02T06:53:33.554Z"
+      }
+    ],
+    "address": "충청남도 홍성군 홍북읍 충서로 2524, 제일산업(주)",
+    "closed": false,
+    "locationNote": "",
+    "factsVersion": 5,
+    "salary": "연봉 3,250만원 이상",
+    "employment": "기간의 정함이 없는 근로계약",
+    "education": "학력무관",
+    "conditions": [],
+    "checkedAt": "2026-12-02T06:53:33.608Z"
+  },
+  "work24:VALIDATION:K172222612020015": {
+    "sites": [],
+    "address": "충청남도 홍성군 갈산면 내포로 1607-24",
+    "closed": false,
+    "locationNote": "공개 상세공고에서 이 지역의 정확한 근무예정지 좌표를 확인하지 못했습니다.",
+    "factsVersion": 5,
+    "salary": "연봉 3,300만원 이상",
+    "employment": "기간의 정함이 있는 근로계약 · 3개월 (계약기간 만료 후 상용직 전환 검토)",
+    "education": "학력무관",
+    "conditions": [],
+    "checkedAt": "2026-12-02T06:53:34.787Z"
+  },
+  "work24:VALIDATION:K172112612020066": {
+    "sites": [
+      {
+        "address": "충청남도 예산군 오가면 황금뜰로 1407-16, 신원리 557-91",
+        "lat": 36.70246998267321,
+        "lng": 126.82008694930701,
+        "source": "고용24 근무예정지",
+        "confirmedAt": "2026-12-02T06:53:39.010Z"
+      }
+    ],
+    "address": "충청남도 예산군 오가면 황금뜰로 1407-16, 신원리 557-91",
+    "closed": false,
+    "locationNote": "",
+    "factsVersion": 5,
+    "salary": "시급 11,000원 ~ 15,000원 이하 협의가능",
+    "employment": "기간의 정함이 있는 근로계약 · 12개월",
+    "education": "대졸(2~3년)~대졸(4년)",
+    "conditions": [],
+    "checkedAt": "2026-12-02T06:53:39.074Z"
+  },
+  "work24:VALIDATION:K172112612020063": {
+    "sites": [],
+    "address": "충청남도 예산군 신암면 예당평야로 92-104, 대정팜",
+    "closed": false,
+    "locationNote": "공개 상세공고에서 이 지역의 정확한 근무예정지 좌표를 확인하지 못했습니다.",
+    "factsVersion": 5,
+    "salary": "시급 10,500원 이상",
+    "employment": "기간의 정함이 없는 근로계약",
+    "education": "학력무관",
+    "conditions": [],
+    "checkedAt": "2026-12-02T06:53:39.721Z"
+  },
+  "work24:VALIDATION:KJNL002612020001": {
+    "sites": [],
+    "address": "충청남도 예산군 예산읍 벚꽃로 275, 우리들 노인복지센터",
+    "closed": false,
+    "locationNote": "공개 상세공고에서 이 지역의 정확한 근무예정지 좌표를 확인하지 못했습니다.",
+    "factsVersion": 5,
+    "salary": "월급 255만원 ~ 255만원 이하",
+    "employment": "기간의 정함이 없는 근로계약",
+    "education": "학력무관",
+    "conditions": [],
+    "checkedAt": "2026-12-02T06:53:40.883Z"
+  },
+  "work24:VALIDATION:K172112612020058": {
+    "sites": [
+      {
+        "address": "충청남도 예산군 삽교읍 예학로 10-22, 5층",
+        "lat": 36.66140541083301,
+        "lng": 126.671763782693,
+        "source": "고용24 근무예정지",
+        "confirmedAt": "2026-12-02T06:53:42.211Z"
+      }
+    ],
+    "address": "충청남도 예산군 삽교읍 예학로 10-22, 5층",
+    "closed": false,
+    "locationNote": "",
+    "factsVersion": 5,
+    "salary": "월급 263만원 이상",
+    "employment": "기간의 정함이 있는 근로계약 · 12개월",
+    "education": "대졸(2~3년)~박사",
+    "conditions": [],
+    "checkedAt": "2026-12-02T06:53:42.261Z"
+  },
+  "work24:VALIDATION:K172112612020049": {
+    "sites": [
+      {
+        "address": "충청남도 예산군 궁평길 33-54",
+        "lat": 36.742235888235506,
+        "lng": 126.848469619572,
+        "source": "고용24 근무예정지",
+        "confirmedAt": "2026-12-02T06:53:43.372Z"
+      }
+    ],
+    "address": "충청남도 예산군 궁평길 33-54",
+    "closed": false,
+    "locationNote": "",
+    "factsVersion": 5,
+    "salary": "연봉 3,600만원 ~ 6,000만원 이하",
+    "employment": "기간의 정함이 없는 근로계약",
+    "education": "학력무관",
+    "conditions": [],
+    "checkedAt": "2026-12-02T06:53:43.425Z"
+  },
+  "work24:VALIDATION:K172112612020046": {
+    "sites": [
+      {
+        "address": "충청남도 예산군 예산읍 예산산업단지로 67-12, 메이플제지(주)",
+        "lat": 36.680400981970905,
+        "lng": 126.82091356032501,
+        "source": "고용24 근무예정지",
+        "confirmedAt": "2026-12-02T06:53:44.586Z"
+      }
+    ],
+    "address": "충청남도 예산군 예산읍 예산산업단지로 67-12, 메이플제지(주)",
+    "closed": false,
+    "locationNote": "",
+    "factsVersion": 5,
+    "salary": "월급 250만원 ~ 300만원 이하 (기본급 기준 상여금 별도 : 100%) 협의가능",
+    "employment": "기간의 정함이 없는 근로계약",
+    "education": "학력무관",
+    "conditions": [],
+    "checkedAt": "2026-12-02T06:53:44.639Z"
+  },
+  "jobkorea:50471348": {
+    "sites": [],
+    "address": "충청남도 홍성군 구항면 충서로966번길 41-41 ㈜대성산업",
+    "closed": false,
+    "locationNote": "공개 상세공고에서 이 지역의 정확한 근무지 좌표를 확인하지 못했습니다.",
+    "title": "[상여금 400프로] 충남 홍성 격일제 경비원 모집(출퇴근가능자)",
+    "company": "(주)대성산업",
+    "expiresAt": "2027-01-02T14:59:00.000Z",
+    "experience": "경력무관",
+    "factsVersion": 5,
+    "salary": "회사 내규에 따름",
+    "employment": "CONTRACTOR",
+    "education": "학력무관",
+    "conditions": [],
+    "checkedAt": "2026-12-02T06:54:05.081Z"
+  },
+  "jobkorea:ALBAMON:120602835": {
+    "sites": [
+      {
+        "address": "충남 홍성군 내포로 8 (오관리, 하나크리닉센터) 하나프라자약국",
+        "lat": 36.600887298583984,
+        "lng": 126.66618347167969,
+        "source": "잡코리아 제휴 알바몬 근무지",
+        "confirmedAt": "2026-12-02T06:54:08.566Z"
+      }
+    ],
+    "address": "충남 홍성군 내포로 8 (오관리, 하나크리닉센터) 하나프라자약국",
+    "expiresAt": "2026-12-21T15:00:00.000Z",
+    "closed": false,
+    "locationNote": "",
+    "factsVersion": 5,
+    "salary": "월급2,200,000원협의가능수습기간있음2026년 최저시급 10,320원급여계산기",
+    "employment": "정규직",
+    "education": "학력무관",
+    "conditions": [],
+    "checkedAt": "2026-12-02T06:54:08.580Z"
+  },
+  "jobkorea:ALBAMON:120600736": {
+    "sites": [
+      {
+        "address": "충남 홍성군 홍학로 81 (신경리, 모아빌딩) 203호",
+        "lat": 36.64769744873047,
+        "lng": 126.67512512207031,
+        "source": "잡코리아 제휴 알바몬 근무지",
+        "confirmedAt": "2026-12-02T06:54:11.924Z"
+      }
+    ],
+    "address": "충남 홍성군 홍학로 81 (신경리, 모아빌딩) 203호",
+    "expiresAt": null,
+    "closed": false,
+    "locationNote": "",
+    "factsVersion": 5,
+    "salary": "시급20,000원협의가능상세모집 참고2026년 최저시급 10,320원급여계산기",
+    "employment": "계약직",
+    "education": "학력무관",
+    "conditions": [],
+    "checkedAt": "2026-12-02T06:54:11.929Z"
+  },
+  "jobkorea:WN:5769361": {
+    "sites": [],
+    "address": "충청남도 홍성군 홍북읍 신대로 86, 203동 323호 (내포신도시 반도유보라 마크에디션)",
+    "closed": false,
+    "locationNote": "공개 상세공고에서 이 지역의 정확한 근무예정지 좌표를 확인하지 못했습니다.",
+    "factsVersion": 5,
+    "salary": "시급 10,500원 이상 협의가능",
+    "employment": "기간의 정함이 없는 근로계약(시간(선택)제)",
+    "education": "학력무관",
+    "conditions": [],
+    "checkedAt": "2026-12-02T06:54:16.381Z",
+    "originId": "work24:VALIDATION:K172222612020020",
+    "originUrl": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=K172222612020020&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet",
+    "originEvidence": "공개 제휴 원문 링크",
+    "originSourceCheckedAt": "2026-12-02T06:54:16.381Z"
+  },
+  "jobkorea:WN:5769545": {
+    "sites": [],
+    "address": "충청남도 홍성군 갈산면 내포로 1607-24",
+    "closed": false,
+    "locationNote": "공개 상세공고에서 이 지역의 정확한 근무예정지 좌표를 확인하지 못했습니다.",
+    "factsVersion": 5,
+    "salary": "연봉 3,300만원 이상",
+    "employment": "기간의 정함이 있는 근로계약 · 3개월 (계약기간 만료 후 상용직 전환 검토)",
+    "education": "학력무관",
+    "conditions": [],
+    "checkedAt": "2026-12-02T06:54:19.122Z",
+    "originId": "work24:VALIDATION:K172222612020015",
+    "originUrl": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=K172222612020015&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet",
+    "originEvidence": "공개 제휴 원문 링크",
+    "originSourceCheckedAt": "2026-12-02T06:54:19.122Z"
+  },
+  "jobkorea:WN:5769546": {
+    "sites": [
+      {
+        "address": "충청남도 홍성군 홍북읍 충서로 2524, 제일산업(주)",
+        "lat": 36.6431931300263,
+        "lng": 126.75030991989202,
+        "source": "고용24 근무예정지",
+        "confirmedAt": "2026-12-02T06:53:33.554Z"
+      }
+    ],
+    "address": "충청남도 홍성군 홍북읍 충서로 2524, 제일산업(주)",
+    "closed": false,
+    "locationNote": "",
+    "factsVersion": 5,
+    "salary": "연봉 3,250만원 이상",
+    "employment": "기간의 정함이 없는 근로계약",
+    "education": "학력무관",
+    "conditions": [],
+    "checkedAt": "2026-12-02T06:54:22.462Z",
+    "originId": "work24:VALIDATION:K172222612020016",
+    "originUrl": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=K172222612020016&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet",
+    "originEvidence": "공개 제휴 원문 링크",
+    "originSourceCheckedAt": "2026-12-02T06:54:22.462Z"
+  },
+  "jobkorea:WN:5769534": {
+    "sites": [
+      {
+        "address": "충청남도 홍성군 갈산면 산단로388번길 100, 산단로 500 벽산2공장",
+        "lat": 36.629757360101,
+        "lng": 126.53430644862601,
+        "source": "고용24 근무예정지",
+        "confirmedAt": "2026-12-02T06:53:26.342Z"
+      }
+    ],
+    "address": "충청남도 홍성군 갈산면 산단로388번길 100, 산단로 500 벽산2공장",
+    "closed": false,
+    "locationNote": "",
+    "factsVersion": 5,
+    "salary": "연봉 5,000만원 이상",
+    "employment": "기간의 정함이 없는 근로계약",
+    "education": "학력무관",
+    "conditions": [
+      {
+        "id": "shift",
+        "label": "교대 근무",
+        "evidence": "2교대",
+        "url": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=K172222612020026&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet"
+      }
+    ],
+    "checkedAt": "2026-12-02T06:54:25.940Z",
+    "originId": "work24:VALIDATION:K172222612020026",
+    "originUrl": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=K172222612020026&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet",
+    "originEvidence": "공개 제휴 원문 링크",
+    "originSourceCheckedAt": "2026-12-02T06:54:25.940Z"
+  },
+  "jobkorea:ALBAMON:120600500": {
+    "sites": [
+      {
+        "address": "충남 예산군 고덕면 오추리 807",
+        "lat": 36.768211364746094,
+        "lng": 126.72208404541016,
+        "source": "잡코리아 제휴 알바몬 근무지",
+        "confirmedAt": "2026-12-02T06:54:29.495Z"
+      }
+    ],
+    "address": "충남 예산군 고덕면 오추리 807",
+    "expiresAt": null,
+    "closed": false,
+    "locationNote": "",
+    "factsVersion": 5,
+    "salary": "월급3,200,000원2026년 최저시급 10,320원급여계산기",
+    "employment": "정규직, 계약직",
+    "education": "학력무관",
+    "conditions": [],
+    "checkedAt": "2026-12-02T06:54:29.502Z"
+  },
+  "jobkorea:WN:5769821": {
+    "sites": [
+      {
+        "address": "충청남도 예산군 예산읍 예산산업단지로 67-12, 메이플제지(주)",
+        "lat": 36.680400981970905,
+        "lng": 126.82091356032501,
+        "source": "고용24 근무예정지",
+        "confirmedAt": "2026-12-02T06:53:44.586Z"
+      }
+    ],
+    "address": "충청남도 예산군 예산읍 예산산업단지로 67-12, 메이플제지(주)",
+    "closed": false,
+    "locationNote": "",
+    "factsVersion": 5,
+    "salary": "월급 250만원 ~ 300만원 이하 (기본급 기준 상여금 별도 : 100%) 협의가능",
+    "employment": "기간의 정함이 없는 근로계약",
+    "education": "학력무관",
+    "conditions": [],
+    "checkedAt": "2026-12-02T06:54:34.025Z",
+    "originId": "work24:VALIDATION:K172112612020046",
+    "originUrl": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=K172112612020046&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet",
+    "originEvidence": "공개 제휴 원문 링크",
+    "originSourceCheckedAt": "2026-12-02T06:54:34.025Z"
+  },
+  "jobkorea:WN:5769830": {
+    "sites": [
+      {
+        "address": "충청남도 예산군 삽교읍 예학로 10-22, 5층",
+        "lat": 36.66140541083301,
+        "lng": 126.671763782693,
+        "source": "고용24 근무예정지",
+        "confirmedAt": "2026-12-02T06:53:42.211Z"
+      }
+    ],
+    "address": "충청남도 예산군 삽교읍 예학로 10-22, 5층",
+    "closed": false,
+    "locationNote": "",
+    "factsVersion": 5,
+    "salary": "월급 263만원 이상",
+    "employment": "기간의 정함이 있는 근로계약 · 12개월",
+    "education": "대졸(2~3년)~박사",
+    "conditions": [],
+    "checkedAt": "2026-12-02T06:54:36.945Z",
+    "originId": "work24:VALIDATION:K172112612020058",
+    "originUrl": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=K172112612020058&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet",
+    "originEvidence": "공개 제휴 원문 링크",
+    "originSourceCheckedAt": "2026-12-02T06:54:36.945Z"
+  },
+  "jobkorea:WN:5770012": {
+    "sites": [],
+    "address": "충청남도 예산군 예산읍 벚꽃로 275, 우리들 노인복지센터",
+    "closed": false,
+    "locationNote": "공개 상세공고에서 이 지역의 정확한 근무예정지 좌표를 확인하지 못했습니다.",
+    "factsVersion": 5,
+    "salary": "월급 255만원 ~ 255만원 이하",
+    "employment": "기간의 정함이 없는 근로계약",
+    "education": "학력무관",
+    "conditions": [],
+    "checkedAt": "2026-12-02T06:54:39.932Z",
+    "originId": "work24:VALIDATION:KJNL002612020001",
+    "originUrl": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=KJNL002612020001&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet",
+    "originEvidence": "공개 제휴 원문 링크",
+    "originSourceCheckedAt": "2026-12-02T06:54:39.932Z"
+  },
+  "jobkorea:WN:5769358": {
+    "sites": [],
+    "address": "충청남도 예산군 신암면 예당평야로 92-104, 대정팜",
+    "closed": false,
+    "locationNote": "공개 상세공고에서 이 지역의 정확한 근무예정지 좌표를 확인하지 못했습니다.",
+    "factsVersion": 5,
+    "salary": "시급 10,500원 이상",
+    "employment": "기간의 정함이 없는 근로계약",
+    "education": "학력무관",
+    "conditions": [],
+    "checkedAt": "2026-12-02T06:54:43.523Z",
+    "originId": "work24:VALIDATION:K172112612020063",
+    "originUrl": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=K172112612020063&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet",
+    "originEvidence": "공개 제휴 원문 링크",
+    "originSourceCheckedAt": "2026-12-02T06:54:43.523Z"
+  },
+  "jobkorea:WN:5769551": {
+    "sites": [
+      {
+        "address": "충청남도 예산군 궁평길 33-54",
+        "lat": 36.742235888235506,
+        "lng": 126.848469619572,
+        "source": "고용24 근무예정지",
+        "confirmedAt": "2026-12-02T06:53:43.372Z"
+      }
+    ],
+    "address": "충청남도 예산군 궁평길 33-54",
+    "closed": false,
+    "locationNote": "",
+    "factsVersion": 5,
+    "salary": "연봉 3,600만원 ~ 6,000만원 이하",
+    "employment": "기간의 정함이 없는 근로계약",
+    "education": "학력무관",
+    "conditions": [],
+    "checkedAt": "2026-12-02T06:54:47.106Z",
+    "originId": "work24:VALIDATION:K172112612020049",
+    "originUrl": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=K172112612020049&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet",
+    "originEvidence": "공개 제휴 원문 링크",
+    "originSourceCheckedAt": "2026-12-02T06:54:47.106Z"
   }
 }
