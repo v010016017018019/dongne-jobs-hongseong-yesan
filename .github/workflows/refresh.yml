@@ -39,6 +39,7 @@ jobs:
       - name: Validate publishable snapshot
         run: npm run build
       - name: Save public data for Vercel Git deployments
+        if: github.ref == 'refs/heads/main'
         run: |
           git add -- data/jobs-v7.json data/details-v7.json data/discovery-v7.json data/history-v7.json data/origins-v7.json
           if git diff --cached --quiet; then
