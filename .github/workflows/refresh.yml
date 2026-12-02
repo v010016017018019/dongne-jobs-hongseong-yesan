@@ -3,6 +3,11 @@ on:
   schedule:
     - cron: '23 0,6,12,18 * * *'
   workflow_dispatch:
+    inputs:
+      retry_paused:
+        description: '접속 확인 대기 중인 사이트도 이번 실행에서 다시 확인'
+        type: boolean
+        default: false
 permissions:
   contents: write
 concurrency:
@@ -23,7 +28,14 @@ jobs:
       - name: Collect public listings; keep previous data on source errors
         id: refresh
         continue-on-error: true
-        run: npm run collect
+        env:
+          RETRY_PAUSED: ${{ inputs.retry_paused }}
+        run: |
+          if [ "$RETRY_PAUSED" = "true" ]; then
+            npm run collect -- --sources=saramin,jobkorea,work24
+          else
+            npm run collect -- --allow-paused
+          fi
       - name: Validate publishable snapshot
         run: npm run build
       - name: Save public data for Vercel Git deployments

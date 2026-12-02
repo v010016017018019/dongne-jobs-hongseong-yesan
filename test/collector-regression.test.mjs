@@ -108,6 +108,38 @@ test('접속 확인 대기 사이트가 남은 정기 수집은 다른 사이트
     const requests=await readFile(resolve(dataDir,'fixture-requests.txt'),'utf8');assert.doesNotMatch(requests,/saramin|jobkorea/);
   }finally{await rm(dataDir,{recursive:true,force:true});}
 });
+test('예약 실행은 기존 대기를 경고하고 새 수집 실패와 전체 대기는 실패로 보고한다',async()=>{
+  for(const [mode,allPaused,expected] of [['success',false,0],['detail-error',false,1],['success',true,1]]){
+    const dataDir=await mkdtemp(resolve(root,'test-run-'));
+    try{
+      const providers={saramin:{pausedForAccess:true},jobkorea:{pausedForAccess:true},work24:{pausedForAccess:allPaused}};
+      await writeFile(resolve(dataDir,'jobs-v7.json'),JSON.stringify({jobs:[old],providers}));
+      await writeFile(resolve(dataDir,'fixture-mode.txt'),mode);
+      const result=await run(['scripts/refresh.mjs','--allow-paused'],dataDir);
+      assert.equal(result.code,expected,result.stderr);
+      assert.match(result.stderr,/접속 확인/);
+      const requests=await readFile(resolve(dataDir,'fixture-requests.txt'),'utf8').catch(error=>{
+        if(error.code==='ENOENT')return '';
+        throw error;
+      });
+      assert.doesNotMatch(requests,/saramin|jobkorea/);
+      if(allPaused)assert.equal(requests,'');
+      else assert.match(requests,/work24/);
+    }finally{await rm(dataDir,{recursive:true,force:true});}
+  }
+});
+test('명시적으로 재확인한 사이트는 수집 성공 후 대기가 해제된다',async()=>{
+  const dataDir=await mkdtemp(resolve(root,'test-run-'));
+  try{
+    await writeFile(resolve(dataDir,'jobs-v7.json'),JSON.stringify({jobs:[old],providers:{work24:{pausedForAccess:true}}}));
+    await writeFile(resolve(dataDir,'fixture-mode.txt'),'success');
+    const result=await run(['scripts/refresh.mjs','--sources=work24'],dataDir);
+    assert.equal(result.code,0,result.stderr);
+    const {providers}=JSON.parse(await readFile(resolve(dataDir,'jobs-v7.json'),'utf8'));
+    assert.equal(providers.work24.pausedForAccess,false);
+    assert.equal(providers.work24.collectionComplete,true);
+  }finally{await rm(dataDir,{recursive:true,force:true});}
+});
 test('자동 조회 상태도 접속 확인으로 제외된 사이트가 있으면 전체 완료로 표시하지 않는다',async()=>{
   const dataDir=await mkdtemp(resolve(root,'test-run-'));
   let child;
