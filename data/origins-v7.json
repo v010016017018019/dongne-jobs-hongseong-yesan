@@ -2972,7 +2972,7 @@
   "jobkorea:WN:5720979": {
     "originId": "work24:VALIDATION:K172112611050051",
     "originUrl": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=K172112611050051&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet",
-    "sourceCheckedAt": "2026-12-07T09:08:59.416Z"
+    "sourceCheckedAt": "2026-12-08T02:25:57.285Z"
   },
   "jobkorea:WN:5721193": {
     "originId": "work24:VALIDATION:K172112611050040",
@@ -3382,7 +3382,7 @@
   "jobkorea:WN:5736189": {
     "originId": "work24:VALIDATION:K172112611130045",
     "originUrl": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=K172112611130045&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet",
-    "sourceCheckedAt": "2026-12-07T09:08:17.115Z"
+    "sourceCheckedAt": "2026-12-08T02:25:53.801Z"
   },
   "work24:CSI:55578933": {
     "originId": "saramin:55578933",
@@ -4693,5 +4693,30 @@
     "originId": "work24:VALIDATION:K172112611160016",
     "originUrl": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=K172112611160016&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet",
     "sourceCheckedAt": "2026-12-07T09:08:10.245Z"
+  },
+  "work24:CSI:55780102": {
+    "originId": "saramin:55780102",
+    "originUrl": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55780102",
+    "sourceCheckedAt": "2026-12-08T02:21:53.776Z"
+  },
+  "jobkorea:WN:5779233": {
+    "originId": "work24:VALIDATION:K172222612070027",
+    "originUrl": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=K172222612070027&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet",
+    "sourceCheckedAt": "2026-12-08T02:25:19.634Z"
+  },
+  "jobkorea:WN:5778497": {
+    "originId": "work24:VALIDATION:K172112612070068",
+    "originUrl": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=K172112612070068&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet",
+    "sourceCheckedAt": "2026-12-08T02:25:43.456Z"
+  },
+  "jobkorea:WN:5778939": {
+    "originId": "work24:VALIDATION:K172112612070062",
+    "originUrl": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=K172112612070062&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet",
+    "sourceCheckedAt": "2026-12-08T02:25:46.922Z"
+  },
+  "jobkorea:WN:5778361": {
+    "originId": "work24:VALIDATION:K172112612070060",
+    "originUrl": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=K172112612070060&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet",
+    "sourceCheckedAt": "2026-12-08T02:25:50.469Z"
   }
 }
