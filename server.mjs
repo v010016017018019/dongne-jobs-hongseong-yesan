@@ -57,15 +57,33 @@ function payload(){
 }
 const delay=ms=>new Promise(r=>setTimeout(r,ms));
 const portalFetch=new Map();
+const transientNetworkCodes=new Set(['EAI_AGAIN','ECONNRESET','ECONNREFUSED','ETIMEDOUT','EPIPE','ENETUNREACH','EHOSTUNREACH','UND_ERR_CONNECT_TIMEOUT','UND_ERR_HEADERS_TIMEOUT','UND_ERR_SOCKET']);
+const networkAttempts=3;
+function transientNetworkCode(error){
+  if(error?.name==='TimeoutError')return 'TIMEOUT';
+  const cause=error?.cause;
+  return [cause?.code,error?.code,...(cause instanceof AggregateError?cause.errors.map(item=>item?.code):[])].find(code=>transientNetworkCodes.has(code));
+}
+function networkFailure(error,label,attempt){
+  const code=transientNetworkCode(error);
+  if(!code||attempt===networkAttempts)throw new Error(`${label}에 연결하지 못했습니다${code?` (${code}, ${attempt}회 시도)`:''}. 잠시 후 다시 조회해 주세요.`);
+  if(process.argv.includes('--collect-only'))console.error(`[수집] ${label} 네트워크 오류 (${code}) · 재시도 ${attempt}/${networkAttempts-1}`);
+}
 function publicHtml(request,portal){
   if(!portalFetch.has(portal))portalFetch.set(portal,{lastRequest:0,queue:Promise.resolve()});
   const fetchState=portalFetch.get(portal);
   const task=fetchState.queue.then(async()=>{
-    await delay(Math.max(0,(portal==='jobkorea'?3500:1200)-(Date.now()-fetchState.lastRequest)));fetchState.lastRequest=Date.now();
-    const label=PORTALS[portal];let response;
-    try{response=await fetch(request.url,{method:request.method||'GET',body:request.body,headers:{'User-Agent':'HongseongYesanLocalJobMap/7.0 (personal local job map)',Accept:'text/html','Accept-Language':'ko-KR',...(request.body?{'Content-Type':'application/x-www-form-urlencoded'}:{}),...request.headers},signal:AbortSignal.timeout(20000)});}catch{throw new Error(`${label}에 연결하지 못했습니다. 잠시 후 다시 조회해 주세요.`);}
+    const label=PORTALS[portal],requestInterval=portal==='jobkorea'?3500:1200;
+    let response;
+    for(let attempt=1;attempt<=networkAttempts;attempt++){
+      // Work24's form POST only reads search results. All retries share the portal queue and rate limit.
+      await delay(Math.max(attempt===1?0:2000*2**(attempt-2),requestInterval-(Date.now()-fetchState.lastRequest)));
+      fetchState.lastRequest=Date.now();
+      try{response=await fetch(request.url,{method:request.method||'GET',body:request.body,headers:{'User-Agent':'HongseongYesanLocalJobMap/7.0 (personal local job map)',Accept:'text/html','Accept-Language':'ko-KR',...(request.body?{'Content-Type':'application/x-www-form-urlencoded'}:{}),...request.headers},signal:AbortSignal.timeout(20000)});break;}catch(error){networkFailure(error,label,attempt);}
+    }
     if(!response.ok)throw new Error(`${label} 접속 실패(HTTP ${response.status}). 해당 사이트 조회를 중단했습니다.`);
     if(/jkConfirm\.aspx|captcha/i.test(response.url||''))throw new Error(`${label}에서 접속 확인을 요청했습니다. 자동 조회를 중지하고 기존 자료를 표시합니다.`);
+    // Do not retry an interrupted body: it could contain an unread access challenge.
     const html=await response.text();
     if(html.length>5000000)throw new Error(`${label}에서 접속 확인을 요청했습니다. 자동 조회를 중지하고 기존 자료를 표시합니다.`);
     let captchaChallenge=false;

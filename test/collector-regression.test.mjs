@@ -12,6 +12,28 @@ const run=(args,dataDir)=>new Promise((done,fail)=>{
   const child=spawn(process.execPath,args,{cwd:root,env:{...process.env,JOB_MAP_DATA_DIR:dataDir,NODE_OPTIONS:'--import ./test/fixtures/collector-regression-fetch.mjs'},windowsHide:true});
   let stdout='',stderr='';child.stdout.on('data',chunk=>stdout+=chunk);child.stderr.on('data',chunk=>stderr+=chunk);child.on('error',fail);child.on('close',code=>done({code,stdout,stderr}));
 });
+for(const [mode,expected,requests] of [['transient-list',0,4],['transient-detail-body',1,3],['persistent-network',1,3],['access-denied',1,1]])test(`공개 수집의 네트워크 재시도와 중단 (${mode})`,async()=>{
+  const dataDir=await mkdtemp(resolve(root,'test-run-'));
+  try{
+    await writeFile(resolve(dataDir,'jobs-v7.json'),JSON.stringify({jobs:[old],providers:{work24:{collectionComplete:true}}}));
+    await writeFile(resolve(dataDir,'fixture-mode.txt'),mode);
+    const result=await run(['server.mjs','--collect-only','--sources=work24'],dataDir);
+    assert.equal(result.code,expected,`${result.stdout} ${result.stderr}`);
+    const log=await readFile(resolve(dataDir,'fixture-requests.txt'),'utf8');
+    assert.equal(log.trim().split('\n').length,requests);
+    const stored=JSON.parse(await readFile(resolve(dataDir,'jobs-v7.json'),'utf8'));
+    assert.equal(stored.providers.work24.collectionComplete,expected===0);
+    if(expected===0){assert.notEqual(stored.jobs[0].id,old.id);assert.match(result.stderr,/재시도/);}
+    else if(mode==='transient-detail-body'){
+      assert.ok(stored.jobs.some(job=>job.id===old.id));
+      assert.match(stored.providers.work24.error,/상세공고 1개 재확인/);
+      assert.doesNotMatch(result.stderr,/재시도/);
+    }
+    else assert.deepEqual(stored.jobs.map(job=>job.id),[old.id]);
+    if(mode==='persistent-network')assert.match(stored.providers.work24.error,/UND_ERR_CONNECT_TIMEOUT/);
+    if(mode==='access-denied')assert.match(stored.providers.work24.error,/HTTP 403/);
+  }finally{await rm(dataDir,{recursive:true,force:true});}
+});
 test('일반 reCAPTCHA 스크립트가 포함된 목록과 상세 페이지는 정상 수집한다',async()=>{
   const dataDir=await mkdtemp(resolve(root,'test-run-'));
   try{
@@ -33,6 +55,7 @@ test('실제 접속 확인 메시지나 차단 URL은 조회를 멈추고 기존
       assert.notEqual(result.code,0,mode);
       const stored=JSON.parse(await readFile(resolve(dataDir,'jobs-v7.json'),'utf8'));
       assert.equal(stored.providers.work24.pausedForAccess,true,mode);assert.deepEqual(stored.jobs.map(job=>job.id),[old.id],mode);
+      assert.equal((await readFile(resolve(dataDir,'fixture-requests.txt'),'utf8')).trim().split('\n').length,1,mode);
     }finally{await rm(dataDir,{recursive:true,force:true});}
   }
 });
