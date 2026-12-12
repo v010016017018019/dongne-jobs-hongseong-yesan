@@ -49,7 +49,7 @@ let historyQueue=Promise.resolve();
 function refreshHistory(force=false){const task=historyQueue.then(async()=>{const rows=historyRows(mergeJobs([...store.jobs,...manual]),detailCache,overrides);await mutatePersonal(value=>canonicalizePersonal(value,[...Object.values(history.snapshots),...rows]));const result=reconcileHistory(history,rows,new Date().toISOString(),[...personal.savedIds,...Object.keys(personal.applications)]);if(force||result.addedEvents.length){await saveJson('history-v7.json',result.history);history=result.history;}});historyQueue=task.catch(()=>{});return task;}
 await refreshHistory();
 let status={running:false,portal:null,phase:'',completed:0,total:0,error:'',lastStartedAt:null};
-function getJobs(){return applyDiscovery(verifiedJobs(mergeJobs([...store.jobs,...manual]),detailCache,overrides),discovery);}
+function getJobs(){return applyDiscovery(verifiedJobs(mergeJobs([...store.jobs,...manual]),detailCache,overrides,Date.now(),history.snapshots),discovery);}
 function automaticStatus(){const providers=Object.entries(PORTALS).map(([id,label])=>({id,label,pausedForAccess:Boolean(store.providers[id].pausedForAccess),nextCheckAt:store.providers[id].pausedForAccess?null:new Date(Math.max(Date.now(),nextCheckAt(store.providers[id]))).toISOString(),lastSuccessAt:store.providers[id].fetchedAt||null,lastAttemptAt:store.providers[id].lastStartedAt||null,error:store.providers[id].error||''}));return {enabled:settings.autoRefresh,intervalHours:REFRESH_INTERVAL_MS/3600000,newDays:NEW_WINDOW_MS/86400000,nextCheckAt:settings.autoRefresh?providers.map(p=>p.nextCheckAt).filter(Boolean).sort()[0]||null:null,providers};}
 const publicConfig=()=>({tileUrl,tileAttribution,localOnly:true,version:'7.0.0',portals:PORTALS});
 function payload(){

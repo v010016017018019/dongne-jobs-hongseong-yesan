@@ -26,7 +26,7 @@ export function groupJobs(jobs,enabled=true) {
   return [...groups].map(([key,members])=>{
     const primary=members.find(job=>job.id===key)||members[0],sites=[];
     for(const member of members)for(const site of member.sites||[]){const addressKey=exactAddressKey(site.address);if(!sites.some(item=>addressKey?exactAddressKey(item.address)===addressKey:item.lat===site.lat&&item.lng===site.lng))sites.push(site);}
-    return {...primary,id:key,canonicalId:key,members,isNew:members.some(job=>job.isNew),exactAddress:members.some(job=>job.exactAddress),coordinateConflict:members.some(job=>job.coordinateConflict),firstSeenAt:members.map(job=>job.firstSeenAt).filter(Boolean).sort()[0]||null,regions:[...new Set(members.flatMap(job=>job.regions))],sites,portals:[...new Set(members.map(job=>job.portal))]};
+    return {...primary,id:key,canonicalId:key,members,multiArea:members.some(job=>job.multiArea),isNew:members.some(job=>job.isNew),exactAddress:members.some(job=>job.exactAddress),coordinateConflict:members.some(job=>job.coordinateConflict),firstSeenAt:members.map(job=>job.firstSeenAt).filter(Boolean).sort()[0]||null,regions:[...new Set(members.flatMap(job=>job.regions))],sites,portals:[...new Set(members.map(job=>job.portal))]};
   });
 }
 export function filterJobs(jobs,filter,saved=new Set(),personal={}) {
@@ -38,6 +38,11 @@ export function filterJobs(jobs,filter,saved=new Set(),personal={}) {
     if(filter.locatedOnly&&(job.coordinateConflict||!job.sites.length))return false;
     if(filter.savedOnly&&!saved.has(favoriteKey(job)))return false;
     if(filter.newOnly&&!job.isNew)return false;
+    if(filter.scope==='multi'&&!job.multiArea)return false;
+    if(filter.scope==='confirmed'){
+      const addresses=[...job.sites.map(site=>site.address),...job.members.map(member=>member.address)];
+      if(!addresses.some(address=>exactAddressKey(address)&&(filter.region==='all'||address.includes(filter.region))))return false;
+    }
     if(filter.scope==='local'&&job.locationStatus==='outside'&&!job.sites.length)return false;
     if(filter.query&&!job.members.some(member=>[member.company,member.title,member.category,member.location,member.address,...(member.sites||[]).map(site=>site.address)].join(' ').toLowerCase().includes(filter.query.toLowerCase())))return false;
     const experience=job.members.map(member=>member.experience||'').join(' / ');
