@@ -165,12 +165,24 @@ async function verifyDetail(job,meta,changed){
     return merged;
   }catch(error){
     meta.affiliateFailures.push({id:job.id,target:linked.portal,originId:linked.id,error:error.message});
-    if(previous?.originId!==linked.id)return {...base,...(published?origin:{}),affiliateError:error.message};
-    const kept={...previous,...base,...origin,checkedAt:previous.checkedAt,parentCheckedAt:base.checkedAt,affiliateError:error.message};
-    delete kept.verificationError;
-    if(!base.address)kept.address=previous.address;
-    const currentAddress=exactAddressKey(base.address||job.address);
-    if(!base.sites?.length&&(!currentAddress||currentAddress===exactAddressKey(previous.address)))kept.sites=previous.sites;
+    const sameOrigin=previous?.originId===linked.id;
+    const kept={...base,...(published?origin:{}),affiliateError:error.message};
+    if(!previous)return kept;
+    if(sameOrigin){
+      for(const field of ['salary','education','employment','experience']){
+        if(!kept[field]&&!job[field]&&previous[field])kept[field]=previous[field];
+      }
+      Object.assign(kept,origin,{checkedAt:previous.checkedAt,parentCheckedAt:base.checkedAt});
+    }
+    const listed=exactAddressKey(job.address)?job.address:'';
+    if(!kept.address)kept.address=listed||'';
+    const address=exactAddressKey(kept.address);
+    if(!kept.sites?.length&&address){
+      kept.sites=(previous.sites||[]).filter(site=>exactAddressKey(site.address)===address);
+    }else if(!kept.address&&sameOrigin&&!changed){
+      kept.address=previous.address;
+      kept.sites=previous.sites;
+    }
     return kept;
   }
 }
@@ -281,7 +293,7 @@ async function collect(maxPages=100,portals=Object.keys(PORTALS),force=false,tri
         meta.collectionComplete=!meta.pausedForAccess&&!failures;
         if(failures){
           const message=label+' 상세공고 '+failures+'개 재확인 필요';
-          if(!meta.detailsVerified||failures>Math.max(2,Math.floor(jobs.length*.05)))throw new Error(message);
+          if(!attempt.checked||failures>Math.max(2,Math.floor(jobs.length*.05)))throw new Error(message);
           meta.warning=message;
         }else{
           store.jobs=[...store.jobs.filter(job=>job.portal!==portal),...jobs];
