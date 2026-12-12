@@ -66,7 +66,7 @@ function transientNetworkCode(error){
 }
 function networkFailure(error,label,attempt){
   const code=transientNetworkCode(error);
-  if(!code||attempt===networkAttempts)throw new Error(`${label}에 연결하지 못했습니다${code?` (${code}, ${attempt}회 시도)`:''}. 잠시 후 다시 조회해 주세요.`);
+  if(!code||attempt===networkAttempts)throw Object.assign(new Error(`${label}에 연결하지 못했습니다${code?` (${code}, ${attempt}회 시도)`:''}. 잠시 후 다시 조회해 주세요.`),{networkFailure:Boolean(code)});
   if(process.argv.includes('--collect-only'))console.error(`[수집] ${label} 네트워크 오류 (${code}) · 재시도 ${attempt}/${networkAttempts-1}`);
 }
 function publicHtml(request,portal){
@@ -159,7 +159,7 @@ async function collect(maxPages=100,portals=Object.keys(PORTALS),force=false,tri
   try{
     await Promise.all(portals.map(async portal=>{
       const label=PORTALS[portal],meta=store.providers[portal],progress={phase:'목록 확인 중',completed:0,total:0,running:true},previous=store.jobs.filter(job=>job.portal===portal);status.progress[portal]=progress;
-      meta.unsafeSnapshot=false;meta.affiliateFailures=[];meta.lastStartedAt=new Date().toISOString();meta.error='';meta.interrupted=false;meta.pausedForAccess=false;meta.collectionComplete=false;meta.trigger=trigger;meta.detailsFinishedAt=null;await saveJson('jobs-v7.json',store);
+      meta.networkFailure=false;meta.unsafeSnapshot=false;meta.affiliateFailures=[];meta.lastStartedAt=new Date().toISOString();meta.error='';meta.interrupted=false;meta.pausedForAccess=false;meta.collectionComplete=false;meta.trigger=trigger;meta.detailsFinishedAt=null;await saveJson('jobs-v7.json',store);
       const update=()=>{status.completed=Object.values(status.progress).reduce((sum,p)=>sum+p.completed,0);status.total=Object.values(status.progress).reduce((sum,p)=>sum+p.total,0);};
       try{
         const collected=[],totals={},pages={},truncated=[];
@@ -219,7 +219,7 @@ async function collect(maxPages=100,portals=Object.keys(PORTALS),force=false,tri
         meta.collectionComplete=!meta.pausedForAccess&&!truncated.length&&!failed.length;meta.detailsFinishedAt=new Date().toISOString();progress.phase=failed.length?`${failed.length}개 재확인 필요`:'검증 완료';
         if(failed.length){meta.error=`${label} 상세공고 ${failed.length}개 재확인 필요`;errors.push(meta.error);}
         else{store.jobs=[...store.jobs.filter(job=>job.portal!==portal),...jobs];meta.lastChanges.removed=removed.length;}
-      }catch(error){meta.error=error.message;errors.push(error.message);recordDiscovery(discovery,mergeJobs([...store.jobs,...manual]),detailCache);await saveJson('discovery-v7.json',discovery);await saveJson('details-v7.json',detailCache);}
+      }catch(error){meta.networkFailure=Boolean(error.networkFailure);meta.error=error.message;errors.push(error.message);recordDiscovery(discovery,mergeJobs([...store.jobs,...manual]),detailCache);await saveJson('discovery-v7.json',discovery);await saveJson('details-v7.json',detailCache);}
       progress.running=false;progress.error=meta.error;
       await saveJson('jobs-v7.json',store);
     }));
@@ -290,7 +290,7 @@ const server=http.createServer(async(req,res)=>{
 if(process.argv.includes('--collect-only')){
   const sourceArg=process.argv.find(arg=>arg.startsWith('--sources='));const portals=sourceArg?sourceArg.slice(10).split(','):Object.keys(PORTALS);
   if(portals.some(portal=>!PORTALS[portal]))throw new Error('지원하지 않는 채용사이트입니다.');
-  await collect(process.argv.includes('--preview')?1:100,portals);const data=payload();console.log(JSON.stringify({jobs:data.jobs.length,providers:data.providers.map(({id,count,located,error,truncated})=>({id,count,located,error,truncated})),status}));process.exitCode=status.error?1:0;
+  await collect(process.argv.includes('--preview')?1:100,portals,false,process.env.GITHUB_EVENT_NAME==='schedule'?'schedule':'manual');const data=payload();console.log(JSON.stringify({jobs:data.jobs.length,providers:data.providers.map(({id,count,located,error,truncated})=>({id,count,located,error,truncated})),status}));process.exitCode=status.error?1:0;
 }else server.listen(port,'127.0.0.1',()=>{
   console.log(`홍성·예산 채용지도 V7: http://localhost:${port}\n사람인 · 잡코리아 · 고용24 / API 키 없이 실행됩니다. 종료: Ctrl+C`);
   if(process.argv.includes('--collect-on-start')) {
