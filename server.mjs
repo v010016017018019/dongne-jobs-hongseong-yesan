@@ -74,7 +74,7 @@ function publicHtml(request,portal){
   const fetchState=portalFetch.get(portal);
   const task=fetchState.queue.then(async()=>{
     const label=PORTALS[portal],requestInterval=portal==='jobkorea'?3500:1200;
-    if(store.providers[portal].pausedForAccess)throw new Error(label+' 접속 확인 대기 중');
+    if(store.providers[portal].pausedForAccess)throw Object.assign(new Error(label+' 접속 확인 대기 중'),{alreadyPaused:true});
     if(blocked.has(portal))throw blocked.get(portal);
     let response;
     for(let attempt=1;attempt<=networkAttempts;attempt++){
@@ -97,6 +97,7 @@ function publicHtml(request,portal){
     if(/access denied|비정상적인 접근/i.test(html.slice(0,5000))||captchaChallenge||/보안정책에\s*의하여|보안문자(?:를)?\s*입력/.test(html))throw new Error(`${label}에서 접속 확인을 요청했습니다. 자동 조회를 중지하고 기존 자료를 표시합니다.`);
     return html;
   }).catch(error=>{
+    if(error.alreadyPaused)throw error;
     if(/접속 확인/.test(error.message)){
       Object.assign(store.providers[portal],{pausedForAccess:true,collectionComplete:false,error:error.message});
     }
