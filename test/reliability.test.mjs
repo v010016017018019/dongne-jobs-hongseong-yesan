@@ -1,0 +1,46 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {mkdtemp,writeFile,readFile,rm} from 'node:fs/promises';
+import {resolve} from 'node:path';
+import {spawn} from 'node:child_process';
+import {jobLink} from '../lib/providers.mjs';
+
+const root=resolve(import.meta.dirname,'..');
+const key='work24:VALIDATION:KTEST001';
+const old={...jobLink('https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=KTESTOLD'),company:'기존 회사',title:'기존 공고',regions:['홍성군'],sites:[],expiresAt:null};
+async function run(t,mode,{jobs=[old],details={},args=['server.mjs','--collect-only','--sources=work24']}={}){
+  const dir=await mkdtemp(resolve(root,'test-run-'));
+  t.after(()=>rm(dir,{recursive:true,force:true}));
+  const providers={work24:{collectionComplete:true,detailsVerified:1,detailsTotal:1},saramin:{pausedForAccess:mode==='paused'},jobkorea:{pausedForAccess:true}};
+  await writeFile(resolve(dir,'jobs-v7.json'),JSON.stringify({jobs,providers}));
+  await writeFile(resolve(dir,'details-v7.json'),JSON.stringify(details));
+  const child=spawn(process.execPath,args,{cwd:root,windowsHide:true,env:{...process.env,GITHUB_STEP_SUMMARY:resolve(dir,'summary.md'),GITHUB_OUTPUT:resolve(dir,'output'),JOB_MAP_DATA_DIR:dir,NODE_OPTIONS:'--import ./test/fixtures/reliability-fetch.mjs',FIXTURE:mode}});
+  let err='';
+  child.stdout.resume();
+  child.stderr.on('data',c=>err+=c);
+  const code=await new Promise((done,fail)=>{child.on('close',done);child.on('error',fail);});
+  const read=name=>readFile(resolve(dir,name),'utf8');
+  const stored=JSON.parse(await read('jobs-v7.json'));
+  return {...stored,code,err,details:JSON.parse(await read('details-v7.json')),hits:await read('hits.txt'),read};
+}
+test('제휴 원문이 3번 연속 404여도 자체 상세와 뒤의 공고를 저장한다',async t=>{
+  const {providers,code,hits,details}=await run(t,'three404');
+  assert.equal((hits.match(/empDetailAuthView/g)||[]).length,4);
+  assert.equal(code,0);
+  assert.equal(details[key].address,'충남 홍성군 홍성읍 충서로 123');
+  assert.match(details[key].affiliateError,/사람인.*404/);
+  assert.equal(providers.work24.affiliateFailures.length,3);
+  assert.equal(providers.work24.detailsVerified,4);
+});
+test('대기 사이트는 제휴 원문 요청에서도 제외한다',async t=>{
+  const {providers,code,hits}=await run(t,'paused',{args:['scripts/refresh.mjs','--allow-paused']});
+  assert.doesNotMatch(hits,/saramin/);
+  assert.equal(providers.saramin.pausedForAccess,true);
+  assert.equal(code,0);
+});
+test('제휴처가 접속 확인을 요구하면 실제 접속한 사이트만 대기한다',async t=>{
+  const {providers,details}=await run(t,'challenge');
+  assert.equal(providers.saramin.pausedForAccess,true);
+  assert.equal(providers.work24.pausedForAccess,false);
+  assert.ok(details[key].address);
+});
