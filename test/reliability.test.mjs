@@ -44,3 +44,23 @@ test('제휴처가 접속 확인을 요구하면 실제 접속한 사이트만 �
   assert.equal(providers.work24.pausedForAccess,false);
   assert.ok(details[key].address);
 });
+test('점검 화면의 스크립트 문구가 기존 목록을 지우지 않는다',async t=>{
+  const {code,jobs}=await run(t,'zero');
+  assert.equal(code,1);
+  assert.deepEqual(jobs,[old]);
+});
+test('상세 점검 화면은 기존 검증 시각과 좌표를 보존한다',async t=>{
+  const saved={checkedAt:'2026-01-01T00:00:00Z',factsVersion:5,address:'충남 홍성군 홍성읍 충서로 123',sites:[{lat:36.58,lng:126.66,address:'충남 홍성군 홍성읍 충서로 123'}]};
+  const {code,details}=await run(t,'empty',{details:{[key]:saved}});
+  assert.equal(code,1);
+  assert.equal(details[key].checkedAt,saved.checkedAt);
+  assert.deepEqual(details[key].sites,saved.sites);
+  assert.ok(details[key].verificationError);
+});
+test('목록 급감은 실제 이전 공고를 전부 보존하고 배포를 차단한다',async t=>{
+  const previous=Array.from({length:30},(_,i)=>({...old,id:old.id+i}));
+  const {jobs,code,providers}=await run(t,'valid',{jobs:previous});
+  assert.equal(code,1);
+  assert.equal(jobs.length,30);
+  assert.equal(providers.work24.unsafeSnapshot,true);
+});
