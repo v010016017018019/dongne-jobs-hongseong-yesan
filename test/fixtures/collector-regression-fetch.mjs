@@ -20,7 +20,7 @@ globalThis.fetch=async(url,options={})=>{
   if(mode==='challenge-frame')return new Response('<html><body><iframe src="https://www.google.com/recaptcha/api2/bframe"></iframe></body></html>');
   if(mode==='challenge-url'){const response=new Response('<html></html>');Object.defineProperty(response,'url',{value:'https://www.work24.go.kr/captcha/challenge'});return response;}
   const script=mode==='recaptcha-script'?'<script src="https://www.google.com/recaptcha/api.js?render=site-key"></script>':'';
-  if(target.pathname.includes('empDetailAuthView')){if(mode==='detail-error')throw new Error('detail unavailable');if(mode==='detail-wait')await new Promise(done=>setTimeout(done,30000));return new Response(`<html>${script}</html>`);}
+  if(target.pathname.includes('empDetailAuthView')){if(mode==='detail-error')throw new Error('detail unavailable');if(mode==='detail-wait')await new Promise(done=>setTimeout(done,30000));return new Response(`<html>${script}<dt>학력</dt><dd>고졸</dd></html>`);}
   const params=new URLSearchParams(options.body),hong=params.get('region')==='44800';
   if(mode.startsWith('pages-')){
     const page=Number(params.get('pageIndex'));

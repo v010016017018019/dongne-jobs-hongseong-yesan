@@ -64,3 +64,10 @@ test('목록 급감은 실제 이전 공고를 전부 보존하고 배포를 차
   assert.equal(jobs.length,30);
   assert.equal(providers.work24.unsafeSnapshot,true);
 });
+test('고용24의 HTTP 200 점검 이미지를 목록으로 저장하지 않는다',async t=>{
+  const {jobs,code,providers}=await run(t,'png');
+  assert.equal(code,1);
+  assert.deepEqual(jobs,[old]);
+  assert.match(providers.work24.error,/점검/);
+  assert.equal(providers.work24.pausedForAccess,false);
+});

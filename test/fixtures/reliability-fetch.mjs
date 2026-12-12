@@ -18,6 +18,7 @@ globalThis.fetch=async(url,opt={})=>{
     if(id===4||mode==="valid")return new Response(valid);
     return new Response(valid+'<iframe src="https://www.saramin.co.kr/api/jobs/job/content?rec_idx=5917200'+id+'"></iframe>');
  }
+ if(mode==="png")return new Response(new Uint8Array([137,80,78,71]),{headers:{'content-type':'image/png'}});
  if(mode==="zero")return new Response('<body><h2>서비스 점검 중</h2><script>const noResults="검색 결과가 없습니다"</script></body>');
  const hong=new URLSearchParams(opt.body).get("region")==="44800";
  return new Response(hong?'<table>'+Array.from({length:n},(_,i)=>row(i+1)).join('')+'</table>':'<p>검색 결과가 없습니다</p>');
