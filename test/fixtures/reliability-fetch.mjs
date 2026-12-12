@@ -5,8 +5,13 @@ const n=["three404","partial","stop"].includes(mode)?4:1;
 globalThis.fetch=async(url,opt={})=>{
  const u=new URL(url);
  appendFileSync(process.env.JOB_MAP_DATA_DIR+'/hits.txt',u.hostname+' '+u.pathname+' '+u.search+'\n');
+ if(u.hostname==='www.jobkorea.co.kr'){
+    if(mode==='mixed'||u.searchParams.get('local')!=='O150')return new Response('<p>검색 결과가 없습니다</p>');
+    return new Response('<div class="tplList"><table><tr class="devloopArea"><td class="tplCo"><a>기업</a></td><td class="tplTit"><strong><a href="https://www.albamon.com/jobs/detail/11223344">공고</a></strong><span class="etc"><span class="cell">충남 홍성군</span></span></td></tr></table></div>');
+ }
+ if(u.hostname==='www.albamon.com')return new Response('<body>보안문자를 입력해 주세요.</body>');
  if(u.hostname==="m.saramin.co.kr"){
-    if(mode==="challenge")return new Response("<body>보안문자를 입력해 주시기 바랍니다.</body>");
+    if(mode==="challenge"||mode==="mixed")return new Response("<body>보안문자를 입력해 주시기 바랍니다.</body>");
     if(mode==="three404"||mode==="one404")return new Response("missing",{status:404});
     return new Response('<div class="wrap_view"><div class="wrap_map_corp"><span class="txt_address">충남 홍성군 홍성읍 충서로 123</span></div></div>');
  }

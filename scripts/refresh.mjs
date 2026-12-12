@@ -1,5 +1,5 @@
 import {spawn} from 'node:child_process';
-import {appendFile,readFile} from 'node:fs/promises';
+import {appendFile,readFile,writeFile} from 'node:fs/promises';
 import {resolve} from 'node:path';
 import {setTimeout as wait} from 'node:timers/promises';
 import {refreshReport} from '../lib/refresh-report.mjs';
@@ -17,9 +17,9 @@ const {sources,paused,allPaused}=pickSources(store.providers,{
 });
 const allowPaused=automated||process.argv.includes('--allow-paused');
 const warning=process.env.GITHUB_ACTIONS==='true'?'::warning::':'';
-function collect(ids){
+function collect(ids,resetAffiliates=false){
   return new Promise((done,fail)=>{
-    const child=spawn(process.execPath,['server.mjs','--collect-only','--sources='+ids.join(',')],{cwd:root,env:process.env,stdio:'inherit',windowsHide:true});
+    const child=spawn(process.execPath,['server.mjs','--collect-only','--sources='+ids.join(','),...(resetAffiliates?['--retry-affiliates']:[])],{cwd:root,env:process.env,stdio:'inherit',windowsHide:true});
     child.once('error',fail);
     child.once('exit',code=>done(code??2));
   });
@@ -32,7 +32,7 @@ if(allPaused){
 }else if(!sources.length){
   console.log('모든 사이트를 최근 6시간 안에 조회했습니다.');
 }else{
-  let code=await collect(sources);
+  let code=await collect(sources,automated&&!scheduled&&process.env.RETRY_PAUSED==='true');
   const first=await readStore();
   if(code>1||sources.some(id=>first.providers[id]?.lastStartedAt===store.providers[id]?.lastStartedAt||!first.providers[id]?.attempt?.finishedAt))throw new Error('수집 실행이 정상적으로 끝나지 않아 게시를 중단했습니다.');
   retry=recoverable(first.providers,sources);
@@ -51,14 +51,27 @@ if(allPaused){
 
 if(automated){
   const result=await readStore();
-  const report=refreshReport(result,sources,paused,retry);
+  const newPauses=Object.keys(result.providers).filter(id=>result.providers[id].pausedForAccess&&!store.providers[id]?.pausedForAccess);
+  if(result.affiliateAccess?.pausedForAccess&&!store.affiliateAccess?.pausedForAccess)newPauses.push('albamon');
+  if(newPauses.length)process.exitCode=1;
+  const report=refreshReport(result,sources,paused,retry,newPauses);
   console.log(report);
   const unsafe=sources.some(id=>result.providers[id].unsafeSnapshot);
   const publish=!unsafe&&sources.length>0;
-  if(unsafe)process.exitCode=1;
+  const pausesOnly=unsafe&&newPauses.length>0;
+  if(unsafe){
+    process.exitCode=1;
+    if(pausesOnly){
+      for(const id of newPauses){
+        if(id==='albamon')store.affiliateAccess=result.affiliateAccess;
+        else store.providers[id]={...store.providers[id],pausedForAccess:true,collectionComplete:false,error:result.providers[id].error};
+      }
+      await writeFile(resolve(dataDir,'jobs-v7.json'),JSON.stringify(store,null,2));
+    }
+  }
   for(const id of sources){
     if(result.providers[id].warning)console.error(warning+result.providers[id].warning);
   }
   if(process.env.GITHUB_STEP_SUMMARY)await appendFile(process.env.GITHUB_STEP_SUMMARY,report);
-  if(process.env.GITHUB_OUTPUT)await appendFile(process.env.GITHUB_OUTPUT,'publish='+publish+'\n');
+  if(process.env.GITHUB_OUTPUT)await appendFile(process.env.GITHUB_OUTPUT,'publish='+publish+'\npauses_only='+pausesOnly+'\n');
 }

@@ -8,13 +8,13 @@ import {jobLink} from '../lib/providers.mjs';
 const root=resolve(import.meta.dirname,'..');
 const key='work24:VALIDATION:KTEST001';
 const old={...jobLink('https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=KTESTOLD'),company:'기존 회사',title:'기존 공고',regions:['홍성군'],sites:[],expiresAt:null};
-async function run(t,mode,{jobs=[old],details={},args=['server.mjs','--collect-only','--sources=work24']}={}){
+async function run(t,mode,{jobs=[old],details={},source='work24',args=['server.mjs','--collect-only','--sources=work24']}={}){
   const dir=await mkdtemp(resolve(root,'test-run-'));
   t.after(()=>rm(dir,{recursive:true,force:true}));
-  const providers={work24:{collectionComplete:true,detailsVerified:1,detailsTotal:1},saramin:{pausedForAccess:mode==='paused'},jobkorea:{pausedForAccess:true}};
+  const providers={work24:{collectionComplete:true,detailsVerified:1,detailsTotal:1},saramin:{pausedForAccess:mode==='paused'},jobkorea:{pausedForAccess:!source.includes('jobkorea')}};
   await writeFile(resolve(dir,'jobs-v7.json'),JSON.stringify({jobs,providers}));
   await writeFile(resolve(dir,'details-v7.json'),JSON.stringify(details));
-  const child=spawn(process.execPath,args,{cwd:root,windowsHide:true,env:{...process.env,SOURCE_CHOICE:'work24',GITHUB_EVENT_NAME:'workflow_dispatch',GITHUB_STEP_SUMMARY:resolve(dir,'summary.md'),GITHUB_OUTPUT:resolve(dir,'output'),JOB_MAP_DATA_DIR:dir,NODE_OPTIONS:'--import ./test/fixtures/reliability-fetch.mjs',FIXTURE:mode}});
+  const child=spawn(process.execPath,args,{cwd:root,windowsHide:true,env:{...process.env,SOURCE_CHOICE:source,GITHUB_EVENT_NAME:'workflow_dispatch',GITHUB_STEP_SUMMARY:resolve(dir,'summary.md'),GITHUB_OUTPUT:resolve(dir,'output'),JOB_MAP_DATA_DIR:dir,NODE_OPTIONS:'--import ./test/fixtures/reliability-fetch.mjs',FIXTURE:mode}});
   let err='';
   child.stdout.resume();
   child.stderr.on('data',c=>err+=c);
@@ -116,4 +116,18 @@ test('새 제휴 접속 대기는 선택한 사이트의 상태와 별개로 요
   assert.equal(code,1);
   assert.match(await read('summary.md'),/새 접속 확인 대기 · 사람인/);
   assert.match(await read('output'),/publish=true/);
+});
+test('급감과 제휴 접속 확인이 겹쳐도 기존 공고와 새 대기 정보만 남긴다',async t=>{
+  const jobs=Array.from({length:30},(_,i)=>({...old,id:'jobkorea:'+i,portal:'jobkorea'}));
+  const {providers,read,code,jobs:kept}=await run(t,'mixed',{jobs,source:'work24,jobkorea',args:['scripts/refresh.mjs','--workflow']});
+  assert.equal(code,1);
+  assert.deepEqual(kept,jobs);
+  assert.equal(providers.saramin.pausedForAccess,true);
+  assert.match(await read('output'),/publish=false\npauses_only=true/);
+});
+test('알바몬의 접속 확인은 잡코리아의 다음 수집을 막지 않는다',async t=>{
+  const result=await run(t,'albamon',{source:'jobkorea',args:['scripts/refresh.mjs','--workflow']});
+  assert.equal(result.providers.jobkorea.pausedForAccess,false);
+  assert.equal(result.affiliateAccess.pausedForAccess,true);
+  assert.match(await result.read('summary.md'),/새 접속 확인 대기 · 알바몬/);
 });
