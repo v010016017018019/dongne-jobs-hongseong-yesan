@@ -87,3 +87,12 @@ test('연속 실패 중단 시 이번 시도의 실패 3개와 미시도 1개를
   assert.equal(providers.work24.detailsVerified,0);
   assert.match(await read('summary.md'),/KTEST003/);
 });
+test('학력과 제목 변경은 24시간 전에도 다시 확인하고 같은 목록은 재사용한다',async t=>{
+  const row={...old,id:key,title:'공고1',location:'충남 홍성군',address:'충남 홍성군',company:'검증 회사',deadlineLabel:'마감일 원문 확인'};
+  const details={[key]:{checkedAt:new Date().toISOString(),factsVersion:5,education:'대졸'}};
+  const changed=await run(t,'valid',{jobs:[{...row,education:'대졸',title:'이전 공고'}],details});
+  assert.match(changed.hits,/empDetailAuthView/);
+  assert.equal(changed.details[key].education,'고졸');
+  const same=await run(t,'valid',{jobs:[row],details});
+  assert.doesNotMatch(same.hits,/empDetailAuthView/);
+});
