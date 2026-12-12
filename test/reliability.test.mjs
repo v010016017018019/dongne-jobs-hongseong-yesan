@@ -131,3 +131,24 @@ test('알바몬의 접속 확인은 잡코리아의 다음 수집을 막지 않�
   assert.equal(result.affiliateAccess.pausedForAccess,true);
   assert.match(await result.read('summary.md'),/새 접속 확인 대기 · 알바몬/);
 });
+test('새 제휴 링크가 실패해도 동일한 주소의 기존 좌표를 보존한다',async t=>{
+  const address='충남 홍성군 홍성읍 충서로 123';
+  const prior={address,sites:[{address,lat:36.58,lng:126.66}]};
+  const {details}=await run(t,'one404',{details:{[key]:prior}});
+  assert.deepEqual(details[key].sites,prior.sites);
+  assert.equal(details[key].originId,'saramin:59172001');
+});
+test('제휴 오류가 발생해도 다른 지역으로 바뀐 주소에 과거 좌표를 붙이지 않는다',async t=>{
+  const address='충남 홍성군 홍성읍 충서로 123';
+  const prior={address,originId:'saramin:59172001',sites:[{address,lat:36.58,lng:126.66}]};
+  const {details}=await run(t,'moved',{details:{[key]:prior}});
+  assert.equal(details[key].address,'서울 강남구 테헤란로 1');
+  assert.equal(details[key].sites.length,0);
+});
+test('캐시를 제외한 자체 상세 요청이 전부 실패하면 실패로 보고한다',async t=>{
+  const cached={factsVersion:5,checkedAt:new Date().toISOString()};
+  const details=Object.fromEntries([2,3,4].map(n=>['work24:VALIDATION:KTEST00'+n,cached]));
+  const result=await run(t,'partial',{details});
+  assert.equal(result.providers.work24.attempt.reused,3);
+  assert.equal(result.code,1);
+});

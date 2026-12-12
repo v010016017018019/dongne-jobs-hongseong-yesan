@@ -12,12 +12,13 @@ globalThis.fetch=async(url,opt={})=>{
  if(u.hostname==='www.albamon.com')return new Response('<body>보안문자를 입력해 주세요.</body>');
  if(u.hostname==="m.saramin.co.kr"){
     if(mode==="challenge"||mode==="mixed")return new Response("<body>보안문자를 입력해 주시기 바랍니다.</body>");
-    if(mode==="three404"||mode==="one404")return new Response("missing",{status:404});
+    if(mode==="three404"||mode==="one404"||mode==="moved")return new Response("missing",{status:404});
     return new Response('<div class="wrap_view"><div class="wrap_map_corp"><span class="txt_address">충남 홍성군 홍성읍 충서로 123</span></div></div>');
  }
  if(u.hostname!=="www.work24.go.kr")throw Error("unexpected hostname");
  if(u.pathname.includes('empDetailAuthView')){
     const id=Number(u.searchParams.get("wantedAuthNo").slice(-1));
+    if(mode==='moved')return new Response('<dt>근무예정지</dt><dd><p>서울 강남구 테헤란로 1</p></dd><iframe src="https://www.saramin.co.kr/api/jobs/job/content?rec_idx=59172001"></iframe>');
     const valid='<dt>학력</dt><dd>고졸</dd><dt>근무예정지</dt><dd><p>충남 홍성군 홍성읍 충서로 123</p></dd>';
     if(mode==="empty")return new Response("<html><body>서비스 점검 중</body></html>");
     if(mode==='stop'||mode==='partial'&&id===1)return new Response('Missing',{status:404});
