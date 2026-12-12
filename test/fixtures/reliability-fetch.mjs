@@ -24,4 +24,3 @@ globalThis.fetch=async(url,opt={})=>{
  const hong=new URLSearchParams(opt.body).get("region")==="44800";
  return new Response(hong?'<table>'+Array.from({length:n},(_,i)=>row(i+1)).join('')+'</table>':'<p>검색 결과가 없습니다</p>');
 };
-
