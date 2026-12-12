@@ -14,7 +14,7 @@ async function run(t,mode,{jobs=[old],details={},args=['server.mjs','--collect-o
   const providers={work24:{collectionComplete:true,detailsVerified:1,detailsTotal:1},saramin:{pausedForAccess:mode==='paused'},jobkorea:{pausedForAccess:true}};
   await writeFile(resolve(dir,'jobs-v7.json'),JSON.stringify({jobs,providers}));
   await writeFile(resolve(dir,'details-v7.json'),JSON.stringify(details));
-  const child=spawn(process.execPath,args,{cwd:root,windowsHide:true,env:{...process.env,GITHUB_STEP_SUMMARY:resolve(dir,'summary.md'),GITHUB_OUTPUT:resolve(dir,'output'),JOB_MAP_DATA_DIR:dir,NODE_OPTIONS:'--import ./test/fixtures/reliability-fetch.mjs',FIXTURE:mode}});
+  const child=spawn(process.execPath,args,{cwd:root,windowsHide:true,env:{...process.env,SOURCE_CHOICE:'work24',GITHUB_EVENT_NAME:'workflow_dispatch',GITHUB_STEP_SUMMARY:resolve(dir,'summary.md'),GITHUB_OUTPUT:resolve(dir,'output'),JOB_MAP_DATA_DIR:dir,NODE_OPTIONS:'--import ./test/fixtures/reliability-fetch.mjs',FIXTURE:mode}});
   let err='';
   child.stdout.resume();
   child.stderr.on('data',c=>err+=c);
@@ -70,4 +70,20 @@ test('고용24의 HTTP 200 점검 이미지를 목록으로 저장하지 않는�
   assert.deepEqual(jobs,[old]);
   assert.match(providers.work24.error,/점검/);
   assert.equal(providers.work24.pausedForAccess,false);
+});
+test('공고 하나의 404는 경고로 요약하고 다른 상세는 계속 수집한다',async t=>{
+  const {providers,read,code}=await run(t,'partial',{args:['scripts/refresh.mjs','--workflow']});
+  assert.equal(code,0);
+  assert.equal(providers.work24.detailsVerified,3);
+  assert.deepEqual(providers.work24.failedDetails,[key]);
+  assert.match(await read('summary.md'),/경고[\s\S]*KTEST001[\s\S]*404/);
+  assert.match(await read('output'),/publish=true/);
+});
+test('연속 실패 중단 시 이번 시도의 실패 3개와 미시도 1개를 기록한다',async t=>{
+  const {providers,read,code}=await run(t,'stop',{args:['scripts/refresh.mjs','--workflow']});
+  assert.equal(code,1);
+  assert.equal(providers.work24.failedDetails.length,3);
+  assert.equal(providers.work24.attempt.remaining,1);
+  assert.equal(providers.work24.detailsVerified,0);
+  assert.match(await read('summary.md'),/KTEST003/);
 });

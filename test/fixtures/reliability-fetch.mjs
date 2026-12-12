@@ -1,7 +1,7 @@
 import {appendFileSync} from "node:fs";
 const mode=process.env.FIXTURE;
 const row=(n)=>'<tr><td><input id="chkboxWantedAuthNo'+n+'" value="KTEST00'+n+'|VALIDATION|검증 회사|공고'+n+'"><a class="cp_name">검증 회사</a><a href="/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=KTEST00'+n+'">공고</a></td><td><ul class="emp_info_dtl"><li class="site">충남 홍성군</li></ul></td></tr>';
-const n=mode==="three404"?4:1;
+const n=["three404","partial","stop"].includes(mode)?4:1;
 globalThis.fetch=async(url,opt={})=>{
  const u=new URL(url);
  appendFileSync(process.env.JOB_MAP_DATA_DIR+'/hits.txt',u.hostname+' '+u.pathname+' '+u.search+'\n');
@@ -15,7 +15,8 @@ globalThis.fetch=async(url,opt={})=>{
     const id=Number(u.searchParams.get("wantedAuthNo").slice(-1));
     const valid='<dt>학력</dt><dd>고졸</dd><dt>근무예정지</dt><dd><p>충남 홍성군 홍성읍 충서로 123</p></dd>';
     if(mode==="empty")return new Response("<html><body>서비스 점검 중</body></html>");
-    if(id===4||mode==="valid")return new Response(valid);
+    if(mode==='stop'||mode==='partial'&&id===1)return new Response('Missing',{status:404});
+    if(id===4||mode==="valid"||mode==="partial")return new Response(valid);
     return new Response(valid+'<iframe src="https://www.saramin.co.kr/api/jobs/job/content?rec_idx=5917200'+id+'"></iframe>');
  }
  if(mode==="png")return new Response(new Uint8Array([137,80,78,71]),{headers:{'content-type':'image/png'}});
