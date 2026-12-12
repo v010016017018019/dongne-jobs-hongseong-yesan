@@ -40,7 +40,7 @@ jobs:
       - name: Validate publishable snapshot
         run: npm run build
       - name: Save public data for Vercel Git deployments
-        if: github.ref == 'refs/heads/main'
+        if: github.ref == 'refs/heads/main' && steps.refresh.outputs.publish == 'true'
         run: |
           git add -- data/jobs-v7.json data/details-v7.json data/discovery-v7.json data/history-v7.json data/origins-v7.json
           if git diff --cached --quiet; then
@@ -49,10 +49,9 @@ jobs:
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git commit -m 'Refresh public recruitment listings'
-          git pull --rebase origin main
           git push
       - name: Report incomplete source checks
         if: steps.refresh.outcome == 'failure'
         run: |
-          echo 'One or more source checks failed. Confirmed updates and the last usable listings were preserved; see the site verification panel.'
+          echo '::error::수집 중단 또는 원문 조회 실패. 실행 요약과 데이터 저장 단계에서 게시 여부를 확인하세요.'
           exit 1
