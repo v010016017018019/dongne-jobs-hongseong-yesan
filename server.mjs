@@ -9,6 +9,7 @@ import {verifiedJobs,qualitySummary} from './lib/quality.mjs';
 import {REFRESH_INTERVAL_MS,NEW_WINDOW_MS,nextCheckAt,createAutoRefresh,emptyDiscovery,recordDiscovery,applyDiscovery} from './lib/freshness.mjs';
 import {emptyPersonal,updatePersonal,canonicalizePersonal} from './lib/personal.mjs';
 import {historyRows,emptyHistory,reconcileHistory,archivedJobs} from './lib/history.mjs';
+import {listingChanged} from './lib/listing.mjs';
 import {publicFacts} from './lib/facts.mjs';
 
 const root=dirname(fileURLToPath(import.meta.url)),dataDir=resolve(process.env.JOB_MAP_DATA_DIR||resolve(root,'data'));
@@ -122,7 +123,7 @@ async function readDetail(job){
   }
   return {html,detail};
 }
-async function verifyDetail(job,meta){
+async function verifyDetail(job,meta,changed){
   const {html,detail}=await readDetail(job);
   const base={...detail,checkedAt:new Date().toISOString()};
   if(job.affiliate!=='고용24'&&job.portal!=='work24')return base;
@@ -140,7 +141,7 @@ async function verifyDetail(job,meta){
   const cached=detailCache[linked.id];
   const linkedJob={...job,...linked,affiliate:undefined,regions:store.jobs.find(item=>item.id===linked.id)?.regions||job.regions};
   try{
-    const fresh=cached&&!cached.verificationError&&!cached.affiliateError&&cached.factsVersion===5&&Date.now()-Date.parse(cached.checkedAt)<86400000;
+    const fresh=!changed&&cached&&!cached.verificationError&&!cached.affiliateError&&cached.factsVersion===5&&Date.now()-Date.parse(cached.checkedAt)<86400000;
     const extra=fresh?cached:(await readDetail(linkedJob)).detail;
     const merged={...base,...extra,...origin,checkedAt:base.checkedAt,closed:base.closed||extra.closed};
     if(!extra.address)merged.address=base.address;
@@ -203,7 +204,16 @@ async function collect(maxPages=100,portals=Object.keys(PORTALS),force=false,tri
         delete meta.listOnly;
         Object.assign(meta,{fetchedAt:at,totals,pages,truncated,lastAttemptTruncated:[],lastChanges:{at,added,removed:0}});
         await saveJson('discovery-v7.json',discovery);await saveJson('jobs-v7.json',store);
-        const pending=jobs.filter(job=>(!overrides[job.id]||detailCache[job.id]?.factsVersion!==5)&&(force||job.affiliate==='고용24'&&origins[job.id]&&!detailCache[job.id]?.originId||detailCache[job.id]?.factsVersion!==5||!detailCache[job.id]?.checkedAt||detailCache[job.id]?.verificationError||detailCache[job.id]?.affiliateError||Date.now()-Date.parse(detailCache[job.id].checkedAt)>86400000));
+        const prior=new Map(previous.map(job=>[job.id,job]));
+        const changed=new Set(jobs.filter(job=>listingChanged(prior.get(job.id),job)).map(job=>job.id));
+        const pending=jobs.filter(job=>{
+          const cached=detailCache[job.id];
+          if(changed.has(job.id)||force||cached?.factsVersion!==5||cached.verificationError||cached.affiliateError)return true;
+          if(job.affiliate==='고용24'&&origins[job.id]&&!cached.originId)return true;
+          return !cached.checkedAt||Date.now()-Date.parse(cached.checkedAt)>=86400000;
+        });
+        const priority=job=>changed.has(job.id)?0:!detailCache[job.id]?.checkedAt?1:2;
+        pending.sort((a,b)=>priority(a)-priority(b));
         progress.total=pending.length;
         attempt.phase=progress.phase='근무지 재검증';
         meta.detailsTotal=jobs.length;
@@ -214,7 +224,7 @@ async function collect(maxPages=100,portals=Object.keys(PORTALS),force=false,tri
         for(const job of pending){
           attempt.remaining--;
           try{
-            detailCache[job.id]=await verifyDetail(job,meta);
+            detailCache[job.id]=await verifyDetail(job,meta,changed.has(job.id)||force);
             consecutiveFailures=0;
             attempt.checked++;
             meta.detailsVerified++;
