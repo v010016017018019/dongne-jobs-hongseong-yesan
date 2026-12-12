@@ -73,3 +73,11 @@ test('제휴공고는 고용24 상세 링크와 알바몬의 실제 근무지 �
   const data={props:{pageProps:{data:{viewData:{workingAddress:'충남 홍성군 도청대로 50',latitude:36.609081,longitude:126.663948,companyAddress:'서울 강서구 염창동',allTime:true,deleted:false,closeStat:false,postStatus:{key:'OPEN'}}}}}};
   const parsed=parseJobkoreaAffiliateDetail(`<script id="__NEXT_DATA__" type="application/json">${JSON.stringify(data)}</script>`,['홍성군'],'알바몬');assert.equal(parsed.sites.length,1);assert.equal(parsed.sites[0].address,'충남 홍성군 도청대로 50');assert.equal(parsed.expiresAt,null);assert.equal(parsed.closed,false);
 });
+test('잡코리아의 복수 근무지 중 해당 군의 주소를 선택하고 타 지역 좌표는 쓰지 않는다',()=>{
+  const jobLocation=[{address:{streetAddress:'서울 강남구 본사로 1'}},{address:{addressRegion:'충청남도',addressLocality:'예산군',streetAddress:'예산읍 예산로 10'}}];
+  const html='<script type="application/ld+json">'+JSON.stringify({'@type':'JobPosting',jobLocation})+'</script>';
+  const job=parseJobkoreaDetail(html,['예산군']);
+  assert.equal(job.address,'충청남도 예산군 예산읍 예산로 10');
+  assert.equal(job.sites.length,0);
+  assert.equal(job.multiArea,true);
+});

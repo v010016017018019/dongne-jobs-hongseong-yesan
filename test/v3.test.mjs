@@ -44,3 +44,25 @@ test('고용24 제휴 iframe의 실제 사람인 공고 번호를 사용한다',
 test('CSV는 원문 링크·한글·따옴표를 보존하고 수식 실행 문자열을 중화한다',()=>{
   const csv=jobsCsv(groupJobs([base('a','work24',{company:'=1+1',title:'"주간" 사무원',sites:[site]})]));assert.ok(csv.startsWith('\ufeff'));assert.ok(csv.includes('"\'=1+1"'));assert.ok(csv.includes('""주간""'));assert.ok(csv.includes('https://example.test/a'));
 });
+test('최근 30일 안의 공개 근무지 이력만 동일 주소에 연결하고 충돌·이전 자료는 제외한다',()=>{
+  const now=Date.parse('2026-12-12T01:00:00Z'),id='saramin:123456';
+  const history={[id]:{id,portal:'saramin',present:false,url:'https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=123456'}};
+  const jobs=[base('jobkorea:2','jobkorea',{address:site.address})];
+  const details=(days,source='사람인 근무지')=>({[id]:{sites:[{...site,source,confirmedAt:new Date(now-days*86400000).toISOString()}]}});
+  const from=ds=>verifiedJobs(jobs,ds,{},now,history)[0];
+  assert.equal(from(details(2)).sites[0].referenceUrl,history[id].url);
+  assert.equal(from(details(2)).sites[0].verification,'address-match');
+  assert.equal(from(details(31)).sites.length,0);
+  assert.equal(from(details(2,'직접 확인한 근무지')).sites.length,0);
+  assert.equal(from(details(2,'출처 불명')).sites.length,0);
+  const conflict=details(2);
+  conflict[id].sites.push({...conflict[id].sites[0],lat:36.6});
+  assert.equal(from(conflict).coordinateConflict,true);
+});
+test('실제 지역 주소와 광역 모집, 지역 밖 근무지 필터를 구분한다',()=>{
+  const rows=verifiedJobs([base('a','jobkorea',{address:site.address}),base('b','jobkorea',{location:'충남 홍성군 외',address:'서울시 종로구 세종대로 1'}),base('c','work24',{location:'충남 홍성군'})]);
+  const ids=scope=>filterJobs(rows,{portal:'all',region:'all',experience:'all',scope}).map(j=>j.id);
+  assert.deepEqual(ids('confirmed'),['a']);
+  assert.deepEqual(ids('multi'),['b']);
+  assert.deepEqual(ids('local'),['a','c']);
+});
