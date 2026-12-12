@@ -96,3 +96,24 @@ test('학력과 제목 변경은 24시간 전에도 다시 확인하고 같은 �
   const same=await run(t,'valid',{jobs:[row],details});
   assert.doesNotMatch(same.hits,/empDetailAuthView/);
 });
+test('동일 제휴처 404 시 기존 급여와 검증한 좌표의 시각을 유지한다',async t=>{
+  const checkedAt='2026-01-01T01:00:00Z';
+  const prior={originId:'saramin:59172001',checkedAt,factsVersion:5,salary:'월급 300만원',address:'충남 홍성군 홍성읍 충서로 123',sites:[{address:'충남 홍성군 홍성읍 충서로 123',lat:36.58,lng:126.66,confirmedAt:checkedAt}]};
+  const {details}=await run(t,'one404',{details:{[key]:prior}});
+  assert.equal(details[key].salary,prior.salary);
+  assert.equal(details[key].checkedAt,prior.checkedAt);
+  assert.deepEqual(details[key].sites,prior.sites);
+  assert.equal(details[key].education,'고졸');
+});
+test('중단된 실행에서 아직 확인하지 못한 변경 공고를 다음 실행으로 넘긴다',async t=>{
+  const jobs=Array.from({length:4},(_,i)=>({...old,id:'work24:VALIDATION:KTEST00'+(i+1),title:'변경 전'}));
+  const details=Object.fromEntries(jobs.map(j=>[j.id,{factsVersion:5,checkedAt:new Date().toISOString()}]));
+  const result=await run(t,'stop',{jobs,details});
+  assert.ok(result.providers.work24.pendingChanges.includes(jobs[3].id));
+});
+test('새 제휴 접속 대기는 선택한 사이트의 상태와 별개로 요약하고 저장한다',async t=>{
+  const {read,code}=await run(t,'challenge',{args:['scripts/refresh.mjs','--workflow']});
+  assert.equal(code,1);
+  assert.match(await read('summary.md'),/새 접속 확인 대기 · 사람인/);
+  assert.match(await read('output'),/publish=true/);
+});
