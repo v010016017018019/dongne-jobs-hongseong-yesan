@@ -9,6 +9,8 @@ import {verifiedJobs,qualitySummary} from './lib/quality.mjs';
 import {REFRESH_INTERVAL_MS,NEW_WINDOW_MS,nextCheckAt,createAutoRefresh,emptyDiscovery,recordDiscovery,applyDiscovery} from './lib/freshness.mjs';
 import {emptyPersonal,updatePersonal,canonicalizePersonal} from './lib/personal.mjs';
 import {historyRows,emptyHistory,reconcileHistory,archivedJobs} from './lib/history.mjs';
+import {exactAddressKey} from './public/model.js';
+import {listingChanged} from './lib/listing.mjs';
 import {publicFacts} from './lib/facts.mjs';
 
 const root=dirname(fileURLToPath(import.meta.url)),dataDir=resolve(process.env.JOB_MAP_DATA_DIR||resolve(root,'data'));
@@ -35,7 +37,7 @@ if(!detailCache){const legacy=await readJson('details.json',{});detailCache=Obje
 if(!manual){const legacy=await readJson('manual.json',[]);manual=legacy.map(job=>({...job,...jobLink(job.url),source:'saramin',manual:true}));await saveJson('manual-v7.json',manual);}
 if(!overrides){const legacy=await readJson('locations.json',{});overrides=Object.fromEntries(Object.entries(legacy).map(([key,value])=>[`saramin:${key}`,value]));await saveJson('locations-v7.json',overrides);}
 for(const portal of Object.keys(PORTALS))store.providers[portal]||=emptyMeta();
-for(const meta of Object.values(store.providers))if(meta.collectionComplete===false&&!meta.listOnly){meta.interrupted=true;meta.error=meta.error||'이전 조회가 중단됐습니다. 저장된 자료를 표시합니다. 공고 가져오기로 이어서 확인하세요.';}
+for(const meta of Object.values(store.providers))if(meta.collectionComplete===false&&!meta.listOnly&&!meta.attempt?.finishedAt){meta.interrupted=true;meta.error=meta.error||'이전 조회가 중단됐습니다. 저장된 자료를 표시합니다. 공고 가져오기로 이어서 확인하세요.';}
 let discovery=await readJson('discovery-v7.json',null),settings=await readJson('settings-v7.json',{autoRefresh:true});
 let origins=await readJson('origins-v7.json',{});
 for(const [id,detail]of Object.entries(detailCache))if(detail.originId&&detail.originUrl&&!origins[id])origins[id]={originId:detail.originId,originUrl:detail.originUrl,sourceCheckedAt:detail.checkedAt};
@@ -48,7 +50,7 @@ let historyQueue=Promise.resolve();
 function refreshHistory(force=false){const task=historyQueue.then(async()=>{const rows=historyRows(mergeJobs([...store.jobs,...manual]),detailCache,overrides);await mutatePersonal(value=>canonicalizePersonal(value,[...Object.values(history.snapshots),...rows]));const result=reconcileHistory(history,rows,new Date().toISOString(),[...personal.savedIds,...Object.keys(personal.applications)]);if(force||result.addedEvents.length){await saveJson('history-v7.json',result.history);history=result.history;}});historyQueue=task.catch(()=>{});return task;}
 await refreshHistory();
 let status={running:false,portal:null,phase:'',completed:0,total:0,error:'',lastStartedAt:null};
-function getJobs(){return applyDiscovery(verifiedJobs(mergeJobs([...store.jobs,...manual]),detailCache,overrides),discovery);}
+function getJobs(){return applyDiscovery(verifiedJobs(mergeJobs([...store.jobs,...manual]),detailCache,overrides,Date.now(),history.snapshots),discovery);}
 function automaticStatus(){const providers=Object.entries(PORTALS).map(([id,label])=>({id,label,pausedForAccess:Boolean(store.providers[id].pausedForAccess),nextCheckAt:store.providers[id].pausedForAccess?null:new Date(Math.max(Date.now(),nextCheckAt(store.providers[id]))).toISOString(),lastSuccessAt:store.providers[id].fetchedAt||null,lastAttemptAt:store.providers[id].lastStartedAt||null,error:store.providers[id].error||''}));return {enabled:settings.autoRefresh,intervalHours:REFRESH_INTERVAL_MS/3600000,newDays:NEW_WINDOW_MS/86400000,nextCheckAt:settings.autoRefresh?providers.map(p=>p.nextCheckAt).filter(Boolean).sort()[0]||null:null,providers};}
 const publicConfig=()=>({tileUrl,tileAttribution,localOnly:true,version:'7.0.0',portals:PORTALS});
 function payload(){
@@ -56,7 +58,12 @@ function payload(){
   return {...publicConfig(),jobs,providers,status,personal,historyInitializedAt:history.initializedAt,historyCount:history.events.length,automatic:automaticStatus(),newCount:new Set(jobs.filter(job=>job.isNew).map(job=>job.canonicalId)).size,quality:qualitySummary(jobs),fetchedAt:providers.map(provider=>provider.fetchedAt).filter(Boolean).sort().at(-1)||null};
 }
 const delay=ms=>new Promise(r=>setTimeout(r,ms));
-const portalFetch=new Map();
+const portalFetch=new Map(),blocked=new Map();
+const requestLabels={...PORTALS,albamon:'알바몬'};
+function accessState(portal){
+  if(portal==='albamon')return store.affiliateAccess??={pausedForAccess:false};
+  return store.providers[portal];
+}
 const transientNetworkCodes=new Set(['EAI_AGAIN','ECONNRESET','ECONNREFUSED','ETIMEDOUT','EPIPE','ENETUNREACH','EHOSTUNREACH','UND_ERR_CONNECT_TIMEOUT','UND_ERR_HEADERS_TIMEOUT','UND_ERR_SOCKET']);
 const networkAttempts=3;
 function transientNetworkCode(error){
@@ -66,14 +73,16 @@ function transientNetworkCode(error){
 }
 function networkFailure(error,label,attempt){
   const code=transientNetworkCode(error);
-  if(!code||attempt===networkAttempts)throw new Error(`${label}에 연결하지 못했습니다${code?` (${code}, ${attempt}회 시도)`:''}. 잠시 후 다시 조회해 주세요.`);
+  if(!code||attempt===networkAttempts)throw Object.assign(new Error(`${label}에 연결하지 못했습니다${code?` (${code}, ${attempt}회 시도)`:''}. 잠시 후 다시 조회해 주세요.`),{networkFailure:Boolean(code)});
   if(process.argv.includes('--collect-only'))console.error(`[수집] ${label} 네트워크 오류 (${code}) · 재시도 ${attempt}/${networkAttempts-1}`);
 }
 function publicHtml(request,portal){
   if(!portalFetch.has(portal))portalFetch.set(portal,{lastRequest:0,queue:Promise.resolve()});
   const fetchState=portalFetch.get(portal);
   const task=fetchState.queue.then(async()=>{
-    const label=PORTALS[portal],requestInterval=portal==='jobkorea'?3500:1200;
+    const label=requestLabels[portal],requestInterval=['jobkorea','albamon'].includes(portal)?3500:1200;
+    if(accessState(portal).pausedForAccess)throw Object.assign(new Error(label+' 접속 확인 대기 중'),{alreadyPaused:true});
+    if(blocked.has(portal))throw blocked.get(portal);
     let response;
     for(let attempt=1;attempt<=networkAttempts;attempt++){
       // Work24's form POST only reads search results. All retries share the portal queue and rate limit.
@@ -81,9 +90,12 @@ function publicHtml(request,portal){
       fetchState.lastRequest=Date.now();
       try{response=await fetch(request.url,{method:request.method||'GET',body:request.body,headers:{'User-Agent':'HongseongYesanLocalJobMap/7.0 (personal local job map)',Accept:'text/html','Accept-Language':'ko-KR',...(request.body?{'Content-Type':'application/x-www-form-urlencoded'}:{}),...request.headers},signal:AbortSignal.timeout(20000)});break;}catch(error){networkFailure(error,label,attempt);}
     }
-    if(!response.ok)throw new Error(`${label} 접속 실패(HTTP ${response.status}). 해당 사이트 조회를 중단했습니다.`);
+    if(!response.ok)throw new Error(`${label} 접속 실패(HTTP ${response.status}).`);
     if(/jkConfirm\.aspx|captcha/i.test(response.url||''))throw new Error(`${label}에서 접속 확인을 요청했습니다. 자동 조회를 중지하고 기존 자료를 표시합니다.`);
     // Do not retry an interrupted body: it could contain an unread access challenge.
+    if(/^(image|audio|video)\/|^application\/(?:pdf|octet-stream)/i.test(response.headers?.get('content-type')||'')){
+      throw Object.assign(new Error(label+' 공고 대신 점검 안내 또는 다른 형식의 응답을 받았습니다.'),{invalidResponse:true});
+    }
     const html=await response.text();
     if(html.length>5000000)throw new Error(`${label}에서 접속 확인을 요청했습니다. 자동 조회를 중지하고 기존 자료를 표시합니다.`);
     let captchaChallenge=false;
@@ -94,23 +106,107 @@ function publicHtml(request,portal){
     }
     if(/access denied|비정상적인 접근/i.test(html.slice(0,5000))||captchaChallenge||/보안정책에\s*의하여|보안문자(?:를)?\s*입력/.test(html))throw new Error(`${label}에서 접속 확인을 요청했습니다. 자동 조회를 중지하고 기존 자료를 표시합니다.`);
     return html;
-  });fetchState.queue=task.catch(()=>{});return task;
+  }).catch(error=>{
+    if(error.alreadyPaused)throw error;
+    if(/접속 확인/.test(error.message)){
+      Object.assign(accessState(portal),{pausedForAccess:true,collectionComplete:false,error:error.message});
+    }
+    if(error.networkFailure||error.invalidResponse||/접속 확인|HTTP (?:403|429|503)/.test(error.message))blocked.set(portal,error);
+    throw error;
+  });
+  fetchState.queue=task.catch(()=>{});
+  return task;
+}
+async function readDetail(job){
+  const html=await publicHtml(detailRequest(job),job.affiliate==='알바몬'?'albamon':job.portal);
+  const detail={...parsePortalDetail(job,html),...publicFacts(job,html)};
+  if(!detail.closed&&!detail.address&&!detail.sites?.length&&!detail.title&&!detail.education&&!detail.salary&&!detail.employment){
+    const $=load(html);
+    const markers=job.portal==='saramin'?'.wrap_view,.wrap_recruit_view,.job_view,.wrap_map_corp':
+      job.portal==='work24'?'iframe[src*="/api/jobs/job/content"],[onclick*="f_showWorkLocationMap"]':
+      'iframe[src*="empDetailAuthView"],.artWork,#__NEXT_DATA__';
+    if(!$(markers).length)throw new Error(PORTALS[job.portal]+' 상세공고 본문을 확인하지 못했습니다.');
+  }
+  return {html,detail};
+}
+async function verifyDetail(job,meta,changed){
+  const previous=detailCache[job.id];
+  if(job.affiliate==='알바몬'){
+    try{
+      const {detail}=await readDetail(job);
+      return {...detail,checkedAt:new Date().toISOString()};
+    }catch(error){
+      meta.affiliateFailures.push({id:job.id,target:'albamon',originId:job.id,error:error.message});
+      return {...previous,affiliateError:error.message};
+    }
+  }
+  const {html,detail}=await readDetail(job);
+  const base={...detail,checkedAt:new Date().toISOString()};
+  if(job.affiliate!=='고용24'&&job.portal!=='work24')return base;
+  const published=job.affiliate==='고용24'?affiliatedWork24Url(html):affiliatedSaraminUrl(html);
+  let linked=published;
+  if(!linked&&job.affiliate==='고용24'&&origins[job.id]?.originUrl){
+    try{
+      const previous=jobLink(origins[job.id].originUrl);
+      if(previous.portal==='work24')linked=previous;
+    }catch{}
+  }
+  if(!linked)return base;
+  if(published)origins[job.id]={originId:linked.id,originUrl:linked.url,sourceCheckedAt:base.checkedAt};
+  const origin={originId:linked.id,originUrl:linked.url,originEvidence:published?'공개 제휴 원문 링크':'이전에 확인한 제휴 링크로 원문 재확인',originSourceCheckedAt:origins[job.id]?.sourceCheckedAt};
+  const cached=detailCache[linked.id];
+  const linkedJob={...job,...linked,affiliate:undefined,regions:store.jobs.find(item=>item.id===linked.id)?.regions||job.regions};
+  try{
+    const fresh=!changed&&!store.providers[linked.portal].pendingChanges?.includes(linked.id)&&cached&&!cached.verificationError&&!cached.affiliateError&&cached.factsVersion===5&&Date.now()-Date.parse(cached.checkedAt)<86400000;
+    const extra=fresh?cached:(await readDetail(linkedJob)).detail;
+    const merged={...base,...extra,...origin,checkedAt:base.checkedAt,closed:base.closed||extra.closed};
+    if(!extra.address)merged.address=base.address;
+    if(!extra.sites?.length)merged.sites=base.sites;
+    return merged;
+  }catch(error){
+    meta.affiliateFailures.push({id:job.id,target:linked.portal,originId:linked.id,error:error.message});
+    const sameOrigin=previous?.originId===linked.id;
+    const kept={...base,...(published?origin:{}),affiliateError:error.message};
+    if(!previous)return kept;
+    if(sameOrigin){
+      for(const field of ['salary','education','employment','experience']){
+        if(!kept[field]&&!job[field]&&previous[field])kept[field]=previous[field];
+      }
+      Object.assign(kept,origin,{checkedAt:previous.checkedAt,parentCheckedAt:base.checkedAt});
+    }
+    const listed=exactAddressKey(job.address)?job.address:'';
+    if(!kept.address)kept.address=listed||'';
+    const address=exactAddressKey(kept.address);
+    if(!kept.sites?.length&&address){
+      kept.sites=(previous.sites||[]).filter(site=>exactAddressKey(site.address)===address);
+    }else if(!kept.address&&sameOrigin&&!changed){
+      kept.address=previous.address;
+      kept.sites=previous.sites;
+    }
+    return kept;
+  }
 }
 async function collect(maxPages=100,portals=Object.keys(PORTALS),force=false,trigger='manual'){
+  blocked.clear();
+  if(process.argv.includes('--retry-affiliates')&&portals.includes('jobkorea'))delete store.affiliateAccess;
   status={running:true,portal:null,phase:'사이트별 공고와 근무지 재검증 중',completed:0,total:0,error:'',lastStartedAt:new Date().toISOString(),trigger,progress:{}};
   const paused=trigger==='automatic'?Object.keys(PORTALS).filter(portal=>store.providers[portal].pausedForAccess&&!portals.includes(portal)):[];
   const errors=paused.map(portal=>`${PORTALS[portal]} 접속 확인 대기 중입니다. 기존 자료를 표시합니다.`);
   try{
     await Promise.all(portals.map(async portal=>{
       const label=PORTALS[portal],meta=store.providers[portal],progress={phase:'목록 확인 중',completed:0,total:0,running:true},previous=store.jobs.filter(job=>job.portal===portal);status.progress[portal]=progress;
-      meta.lastStartedAt=new Date().toISOString();meta.error='';meta.interrupted=false;meta.pausedForAccess=false;meta.collectionComplete=false;meta.trigger=trigger;meta.detailsFinishedAt=null;await saveJson('jobs-v7.json',store);
+      const attempt={listComplete:false,affiliateOnlyFailed:0,phase:'목록',checked:0,reused:0,remaining:0,issues:[],finishedAt:null};
+      Object.assign(meta,{attempt,networkFailure:false,unsafeSnapshot:false,affiliateFailures:[],failedDetails:[],
+        detailsVerified:0,detailsTotal:0,lastStartedAt:new Date().toISOString(),error:'',warning:'',
+        interrupted:false,pausedForAccess:false,collectionComplete:false,trigger,detailsFinishedAt:null});
+      await saveJson('jobs-v7.json',store);
       const update=()=>{status.completed=Object.values(status.progress).reduce((sum,p)=>sum+p.completed,0);status.total=Object.values(status.progress).reduce((sum,p)=>sum+p.total,0);};
       try{
         const collected=[],totals={},pages={},truncated=[];
         for(const region of ['홍성군','예산군']){
           const seen=new Set();pages[region]=0;
           for(let page=1;page<=maxPages;page++){
-            progress.phase=`${region} 목록 ${page}페이지`;
+            attempt.phase=progress.phase=`${region} 목록 ${page}페이지`;
             const parsed=parsePortalList(portal,await publicHtml(listRequest(portal,region,page),portal),region);
             if(page===1)totals[region]=parsed.total;
             const fingerprint=parsed.jobs.map(job=>job.id).join(',');
@@ -126,53 +222,104 @@ async function collect(maxPages=100,portals=Object.keys(PORTALS),force=false,tri
         }
         const jobs=mergeJobs(collected);
         if(truncated.length){meta.lastAttemptPages=pages;meta.lastAttemptTruncated=truncated;throw new Error(`${label} 목록을 끝까지 확인하지 못했습니다. 기존 공고를 유지합니다. (${truncated.join(' · ')})`);}
+        for(const region of ['홍성군','예산군']){
+          const before=previous.filter(j=>j.regions.includes(region)).length;
+          const after=jobs.filter(j=>j.regions.includes(region)).length;
+          if(before>=20&&after*2<before){
+            meta.unsafeSnapshot=true;
+            throw new Error(label+' '+region+' 목록 급감 ('+before+'건 → '+after+'건). 기존 자료를 유지합니다.');
+          }
+        }
         const at=new Date().toISOString(),ids=new Set(jobs.map(job=>job.id));
         const added=jobs.filter(job=>!Object.hasOwn(discovery.firstSeenById,job.id)).length;
         const removed=previous.filter(job=>!ids.has(job.id));
-        store.jobs=[...store.jobs.filter(job=>job.portal!==portal),...jobs,...removed];
+        store.jobs=[...store.jobs.filter(job=>job.portal!==portal),...jobs,...removed.map(job=>({...job,retained:true}))];
         recordDiscovery(discovery,mergeJobs([...store.jobs,...manual]),detailCache,at);
+        attempt.listComplete=true;
         delete meta.listOnly;
         Object.assign(meta,{fetchedAt:at,totals,pages,truncated,lastAttemptTruncated:[],lastChanges:{at,added,removed:0}});
+        const prior=new Map(previous.map(job=>[job.id,job]));
+        const changed=new Set((meta.pendingChanges||[]).filter(id=>ids.has(id)));
+        for(const job of jobs)if(listingChanged(prior.get(job.id),job))changed.add(job.id);
+        meta.pendingChanges=[...changed];
         await saveJson('discovery-v7.json',discovery);await saveJson('jobs-v7.json',store);
-        const pending=jobs.filter(job=>(!overrides[job.id]||detailCache[job.id]?.factsVersion!==5)&&(force||job.affiliate==='고용24'&&origins[job.id]&&!detailCache[job.id]?.originId||detailCache[job.id]?.factsVersion!==5||!detailCache[job.id]?.checkedAt||detailCache[job.id]?.verificationError||Date.now()-Date.parse(detailCache[job.id].checkedAt)>86400000));
-        progress.total=pending.length;progress.phase='근무지 재검증';meta.detailsTotal=jobs.length;update();
-        let consecutiveFailures=0;const failed=[];
+        const pending=jobs.filter(job=>{
+          const cached=detailCache[job.id];
+          if(changed.has(job.id)||force||cached?.factsVersion!==5||cached.verificationError||cached.affiliateError)return true;
+          if(job.affiliate==='고용24'&&origins[job.id]&&!cached.originId)return true;
+          return !cached.checkedAt||Date.now()-Date.parse(cached.checkedAt)>=86400000;
+        });
+        const priority=job=>changed.has(job.id)?0:!detailCache[job.id]?.checkedAt?1:2;
+        pending.sort((a,b)=>priority(a)-priority(b));
+        progress.total=pending.length;
+        attempt.phase=progress.phase='근무지 재검증';
+        meta.detailsTotal=jobs.length;
+        attempt.remaining=pending.length;
+        attempt.reused=meta.detailsVerified=jobs.length-pending.length;
+        update();
+        let consecutiveFailures=0;
         for(const job of pending){
-          try {
-          const html=await publicHtml(detailRequest(job),portal);let detail={...parsePortalDetail(job,html),...publicFacts(job,html)};
-          if(job.affiliate==='고용24'||job.portal==='work24') {
-            const published=job.affiliate==='고용24'?affiliatedWork24Url(html):affiliatedSaraminUrl(html);
-            let linked=published;
-            if(!linked&&job.affiliate==='고용24'&&origins[job.id]?.originUrl){try{const previous=jobLink(origins[job.id].originUrl);if(previous.portal==='work24')linked=previous;}catch{}}
-            if(linked) {
-              if(published)origins[job.id]={originId:linked.id,originUrl:linked.url,sourceCheckedAt:new Date().toISOString()};
-              const linkedJob={...job,...linked,affiliate:undefined,regions:store.jobs.find(item=>item.id===linked.id)?.regions||job.regions},cached=detailCache[linked.id];
-              if(cached&&!cached.verificationError&&cached.factsVersion===5&&Date.now()-Date.parse(cached.checkedAt)<86400000)detail={...cached};else {const linkedHtml=await publicHtml(detailRequest(linkedJob),linked.portal);detail={...parsePortalDetail(linkedJob,linkedHtml),...publicFacts(linkedJob,linkedHtml)};}
-              detail={...detail,originId:linked.id,originUrl:linked.url,originEvidence:published?'공개 제휴 원문 링크':'이전에 확인한 제휴 링크로 원문 재확인',originSourceCheckedAt:origins[job.id]?.sourceCheckedAt};
+          attempt.remaining--;
+          try{
+            detailCache[job.id]=await verifyDetail(job,meta,changed.has(job.id)||force);
+            consecutiveFailures=0;
+            if(!detailCache[job.id].affiliateError)changed.delete(job.id);
+            if(job.affiliate==='알바몬'&&detailCache[job.id].affiliateError)attempt.affiliateOnlyFailed++;
+            else{
+              attempt.checked++;
+              meta.detailsVerified++;
             }
+          }catch(error){
+            meta.failedDetails.push(job.id);
+            attempt.issues.push({id:job.id,error:error.message});
+            detailCache[job.id]={...detailCache[job.id],verificationError:error.message};
+            if(error.networkFailure||error.invalidResponse||/접속 확인|구조 변경|접근 제한|HTTP (?:403|429|503)/.test(error.message))throw error;
+            if(++consecutiveFailures>=3){
+              throw Object.assign(new Error(label+' 상세공고 연결이 연속 3회 실패했습니다. 확인한 데이터와 진행 기록을 저장했습니다.'),{networkFailure:error.networkFailure});
+            }
+          }finally{
+            progress.completed++;
+            update();
           }
-          detailCache[job.id]={...detail,checkedAt:new Date().toISOString()};consecutiveFailures=0;
-          }catch(error) {
-            if(/접속 확인|구조 변경|접근 제한|HTTP (?:403|429|503)/.test(error.message))throw error;
-            failed.push(job.id);consecutiveFailures++;detailCache[job.id]={...detailCache[job.id],verificationError:error.message};
-            if(consecutiveFailures>=3)throw new Error(`${label} 상세공고 연결이 연속 3회 실패했습니다. 확인한 데이터와 진행 기록을 저장했습니다.`);
+          if(progress.completed%10===0){
+            meta.pendingChanges=[...changed];
+            await saveJson('details-v7.json',detailCache);
+            await saveJson('jobs-v7.json',store);
           }
-          progress.completed++;update();
-          if(progress.completed%10===0){meta.detailsVerified=jobs.filter(item=>overrides[item.id]||detailCache[item.id]?.checkedAt&&!detailCache[item.id]?.verificationError).length;await saveJson('details-v7.json',detailCache);await saveJson('jobs-v7.json',store);}
         }
-        recordDiscovery(discovery,mergeJobs([...store.jobs,...manual]),detailCache);
-        await saveJson('discovery-v7.json',discovery);await saveJson('details-v7.json',detailCache);
-        meta.failedDetails=failed;meta.detailsVerified=jobs.filter(item=>overrides[item.id]||detailCache[item.id]?.checkedAt&&!detailCache[item.id]?.verificationError).length;
-        meta.collectionComplete=!truncated.length&&!failed.length;meta.detailsFinishedAt=new Date().toISOString();progress.phase=failed.length?`${failed.length}개 재확인 필요`:'검증 완료';
-        if(failed.length){meta.error=`${label} 상세공고 ${failed.length}개 재확인 필요`;errors.push(meta.error);}
-        else{store.jobs=[...store.jobs.filter(job=>job.portal!==portal),...jobs];meta.lastChanges.removed=removed.length;}
-      }catch(error){meta.error=error.message;if(/접속 확인/.test(error.message))meta.pausedForAccess=true;errors.push(error.message);recordDiscovery(discovery,mergeJobs([...store.jobs,...manual]),detailCache);await saveJson('discovery-v7.json',discovery);await saveJson('details-v7.json',detailCache);}
+        meta.pendingChanges=[...changed];
+        const failures=meta.failedDetails.length;
+        meta.detailsFinishedAt=new Date().toISOString();
+        meta.collectionComplete=!meta.pausedForAccess&&!failures;
+        if(failures){
+          const message=label+' 상세공고 '+failures+'개 재확인 필요';
+          if(!attempt.checked||failures>Math.max(2,Math.floor(jobs.length*.05)))throw new Error(message);
+          meta.warning=message;
+        }else{
+          store.jobs=[...store.jobs.filter(job=>job.portal!==portal),...jobs];
+          meta.lastChanges.removed=removed.length;
+        }
+        progress.phase=failures?'일부 재확인 필요':'검증 완료';
+      }catch(error){
+        meta.networkFailure=Boolean(error.networkFailure);
+        meta.error=error.message;
+        errors.push(error.message);
+      }
+      if(meta.affiliateFailures.length)meta.warning=[meta.warning,'제휴 원문 '+meta.affiliateFailures.length+'개 재확인 필요'].filter(Boolean).join(' · ');
+      attempt.finishedAt=new Date().toISOString();
+      recordDiscovery(discovery,mergeJobs([...store.jobs,...manual]),detailCache);
+      await saveJson('discovery-v7.json',discovery);
+      await saveJson('details-v7.json',detailCache);
       progress.running=false;progress.error=meta.error;
       await saveJson('jobs-v7.json',store);
     }));
+    for(const [target,error] of blocked){
+      if(accessState(target).pausedForAccess&&!errors.includes(error.message))errors.push(error.message);
+    }
+    await saveJson('jobs-v7.json',store);
     status.phase=errors.length?'일부 사이트 조회 중단 · 확인된 공고를 표시합니다':'채용사이트별 공고와 근무지 확인 완료';status.error=errors.join(' ');
-  }catch(error){status.error=error.message;status.phase='조회 중단 · 저장된 공고를 표시합니다';}
-  finally{try{await saveJson('origins-v7.json',origins);await refreshHistory(true);}catch(error){status.error=`변경 이력 저장 실패: ${error.message}`;}status.running=false;status.portal=null;}
+  }catch(error){status.fatal=true;status.error=error.message;status.phase='조회 중단 · 저장된 공고를 표시합니다';}
+  finally{try{await saveJson('origins-v7.json',origins);await refreshHistory(true);}catch(error){status.fatal=true;status.error=`변경 이력 저장 실패: ${error.message}`;}status.running=false;status.portal=null;}
 }
 const autoRefresh=createAutoRefresh({providers:()=>Object.fromEntries(Object.entries(store.providers).filter(([,meta])=>!meta.pausedForAccess)),running:()=>status.running,enabled:()=>settings.autoRefresh,collect:portals=>collect(100,portals,false,'automatic')});
 const checkAutomatically=()=>autoRefresh().catch(error=>console.error('자동 갱신 오류:',error.message));
@@ -233,7 +380,7 @@ const server=http.createServer(async(req,res)=>{
 if(process.argv.includes('--collect-only')){
   const sourceArg=process.argv.find(arg=>arg.startsWith('--sources='));const portals=sourceArg?sourceArg.slice(10).split(','):Object.keys(PORTALS);
   if(portals.some(portal=>!PORTALS[portal]))throw new Error('지원하지 않는 채용사이트입니다.');
-  await collect(process.argv.includes('--preview')?1:100,portals);const data=payload();console.log(JSON.stringify({jobs:data.jobs.length,providers:data.providers.map(({id,count,located,error,truncated})=>({id,count,located,error,truncated})),status}));process.exitCode=status.error?1:0;
+  await collect(process.argv.includes('--preview')?1:100,portals,false,process.env.GITHUB_EVENT_NAME==='schedule'?'schedule':'manual');const data=payload();console.log(JSON.stringify({jobs:data.jobs.length,providers:data.providers.map(({id,count,located,error,truncated})=>({id,count,located,error,truncated})),status}));process.exitCode=status.fatal?2:status.error?1:0;
 }else server.listen(port,'127.0.0.1',()=>{
   console.log(`홍성·예산 채용지도 V7: http://localhost:${port}\n사람인 · 잡코리아 · 고용24 / API 키 없이 실행됩니다. 종료: Ctrl+C`);
   if(process.argv.includes('--collect-on-start')) {

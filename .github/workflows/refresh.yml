@@ -1,9 +1,14 @@
 name: Refresh public job listings
 on:
   schedule:
-    - cron: '23 0,6,12,18 * * *'
+    - cron: '23 */3 * * *'
   workflow_dispatch:
     inputs:
+      source:
+        description: '수집 사이트 (all 전체 · saramin 사람인 · jobkorea 잡코리아 · work24 고용24)'
+        type: choice
+        options: [all, saramin, jobkorea, work24]
+        default: all
       retry_paused:
         description: '접속 확인 대기 중인 사이트도 이번 실행에서 다시 확인'
         type: boolean
@@ -30,28 +35,28 @@ jobs:
         continue-on-error: true
         env:
           RETRY_PAUSED: ${{ inputs.retry_paused }}
-        run: |
-          if [ "$RETRY_PAUSED" = "true" ]; then
-            npm run collect -- --sources=saramin,jobkorea,work24
-          else
-            npm run collect -- --allow-paused
-          fi
+          SOURCE_CHOICE: ${{ inputs.source }}
+        run: npm run collect -- --workflow
       - name: Validate publishable snapshot
         run: npm run build
       - name: Save public data for Vercel Git deployments
-        if: github.ref == 'refs/heads/main'
+        if: github.ref == 'refs/heads/main' && (steps.refresh.outputs.publish == 'true' || steps.refresh.outputs.pauses_only == 'true')
+        env:
+          PAUSES_ONLY: ${{ steps.refresh.outputs.pauses_only }}
         run: |
-          git add -- data/jobs-v7.json data/details-v7.json data/discovery-v7.json data/history-v7.json data/origins-v7.json
+          git add -- data/jobs-v7.json
+          if [ "$PAUSES_ONLY" != "true" ]; then
+            git add -- data/details-v7.json data/discovery-v7.json data/history-v7.json data/origins-v7.json
+          fi
           if git diff --cached --quiet; then
             exit 0
           fi
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git commit -m 'Refresh public recruitment listings'
-          git pull --rebase origin main
           git push
       - name: Report incomplete source checks
         if: steps.refresh.outcome == 'failure'
         run: |
-          echo 'One or more source checks failed. Confirmed updates and the last usable listings were preserved; see the site verification panel.'
+          echo '::error::수집 중단 또는 원문 조회 실패. 실행 요약과 데이터 저장 단계에서 게시 여부를 확인하세요.'
           exit 1

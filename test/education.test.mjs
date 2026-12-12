@@ -69,3 +69,13 @@ test('CSV에도 각 원문의 학력을 보존하며 처음 기록하는 학력�
   const changed=reconcileHistory(first.history,historyRows([job('a','대졸↑')]),later);
   assert.equal(changed.addedEvents[0].type,'changed');
 });
+test('더 최근의 제목과 연장된 마감일은 예전 상세 기록보다 우선한다',()=>{
+  const row=job('a','고졸',{title:'새 제목',fetchedAt:'2026-11-01T00:00:00Z',expiresAt:'2026-12-30T14:59:59Z'});
+  const stale={a:{title:'이전 제목',checkedAt:'2026-10-30T12:00:00Z',expiresAt:'2026-10-31T14:59:59Z'}};
+  const now=Date.parse('2026-11-02T00:00:00Z');
+  for(const build of [verifiedJobs,historyRows]){
+    const [record]=build([row],stale,{},now);
+    assert.equal(record.title,row.title);
+    assert.equal(record.expiresAt,row.expiresAt);
+  }
+});
