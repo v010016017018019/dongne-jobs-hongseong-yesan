@@ -120,7 +120,7 @@ function publicHtml(request,portal){
 async function readDetail(job){
   const html=await publicHtml(detailRequest(job),job.affiliate==='알바몬'?'albamon':job.portal);
   const detail={...parsePortalDetail(job,html),...publicFacts(job,html)};
-  if(!detail.closed&&!detail.address&&!detail.sites?.length&&!detail.title&&!detail.education&&!detail.salary&&!detail.employment){
+  if(!detail.closed&&!detail.notPublic&&!detail.address&&!detail.sites?.length&&!detail.title&&!detail.education&&!detail.salary&&!detail.employment){
     const $=load(html);
     const markers=job.portal==='saramin'?'.wrap_view,.wrap_recruit_view,.job_view,.wrap_map_corp':
       job.portal==='work24'?'iframe[src*="/api/jobs/job/content"],[onclick*="f_showWorkLocationMap"]':

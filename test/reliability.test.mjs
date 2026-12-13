@@ -5,6 +5,7 @@ import {resolve} from 'node:path';
 import {spawn} from 'node:child_process';
 import {jobLink,parseWork24Detail} from '../lib/providers.mjs';
 import {verifiedJobs} from '../lib/quality.mjs';
+import {historyRows,archivedJobs,emptyHistory} from '../lib/history.mjs';
 
 const root=resolve(import.meta.dirname,'..');
 const key='work24:VALIDATION:KTEST001';
@@ -39,6 +40,19 @@ test('고용24의 점검 알림과 정상 공고 안의 예시 문구는 마감�
   assert.equal(closed("<script>var msgStr = '서비스 점검 중입니다.'; alert(msgStr);</script>"),false);
   assert.equal(closed("<dt>근무예정지</dt><dd><p>충남 홍성군</p></dd><script>function warn(){var msgStr = '마감된 채용정보입니다.'; alert(msgStr);}</script>"),false);
   assert.equal(closed("<script>var msgStr = '마감된 채용정보입니다.';</script>"),false);
+});
+test('접수시간 경과는 마감이며 비공개 원문은 별도 사유로 보관한다',()=>{
+  const notice=message=>parseWork24Detail(`<script>var msgStr = '${message}'; alert(msgStr);</script>`,['홍성군']);
+  assert.equal(notice('접수마감시간이 지난 채용공고입니다.').closed,true);
+  const hidden=notice('비공개로 설정된 정보입니다.');
+  assert.equal(hidden.closed,false);
+  assert.equal(hidden.notPublic,true);
+  const details={[old.id]:hidden};
+  assert.equal(verifiedJobs([old],details).length,0);
+  const rows=historyRows([old],details);
+  assert.equal(rows[0].closure,'private');
+  assert.equal(archivedJobs(emptyHistory(rows),[])[0].archiveReason,'원문 비공개 · 마감 여부 미확인');
+  assert.equal(verifiedJobs([old],{[old.id]:{closed:false}}).length,1);
 });
 test('제휴 원문이 3번 연속 404여도 자체 상세와 뒤의 공고를 저장한다',async t=>{
   const {providers,code,hits,details}=await run(t,'three404');
