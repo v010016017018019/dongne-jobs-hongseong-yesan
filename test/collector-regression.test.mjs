@@ -1,6 +1,8 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {spawn} from 'node:child_process';
+import {createServer} from 'node:net';
+import {once} from 'node:events';
 import {mkdtemp,readFile,rm,writeFile} from 'node:fs/promises';
 import {resolve} from 'node:path';
 import {jobLink,parsePortalList} from '../lib/providers.mjs';
@@ -170,11 +172,15 @@ test('자동 조회 상태도 접속 확인으로 제외된 사이트가 있으�
     const fresh=new Date().toISOString(),stale=new Date(Date.now()-7*3600000).toISOString();
     await writeFile(resolve(dataDir,'jobs-v7.json'),JSON.stringify({jobs:[old],providers:{saramin:{pausedForAccess:true,error:'접속 확인',fetchedAt:fresh},jobkorea:{fetchedAt:fresh,collectionComplete:true},work24:{fetchedAt:stale,collectionComplete:true}}}));
     await writeFile(resolve(dataDir,'fixture-mode.txt'),'success');
-    child=spawn(process.execPath,['--import','./test/fixtures/collector-regression-fetch.mjs','server.mjs'],{cwd:root,env:{...process.env,PORT:'4328',JOB_MAP_DATA_DIR:dataDir},windowsHide:true,stdio:['ignore','pipe','pipe']});
+    const socket=createServer().listen(0,'127.0.0.1');
+    await once(socket,'listening');
+    const port=socket.address().port;
+    await new Promise(done=>socket.close(done));
+    child=spawn(process.execPath,['--import','./test/fixtures/collector-regression-fetch.mjs','server.mjs'],{cwd:root,env:{...process.env,PORT:String(port),JOB_MAP_DATA_DIR:dataDir},windowsHide:true,stdio:['ignore','pipe','pipe']});
     let errors='';child.stderr.on('data',chunk=>errors+=chunk);
-    await new Promise((done,fail)=>{const timer=setTimeout(()=>fail(new Error('서버 시작 시간 초과 '+errors)),10000);child.stdout.on('data',chunk=>{if(String(chunk).includes('localhost:4328')){clearTimeout(timer);done();}});child.on('error',fail);});
+    await new Promise((done,fail)=>{const timer=setTimeout(()=>fail(new Error('서버 시작 시간 초과 '+errors)),10000);child.stdout.on('data',chunk=>{if(String(chunk).includes('localhost:'+port)){clearTimeout(timer);done();}});child.on('error',fail);});
     let data;const deadline=Date.now()+15000;
-    while(Date.now()<deadline){data=await (await fetch('http://127.0.0.1:4328/api/jobs')).json();if(data.status.lastStartedAt&&!data.status.running)break;await new Promise(done=>setTimeout(done,100));}
+    while(Date.now()<deadline){data=await (await fetch('http://127.0.0.1:'+port+'/api/jobs')).json();if(data.status.lastStartedAt&&!data.status.running)break;await new Promise(done=>setTimeout(done,100));}
     assert.ok(data.status.lastStartedAt&&!data.status.running,'자동 조회 시간 초과');
     assert.match(data.status.error,/접속 확인/);assert.equal(data.providers.find(p=>p.id==='work24').collectionComplete,true);
     assert.equal(data.providers.find(p=>p.id==='saramin').pausedForAccess,true);
