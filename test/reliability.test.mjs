@@ -3,7 +3,8 @@ import assert from 'node:assert/strict';
 import {mkdtemp,writeFile,readFile,rm} from 'node:fs/promises';
 import {resolve} from 'node:path';
 import {spawn} from 'node:child_process';
-import {jobLink} from '../lib/providers.mjs';
+import {jobLink,parseWork24Detail} from '../lib/providers.mjs';
+import {verifiedJobs} from '../lib/quality.mjs';
 
 const root=resolve(import.meta.dirname,'..');
 const key='work24:VALIDATION:KTEST001';
@@ -23,6 +24,22 @@ async function run(t,mode,{jobs=[old],details={},source='work24',args=['server.m
   const stored=JSON.parse(await read('jobs-v7.json'));
   return {...stored,code,err,details:JSON.parse(await read('details-v7.json')),hits:await read('hits.txt'),read};
 }
+test('고용24가 마감을 알린 잡코리아 제휴 공고는 재확인 경고 없이 모집 중 목록에서 빠진다',async t=>{
+  const {code,providers,details,jobs}=await run(t,'closedOrigin',{jobs:[],source:'jobkorea',args:['server.mjs','--collect-only','--sources=jobkorea']});
+  assert.equal(code,0);
+  assert.equal(jobs.length,1);
+  const detail=details['jobkorea:WN:1234567'];
+  assert.equal(detail.originId,key);
+  assert.equal(detail.closed,true);
+  assert.deepEqual(providers.jobkorea.affiliateFailures,[]);
+  assert.equal(verifiedJobs(jobs,details).length,0);
+});
+test('고용24의 점검 알림과 정상 공고 안의 예시 문구는 마감으로 보지 않는다',()=>{
+  const closed=html=>parseWork24Detail(html,['홍성군']).closed;
+  assert.equal(closed("<script>var msgStr = '서비스 점검 중입니다.'; alert(msgStr);</script>"),false);
+  assert.equal(closed("<dt>근무예정지</dt><dd><p>충남 홍성군</p></dd><script>function warn(){var msgStr = '마감된 채용정보입니다.'; alert(msgStr);}</script>"),false);
+  assert.equal(closed("<script>var msgStr = '마감된 채용정보입니다.';</script>"),false);
+});
 test('제휴 원문이 3번 연속 404여도 자체 상세와 뒤의 공고를 저장한다',async t=>{
   const {providers,code,hits,details}=await run(t,'three404');
   assert.equal((hits.match(/empDetailAuthView/g)||[]).length,4);
