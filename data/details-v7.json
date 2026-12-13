@@ -53428,13 +53428,12 @@
     "employment": "정규직 0 명",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-12-10T23:46:18.558Z",
+    "checkedAt": "2026-12-13T11:08:37.974Z",
+    "notPublic": true,
     "originId": "work24:VALIDATION:K172112611030066",
     "originUrl": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=K172112611030066&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet",
     "originEvidence": "공개 제휴 원문 링크",
-    "originSourceCheckedAt": "2026-12-13T10:59:22.878Z",
-    "affiliateError": "고용24 상세공고 본문을 확인하지 못했습니다.",
-    "parentCheckedAt": "2026-12-13T10:59:22.878Z"
+    "originSourceCheckedAt": "2026-12-13T11:08:37.974Z"
   },
   "work24:VALIDATION:KJNP002611040002": {
     "sites": [],
@@ -78972,20 +78971,18 @@
   "jobkorea:WN:5768434": {
     "sites": [],
     "address": "",
-    "closed": false,
-    "locationNote": "고용24 제휴 공고의 근무예정지를 확인합니다.",
+    "closed": true,
+    "locationNote": "공개 상세공고에서 이 지역의 정확한 근무예정지 좌표를 확인하지 못했습니다.",
     "factsVersion": 5,
     "salary": "시급 11000 ~11000 원",
     "employment": "정규직 0 명",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-12-10T23:42:42.020Z",
+    "checkedAt": "2026-12-13T11:08:34.498Z",
     "originId": "work24:VALIDATION:K172112612020013",
     "originUrl": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=K172112612020013&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet",
     "originEvidence": "공개 제휴 원문 링크",
-    "originSourceCheckedAt": "2026-12-13T10:58:33.883Z",
-    "affiliateError": "고용24 상세공고 본문을 확인하지 못했습니다.",
-    "parentCheckedAt": "2026-12-13T10:58:33.883Z"
+    "originSourceCheckedAt": "2026-12-13T11:08:34.498Z"
   },
   "jobkorea:WN:5768569": {
     "sites": [
