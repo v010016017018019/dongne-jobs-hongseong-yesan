@@ -30057,7 +30057,7 @@
         "lat": 36.6936010573806,
         "lng": 126.651438993175,
         "source": "사람인 근무지",
-        "confirmedAt": "2026-12-14T05:47:27.951Z"
+        "confirmedAt": "2026-12-15T02:14:04.881Z"
       }
     ],
     "address": "충남 예산군 덕산면 사동리 408",
@@ -30068,7 +30068,7 @@
     "employment": "정규직(수습기간)-3개월계약직",
     "education": "고졸 이상",
     "conditions": [],
-    "checkedAt": "2026-12-14T05:47:27.961Z"
+    "checkedAt": "2026-12-15T02:14:04.897Z"
   },
   "work24:VALIDATION:K172222610160005": {
     "sites": [],
@@ -30812,11 +30812,11 @@
     "employment": "정규직 0 명",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-12-14T05:47:53.463Z",
+    "checkedAt": "2026-12-15T02:14:34.277Z",
     "originId": "work24:VALIDATION:KF11522610160001",
     "originUrl": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=KF11522610160001&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet",
     "originEvidence": "공개 제휴 원문 링크",
-    "originSourceCheckedAt": "2026-12-14T05:47:53.463Z"
+    "originSourceCheckedAt": "2026-12-15T02:14:34.277Z"
   },
   "jobkorea:WN:5683886": {
     "sites": [
@@ -30825,7 +30825,7 @@
         "lat": 36.55201280325949,
         "lng": 126.557287075186,
         "source": "고용24 근무예정지",
-        "confirmedAt": "2026-12-14T05:47:47.810Z"
+        "confirmedAt": "2026-12-15T02:14:31.487Z"
       }
     ],
     "address": "충청남도 홍성군 결성면 산업로116번길 107",
@@ -30836,11 +30836,11 @@
     "employment": "기간의 정함이 없는 근로계약",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-12-14T05:47:46.666Z",
+    "checkedAt": "2026-12-15T02:14:30.947Z",
     "originId": "work24:VALIDATION:K172222610160008",
     "originUrl": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=K172222610160008&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet",
     "originEvidence": "공개 제휴 원문 링크",
-    "originSourceCheckedAt": "2026-12-14T05:47:46.666Z"
+    "originSourceCheckedAt": "2026-12-15T02:14:30.947Z"
   },
   "jobkorea:WN:5683884": {
     "sites": [
@@ -30908,11 +30908,11 @@
     "employment": "정규직 0 명",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-12-14T05:47:56.967Z",
+    "checkedAt": "2026-12-15T02:14:41.311Z",
     "originId": "work24:VALIDATION:K172222610160009",
     "originUrl": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=K172222610160009&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet",
     "originEvidence": "공개 제휴 원문 링크",
-    "originSourceCheckedAt": "2026-12-14T05:47:56.967Z"
+    "originSourceCheckedAt": "2026-12-15T02:14:41.311Z"
   },
   "jobkorea:WN:5683086": {
     "sites": [],
@@ -32487,11 +32487,11 @@
     "employment": "정규직 0 명",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-12-13T10:58:26.869Z",
+    "checkedAt": "2026-12-15T02:18:34.766Z",
     "originId": "work24:VALIDATION:K172112610190020",
     "originUrl": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=K172112610190020&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet",
     "originEvidence": "공개 제휴 원문 링크",
-    "originSourceCheckedAt": "2026-12-13T10:58:26.869Z"
+    "originSourceCheckedAt": "2026-12-15T02:18:34.766Z"
   },
   "jobkorea:WN:5689179": {
     "sites": [
@@ -32500,7 +32500,7 @@
         "lat": 36.61448538823289,
         "lng": 126.600654450719,
         "source": "고용24 근무예정지",
-        "confirmedAt": "2026-12-14T05:52:53.744Z"
+        "confirmedAt": "2026-12-15T02:14:28.065Z"
       }
     ],
     "address": "충청남도 홍성군 구항면 구성북로 295-52, 신한에스엔지 내 세현기업",
@@ -32511,11 +32511,11 @@
     "employment": "기간의 정함이 없는 근로계약",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-12-14T06:03:38.389Z",
+    "checkedAt": "2026-12-15T02:14:27.478Z",
     "originId": "work24:VALIDATION:K172222610190018",
     "originUrl": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=K172222610190018&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet",
     "originEvidence": "공개 제휴 원문 링크",
-    "originSourceCheckedAt": "2026-12-14T06:03:38.389Z"
+    "originSourceCheckedAt": "2026-12-15T02:14:27.478Z"
   },
   "jobkorea:WN:5688621": {
     "sites": [],
@@ -32527,11 +32527,11 @@
     "employment": "정규직 0 명",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-12-13T10:58:30.355Z",
+    "checkedAt": "2026-12-15T02:18:31.252Z",
     "originId": "work24:VALIDATION:K172222610190019",
     "originUrl": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=K172222610190019&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet",
     "originEvidence": "공개 제휴 원문 링크",
-    "originSourceCheckedAt": "2026-12-13T10:58:30.355Z"
+    "originSourceCheckedAt": "2026-12-15T02:18:31.252Z"
   },
   "jobkorea:WN:5685087": {
     "sites": [
@@ -32540,7 +32540,7 @@
         "lat": 36.515480139209494,
         "lng": 126.61045998139899,
         "source": "고용24 근무예정지",
-        "confirmedAt": "2026-12-14T05:48:02.755Z"
+        "confirmedAt": "2026-12-15T02:14:38.524Z"
       }
     ],
     "address": "충청남도 홍성군 광천읍 상정1길 131, 광천목재상사",
@@ -32551,11 +32551,11 @@
     "employment": "기간의 정함이 없는 근로계약",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-12-14T05:48:00.588Z",
+    "checkedAt": "2026-12-15T02:14:37.938Z",
     "originId": "work24:VALIDATION:K172222610160021",
     "originUrl": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=K172222610160021&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet",
     "originEvidence": "공개 제휴 원문 링크",
-    "originSourceCheckedAt": "2026-12-14T05:48:00.588Z"
+    "originSourceCheckedAt": "2026-12-15T02:14:37.938Z"
   },
   "jobkorea:WN:5685525": {
     "sites": [],
@@ -32580,11 +32580,11 @@
     "employment": "정규직 0 명",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-12-14T05:48:21.806Z",
+    "checkedAt": "2026-12-15T02:14:48.326Z",
     "originId": "work24:VALIDATION:K172222610160032",
     "originUrl": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=K172222610160032&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet",
     "originEvidence": "공개 제휴 원문 링크",
-    "originSourceCheckedAt": "2026-12-14T05:48:21.806Z"
+    "originSourceCheckedAt": "2026-12-15T02:14:48.326Z"
   },
   "jobkorea:WN:5685519": {
     "sites": [],
@@ -32596,11 +32596,11 @@
     "employment": "정규직 0 명",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-12-14T05:48:03.931Z",
+    "checkedAt": "2026-12-15T02:14:44.813Z",
     "originId": "work24:VALIDATION:K172222610160020",
     "originUrl": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=K172222610160020&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet",
     "originEvidence": "공개 제휴 원문 링크",
-    "originSourceCheckedAt": "2026-12-14T05:48:03.931Z"
+    "originSourceCheckedAt": "2026-12-15T02:14:44.813Z"
   },
   "work24:VALIDATION:K170052610190045": {
     "sites": [
@@ -34106,7 +34106,7 @@
         "lat": 36.6963373942,
         "lng": 126.917900189,
         "source": "고용24 근무예정지",
-        "confirmedAt": "2026-12-14T05:49:32.360Z"
+        "confirmedAt": "2026-12-15T02:15:38.075Z"
       }
     ],
     "address": "충청남도 예산군 대술면 대술로 684-12",
@@ -34117,11 +34117,11 @@
     "employment": "기간의 정함이 없는 근로계약",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-12-14T05:49:30.362Z",
+    "checkedAt": "2026-12-15T02:15:37.523Z",
     "originId": "work24:VALIDATION:K172112610160046",
     "originUrl": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=K172112610160046&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet",
     "originEvidence": "공개 제휴 원문 링크",
-    "originSourceCheckedAt": "2026-12-14T05:49:30.362Z"
+    "originSourceCheckedAt": "2026-12-15T02:15:37.523Z"
   },
   "saramin:55335397": {
     "sites": [],
@@ -34775,7 +34775,7 @@
         "lat": 36.658120820217626,
         "lng": 126.68136445651008,
         "source": "사람인 근무지",
-        "confirmedAt": "2026-12-14T05:47:26.827Z"
+        "confirmedAt": "2026-12-15T02:14:03.592Z"
       }
     ],
     "address": "(32256) 충남 홍성군 홍북읍 의향로 267 제이엠골드스퀘어 502-2",
@@ -34786,7 +34786,7 @@
     "employment": "정규직(수습기간)3개월",
     "education": "대졸(2,3년)이상",
     "conditions": [],
-    "checkedAt": "2026-12-14T05:47:26.841Z"
+    "checkedAt": "2026-12-15T02:14:03.609Z"
   },
   "jobkorea:50207579": {
     "sites": [
@@ -35035,11 +35035,11 @@
     "employment": "정규직 0 명",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-12-13T10:58:16.365Z",
+    "checkedAt": "2026-12-15T02:18:20.968Z",
     "originId": "work24:VALIDATION:K172222610200003",
     "originUrl": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=K172222610200003&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet",
     "originEvidence": "공개 제휴 원문 링크",
-    "originSourceCheckedAt": "2026-12-13T10:58:16.365Z"
+    "originSourceCheckedAt": "2026-12-15T02:18:20.968Z"
   },
   "jobkorea:WN:5689917": {
     "sites": [],
@@ -35051,11 +35051,11 @@
     "employment": "정규직 0 명",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-12-13T10:58:19.853Z",
+    "checkedAt": "2026-12-15T02:18:24.254Z",
     "originId": "work24:VALIDATION:K172222610200004",
     "originUrl": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=K172222610200004&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet",
     "originEvidence": "공개 제휴 원문 링크",
-    "originSourceCheckedAt": "2026-12-13T10:58:19.853Z"
+    "originSourceCheckedAt": "2026-12-15T02:18:24.254Z"
   },
   "jobkorea:WN:5690410": {
     "sites": [
@@ -35091,11 +35091,11 @@
     "employment": "계약직 0 명",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-12-13T10:58:23.358Z",
+    "checkedAt": "2026-12-15T02:18:27.748Z",
     "originId": "work24:VALIDATION:K172222610200022",
     "originUrl": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=K172222610200022&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet",
     "originEvidence": "공개 제휴 원문 링크",
-    "originSourceCheckedAt": "2026-12-13T10:58:23.358Z"
+    "originSourceCheckedAt": "2026-12-15T02:18:27.748Z"
   },
   "jobkorea:WN:5690937": {
     "sites": [],
@@ -35866,7 +35866,7 @@
         "lat": 36.6808608326661,
         "lng": 126.84466135148502,
         "source": "고용24 근무예정지",
-        "confirmedAt": "2026-12-14T05:49:28.754Z"
+        "confirmedAt": "2026-12-15T02:15:34.541Z"
       }
     ],
     "address": "충청남도 예산군 군청로 22",
@@ -35877,11 +35877,11 @@
     "employment": "기간의 정함이 없는 근로계약",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-12-14T05:49:26.926Z",
+    "checkedAt": "2026-12-15T02:15:33.992Z",
     "originId": "work24:VALIDATION:KJNL002610200001",
     "originUrl": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=KJNL002610200001&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet",
     "originEvidence": "공개 제휴 원문 링크",
-    "originSourceCheckedAt": "2026-12-14T05:49:26.926Z"
+    "originSourceCheckedAt": "2026-12-15T02:15:33.992Z"
   },
   "jobkorea:WN:5689668": {
     "sites": [],
@@ -35929,11 +35929,11 @@
     "employment": "정규직 0 명",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-12-13T10:59:57.892Z",
+    "checkedAt": "2026-12-15T02:20:02.367Z",
     "originId": "work24:VALIDATION:KJNL002610200003",
     "originUrl": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=KJNL002610200003&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet",
     "originEvidence": "공개 제휴 원문 링크",
-    "originSourceCheckedAt": "2026-12-13T10:59:57.892Z"
+    "originSourceCheckedAt": "2026-12-15T02:20:02.367Z"
   },
   "jobkorea:WN:5691293": {
     "sites": [],
@@ -35945,11 +35945,11 @@
     "employment": "정규직 0 명",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-12-13T11:00:01.392Z",
+    "checkedAt": "2026-12-15T02:20:05.849Z",
     "originId": "work24:VALIDATION:K172112610200044",
     "originUrl": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=K172112610200044&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet",
     "originEvidence": "공개 제휴 원문 링크",
-    "originSourceCheckedAt": "2026-12-13T11:00:01.392Z"
+    "originSourceCheckedAt": "2026-12-15T02:20:05.849Z"
   },
   "jobkorea:WN:5691514": {
     "sites": [],
@@ -36376,7 +36376,7 @@
     "employment": "프리랜서",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-12-14T05:47:50.159Z"
+    "checkedAt": "2026-12-15T02:14:25.154Z"
   },
   "saramin:55349193": {
     "sites": [],
@@ -36561,11 +36561,11 @@
     "employment": "정규직 0 명",
     "education": "고졸이상",
     "conditions": [],
-    "checkedAt": "2026-12-13T10:58:12.901Z",
+    "checkedAt": "2026-12-15T02:18:17.234Z",
     "originId": "work24:VALIDATION:K172222610210002",
     "originUrl": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=K172222610210002&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet",
     "originEvidence": "공개 제휴 원문 링크",
-    "originSourceCheckedAt": "2026-12-13T10:58:12.901Z"
+    "originSourceCheckedAt": "2026-12-15T02:18:17.234Z"
   },
   "jobkorea:WN:5691836": {
     "sites": [],
@@ -37052,7 +37052,7 @@
         "lat": 36.6081998541632,
         "lng": 126.666531711654,
         "source": "사람인 근무지",
-        "confirmedAt": "2026-12-14T05:47:23.540Z"
+        "confirmedAt": "2026-12-15T02:14:02.634Z"
       }
     ],
     "address": "(32218) 충남 홍성군 충서로1575번길 80",
@@ -37063,7 +37063,7 @@
     "employment": "정규직(수습기간)3개월",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-12-14T05:47:23.551Z"
+    "checkedAt": "2026-12-15T02:14:02.651Z"
   },
   "work24:CSI:55351809": {
     "sites": [
@@ -37445,7 +37445,7 @@
         "lat": 36.7292678311214,
         "lng": 126.777321630416,
         "source": "사람인 근무지",
-        "confirmedAt": "2026-12-14T05:49:04.452Z"
+        "confirmedAt": "2026-12-15T02:15:32.893Z"
       }
     ],
     "address": "(32420) 충남 예산군 황금뜰로 937-24",
@@ -37456,7 +37456,7 @@
     "employment": "정규직(수습기간)-3개월계약직(정규직 전환가능)-3개월",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-12-14T05:49:04.465Z"
+    "checkedAt": "2026-12-15T02:15:32.910Z"
   },
   "saramin:55355372": {
     "sites": [
@@ -37946,7 +37946,7 @@
     "employment": "정규직(수습기간)3개월",
     "education": "학력무관(예정자가능)",
     "conditions": [],
-    "checkedAt": "2026-12-14T05:48:58.783Z"
+    "checkedAt": "2026-12-15T02:15:29.425Z"
   },
   "saramin:55362526": {
     "sites": [
@@ -37975,7 +37975,7 @@
         "lat": 36.76910931346963,
         "lng": 126.72586078652078,
         "source": "사람인 근무지",
-        "confirmedAt": "2026-12-14T05:48:59.929Z"
+        "confirmedAt": "2026-12-15T02:15:30.668Z"
       }
     ],
     "address": "(32400) 충남 예산군 고덕면 예당산단4길 67",
@@ -37986,7 +37986,7 @@
     "employment": "정규직(수습기간)3개월",
     "education": "고졸 이상(예정자가능)",
     "conditions": [],
-    "checkedAt": "2026-12-14T05:48:59.940Z"
+    "checkedAt": "2026-12-15T02:15:30.685Z"
   },
   "saramin:55362266": {
     "sites": [
@@ -37995,7 +37995,7 @@
         "lat": 36.76910931346963,
         "lng": 126.72586078652078,
         "source": "사람인 근무지",
-        "confirmedAt": "2026-12-14T05:49:01.028Z"
+        "confirmedAt": "2026-12-15T02:15:31.837Z"
       }
     ],
     "address": "(32400) 충남 예산군 고덕면 예당산단4길 67",
@@ -38006,7 +38006,7 @@
     "employment": "정규직(수습기간)-3개월병역특례",
     "education": "고졸 이상",
     "conditions": [],
-    "checkedAt": "2026-12-14T05:49:01.039Z"
+    "checkedAt": "2026-12-15T02:15:31.848Z"
   },
   "saramin:55361995": {
     "sites": [],
@@ -40032,11 +40032,11 @@
     "employment": "정규직 0 명",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-12-13T10:58:09.355Z",
+    "checkedAt": "2026-12-15T02:18:13.735Z",
     "originId": "work24:VALIDATION:K172222610220011",
     "originUrl": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=K172222610220011&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet",
     "originEvidence": "공개 제휴 원문 링크",
-    "originSourceCheckedAt": "2026-12-13T10:58:09.355Z"
+    "originSourceCheckedAt": "2026-12-15T02:18:13.735Z"
   },
   "jobkorea:WN:5695690": {
     "sites": [
@@ -40384,11 +40384,11 @@
     "employment": "정규직 0 명",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-12-13T10:59:47.460Z",
+    "checkedAt": "2026-12-15T02:19:58.829Z",
     "originId": "work24:VALIDATION:K172112610230003",
     "originUrl": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=K172112610230003&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet",
     "originEvidence": "공개 제휴 원문 링크",
-    "originSourceCheckedAt": "2026-12-13T10:59:47.460Z"
+    "originSourceCheckedAt": "2026-12-15T02:19:58.829Z"
   },
   "jobkorea:WN:5696019": {
     "sites": [
@@ -40537,7 +40537,7 @@
         "lat": 36.6570581463267,
         "lng": 126.680198499869,
         "source": "사람인 근무지",
-        "confirmedAt": "2026-12-14T05:52:36.471Z"
+        "confirmedAt": "2026-12-15T02:14:01.164Z"
       }
     ],
     "address": "(32256) 충남 홍성군 홍북읍 청사로150번길 10 센트럴 뉴 스퀘어",
@@ -40548,7 +40548,7 @@
     "employment": "정규직(수습기간)1개월",
     "education": "학력무관(예정자가능)",
     "conditions": [],
-    "checkedAt": "2026-12-14T05:52:36.482Z"
+    "checkedAt": "2026-12-15T02:14:01.181Z"
   },
   "work24:VALIDATION:K172112610230055": {
     "sites": [
@@ -40967,11 +40967,11 @@
     "employment": "계약직 0 명",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-12-13T10:59:50.933Z",
+    "checkedAt": "2026-12-15T02:19:55.339Z",
     "originId": "work24:VALIDATION:K120142610230015",
     "originUrl": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=K120142610230015&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet",
     "originEvidence": "공개 제휴 원문 링크",
-    "originSourceCheckedAt": "2026-12-13T10:59:50.933Z"
+    "originSourceCheckedAt": "2026-12-15T02:19:55.339Z"
   },
   "jobkorea:WN:5697770": {
     "sites": [
@@ -41007,11 +41007,11 @@
     "employment": "정규직 0 명",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-12-13T10:59:54.394Z",
+    "checkedAt": "2026-12-15T02:19:51.845Z",
     "originId": "work24:VALIDATION:K172112610230050",
     "originUrl": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=K172112610230050&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet",
     "originEvidence": "공개 제휴 원문 링크",
-    "originSourceCheckedAt": "2026-12-13T10:59:54.394Z"
+    "originSourceCheckedAt": "2026-12-15T02:19:51.845Z"
   },
   "saramin:55381826": {
     "sites": [],
@@ -41471,11 +41471,11 @@
     "employment": "계약직 0 명",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-12-13T10:58:05.846Z",
+    "checkedAt": "2026-12-15T02:18:10.249Z",
     "originId": "work24:VALIDATION:K180342610220008",
     "originUrl": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=K180342610220008&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet",
     "originEvidence": "공개 제휴 원문 링크",
-    "originSourceCheckedAt": "2026-12-13T10:58:05.846Z"
+    "originSourceCheckedAt": "2026-12-15T02:18:10.249Z"
   },
   "jobkorea:50195777": {
     "sites": [],
@@ -42570,7 +42570,7 @@
     "employment": "계약직5개월",
     "education": "고졸 이상",
     "conditions": [],
-    "checkedAt": "2026-12-13T10:49:36.569Z"
+    "checkedAt": "2026-12-15T02:17:38.276Z"
   },
   "saramin:55398436": {
     "sites": [],
@@ -42582,7 +42582,7 @@
     "employment": "정규직",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-12-13T10:49:37.948Z"
+    "checkedAt": "2026-12-15T02:17:37.115Z"
   },
   "work24:VALIDATION:K172112610260070": {
     "sites": [],
@@ -43350,11 +43350,11 @@
     "employment": "정규직 0 명",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-12-13T10:59:43.948Z",
+    "checkedAt": "2026-12-15T02:19:48.381Z",
     "originId": "work24:VALIDATION:K172112610260044",
     "originUrl": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=K172112610260044&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet",
     "originEvidence": "공개 제휴 원문 링크",
-    "originSourceCheckedAt": "2026-12-13T10:59:43.948Z"
+    "originSourceCheckedAt": "2026-12-15T02:19:48.381Z"
   },
   "jobkorea:WN:5701212": {
     "sites": [
@@ -44058,11 +44058,11 @@
     "employment": "정규직 0 명",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-12-13T10:57:58.842Z",
+    "checkedAt": "2026-12-15T02:18:07.829Z",
     "originId": "work24:VALIDATION:K172222610270024",
     "originUrl": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=K172222610270024&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet",
     "originEvidence": "공개 제휴 원문 링크",
-    "originSourceCheckedAt": "2026-12-13T10:57:58.842Z"
+    "originSourceCheckedAt": "2026-12-15T02:18:07.829Z"
   },
   "jobkorea:WN:5703954": {
     "sites": [],
@@ -44090,11 +44090,11 @@
     "employment": "계약직 0 명",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-12-13T10:58:02.361Z",
+    "checkedAt": "2026-12-15T02:18:03.255Z",
     "originId": "work24:VALIDATION:K172222610270022",
     "originUrl": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=K172222610270022&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet",
     "originEvidence": "공개 제휴 원문 링크",
-    "originSourceCheckedAt": "2026-12-13T10:58:02.361Z"
+    "originSourceCheckedAt": "2026-12-15T02:18:03.255Z"
   },
   "jobkorea:50245770": {
     "sites": [],
@@ -45818,11 +45818,11 @@
     "employment": "정규직 0 명",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-12-13T10:57:55.354Z",
+    "checkedAt": "2026-12-15T02:17:59.727Z",
     "originId": "work24:VALIDATION:K172222610280001",
     "originUrl": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=K172222610280001&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet",
     "originEvidence": "공개 제휴 원문 링크",
-    "originSourceCheckedAt": "2026-12-13T10:57:55.354Z"
+    "originSourceCheckedAt": "2026-12-15T02:17:59.727Z"
   },
   "jobkorea:WN:5704893": {
     "sites": [
@@ -45951,11 +45951,11 @@
     "employment": "정규직 0 명",
     "education": "고졸이상",
     "conditions": [],
-    "checkedAt": "2026-12-13T10:59:33.388Z",
+    "checkedAt": "2026-12-15T02:19:37.892Z",
     "originId": "work24:VALIDATION:K172112610280019",
     "originUrl": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=K172112610280019&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet",
     "originEvidence": "공개 제휴 원문 링크",
-    "originSourceCheckedAt": "2026-12-13T10:59:33.388Z"
+    "originSourceCheckedAt": "2026-12-15T02:19:37.892Z"
   },
   "jobkorea:WN:5704577": {
     "sites": [],
@@ -45967,11 +45967,11 @@
     "employment": "정규직 0 명",
     "education": "고졸이상",
     "conditions": [],
-    "checkedAt": "2026-12-13T10:59:40.403Z",
+    "checkedAt": "2026-12-15T02:19:41.360Z",
     "originId": "work24:VALIDATION:K172112610280020",
     "originUrl": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=K172112610280020&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet",
     "originEvidence": "공개 제휴 원문 링크",
-    "originSourceCheckedAt": "2026-12-13T10:59:40.403Z"
+    "originSourceCheckedAt": "2026-12-15T02:19:41.360Z"
   },
   "jobkorea:WN:5704962": {
     "sites": [],
@@ -45983,11 +45983,11 @@
     "employment": "정규직 0 명",
     "education": "고졸이상",
     "conditions": [],
-    "checkedAt": "2026-12-13T10:59:36.894Z",
+    "checkedAt": "2026-12-15T02:19:44.834Z",
     "originId": "work24:VALIDATION:K172112610280008",
     "originUrl": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=K172112610280008&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet",
     "originEvidence": "공개 제휴 원문 링크",
-    "originSourceCheckedAt": "2026-12-13T10:59:36.894Z"
+    "originSourceCheckedAt": "2026-12-15T02:19:44.834Z"
   },
   "work24:VALIDATION:K172122610280024": {
     "sites": [
@@ -47840,11 +47840,11 @@
     "employment": "정규직 0 명",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-12-13T10:59:29.888Z",
+    "checkedAt": "2026-12-15T02:19:34.380Z",
     "originId": "work24:VALIDATION:K172112610290055",
     "originUrl": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=K172112610290055&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet",
     "originEvidence": "공개 제휴 원문 링크",
-    "originSourceCheckedAt": "2026-12-13T10:59:29.888Z"
+    "originSourceCheckedAt": "2026-12-15T02:19:34.380Z"
   },
   "jobkorea:WN:5707934": {
     "sites": [
@@ -50448,11 +50448,11 @@
     "employment": "정규직 0 명",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-12-13T10:57:51.841Z",
+    "checkedAt": "2026-12-15T02:17:52.737Z",
     "originId": "work24:VALIDATION:K172222611020010",
     "originUrl": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=K172222611020010&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet",
     "originEvidence": "공개 제휴 원문 링크",
-    "originSourceCheckedAt": "2026-12-13T10:57:51.841Z"
+    "originSourceCheckedAt": "2026-12-15T02:17:52.737Z"
   },
   "jobkorea:WN:5712237": {
     "sites": [],
@@ -50477,11 +50477,11 @@
     "employment": "계약직 0 명",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-12-13T10:57:48.352Z",
+    "checkedAt": "2026-12-15T02:17:56.245Z",
     "originId": "work24:VALIDATION:K172222611020007",
     "originUrl": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=K172222611020007&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet",
     "originEvidence": "공개 제휴 원문 링크",
-    "originSourceCheckedAt": "2026-12-13T10:57:48.352Z"
+    "originSourceCheckedAt": "2026-12-15T02:17:56.245Z"
   },
   "jobkorea:50283447": {
     "sites": [],
@@ -50542,11 +50542,11 @@
     "employment": "정규직 0 명",
     "education": "고졸이상",
     "conditions": [],
-    "checkedAt": "2026-12-13T10:59:26.381Z",
+    "checkedAt": "2026-12-15T02:19:30.841Z",
     "originId": "work24:VALIDATION:K172112611020010",
     "originUrl": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=K172112611020010&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet",
     "originEvidence": "공개 제휴 원문 링크",
-    "originSourceCheckedAt": "2026-12-13T10:59:26.381Z"
+    "originSourceCheckedAt": "2026-12-15T02:19:30.841Z"
   },
   "work24:CSI:55458660": {
     "sites": [
@@ -51706,7 +51706,7 @@
     "employment": "정규직(수습기간)3개월",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-12-14T05:47:22.367Z"
+    "checkedAt": "2026-12-15T02:13:58.681Z"
   },
   "saramin:55467211": {
     "sites": [
@@ -52390,11 +52390,11 @@
     "employment": "정규직 0 명",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-12-13T10:57:41.336Z",
+    "checkedAt": "2026-12-15T02:17:49.258Z",
     "originId": "work24:VALIDATION:K172222611030012",
     "originUrl": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=K172222611030012&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet",
     "originEvidence": "공개 제휴 원문 링크",
-    "originSourceCheckedAt": "2026-12-13T10:57:41.336Z"
+    "originSourceCheckedAt": "2026-12-15T02:17:49.258Z"
   },
   "jobkorea:WN:5716349": {
     "sites": [
@@ -52796,11 +52796,11 @@
     "employment": "정규직 0 명",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-12-13T10:59:19.390Z",
+    "checkedAt": "2026-12-15T02:19:27.390Z",
     "originId": "work24:VALIDATION:K120252611030002",
     "originUrl": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=K120252611030002&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet",
     "originEvidence": "공개 제휴 원문 링크",
-    "originSourceCheckedAt": "2026-12-13T10:59:19.390Z"
+    "originSourceCheckedAt": "2026-12-15T02:19:27.390Z"
   },
   "jobkorea:WN:5716474": {
     "sites": [],
@@ -53283,11 +53283,11 @@
     "employment": "정규직 0 명",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-12-14T05:47:42.944Z",
+    "checkedAt": "2026-12-15T02:14:23.825Z",
     "originId": "work24:VALIDATION:K172222611030021",
     "originUrl": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=K172222611030021&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet",
     "originEvidence": "공개 제휴 원문 링크",
-    "originSourceCheckedAt": "2026-12-14T05:47:42.944Z"
+    "originSourceCheckedAt": "2026-12-15T02:14:23.825Z"
   },
   "jobkorea:WN:5717080": {
     "sites": [],
@@ -53299,11 +53299,11 @@
     "employment": "계약직 0 명",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-12-13T10:57:44.848Z",
+    "checkedAt": "2026-12-15T02:17:45.761Z",
     "originId": "work24:VALIDATION:K172222611030027",
     "originUrl": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=K172222611030027&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet",
     "originEvidence": "공개 제휴 원문 링크",
-    "originSourceCheckedAt": "2026-12-13T10:57:44.848Z"
+    "originSourceCheckedAt": "2026-12-15T02:17:45.761Z"
   },
   "jobkorea:WN:5717106": {
     "sites": [],
@@ -53315,11 +53315,11 @@
     "employment": "기간의 정함이 있는 근로계약 · 12개월 (계약기간 만료 후 상용직 전환 검토)",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-12-14T05:47:39.621Z",
+    "checkedAt": "2026-12-15T02:14:20.442Z",
     "originId": "work24:VALIDATION:K172222611030020",
     "originUrl": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=K172222611030020&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet",
     "originEvidence": "공개 제휴 원문 링크",
-    "originSourceCheckedAt": "2026-12-14T05:47:39.621Z"
+    "originSourceCheckedAt": "2026-12-15T02:14:20.442Z"
   },
   "jobkorea:50299729": {
     "sites": [],
@@ -53420,12 +53420,12 @@
     "employment": "정규직 0 명",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-12-13T11:08:37.974Z",
+    "checkedAt": "2026-12-15T02:19:23.837Z",
     "notPublic": true,
     "originId": "work24:VALIDATION:K172112611030066",
     "originUrl": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=K172112611030066&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet",
     "originEvidence": "공개 제휴 원문 링크",
-    "originSourceCheckedAt": "2026-12-13T11:08:37.974Z"
+    "originSourceCheckedAt": "2026-12-15T02:19:23.837Z"
   },
   "work24:VALIDATION:KJNP002611040002": {
     "sites": [],
@@ -54580,11 +54580,11 @@
     "employment": "정규직 0 명",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-12-13T10:57:37.868Z",
+    "checkedAt": "2026-12-15T02:17:42.231Z",
     "originId": "work24:VALIDATION:K172222611040019",
     "originUrl": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=K172222611040019&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet",
     "originEvidence": "공개 제휴 원문 링크",
-    "originSourceCheckedAt": "2026-12-13T10:57:37.868Z"
+    "originSourceCheckedAt": "2026-12-15T02:17:42.231Z"
   },
   "saramin:55488165": {
     "sites": [],
@@ -55216,11 +55216,11 @@
     "employment": "정규직 0 명",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-12-13T10:57:27.327Z",
+    "checkedAt": "2026-12-15T02:17:34.204Z",
     "originId": "work24:VALIDATION:K172222611050002",
     "originUrl": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=K172222611050002&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet",
     "originEvidence": "공개 제휴 원문 링크",
-    "originSourceCheckedAt": "2026-12-13T10:57:27.327Z"
+    "originSourceCheckedAt": "2026-12-15T02:17:34.204Z"
   },
   "jobkorea:WN:5721462": {
     "sites": [],
@@ -55232,11 +55232,11 @@
     "employment": "계약직 0 명",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-12-13T10:57:30.834Z",
+    "checkedAt": "2026-12-15T02:17:35.245Z",
     "originId": "work24:VALIDATION:K172222611050010",
     "originUrl": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=K172222611050010&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet",
     "originEvidence": "공개 제휴 원문 링크",
-    "originSourceCheckedAt": "2026-12-13T10:57:30.834Z"
+    "originSourceCheckedAt": "2026-12-15T02:17:35.245Z"
   },
   "jobkorea:WN:5721433": {
     "sites": [
@@ -55360,11 +55360,11 @@
     "employment": "정규직 0 명",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-12-13T10:59:12.374Z",
+    "checkedAt": "2026-12-15T02:19:16.757Z",
     "originId": "work24:VALIDATION:K172112611050030",
     "originUrl": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=K172112611050030&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet",
     "originEvidence": "공개 제휴 원문 링크",
-    "originSourceCheckedAt": "2026-12-13T10:59:12.374Z"
+    "originSourceCheckedAt": "2026-12-15T02:19:16.757Z"
   },
   "jobkorea:WN:5720348": {
     "sites": [
@@ -55400,11 +55400,11 @@
     "employment": "정규직 0 명",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-12-13T10:59:15.878Z",
+    "checkedAt": "2026-12-15T02:19:20.300Z",
     "originId": "work24:VALIDATION:K172112611050051",
     "originUrl": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=K172112611050051&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet",
     "originEvidence": "공개 제휴 원문 링크",
-    "originSourceCheckedAt": "2026-12-13T10:59:15.878Z"
+    "originSourceCheckedAt": "2026-12-15T02:19:20.300Z"
   },
   "jobkorea:WN:5721193": {
     "sites": [],
@@ -55741,11 +55741,11 @@
     "employment": "정규직 0 명",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-12-13T10:57:34.347Z",
+    "checkedAt": "2026-12-15T02:17:38.735Z",
     "originId": "work24:VALIDATION:K172222611050023",
     "originUrl": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=K172222611050023&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet",
     "originEvidence": "공개 제휴 원문 링크",
-    "originSourceCheckedAt": "2026-12-13T10:57:34.347Z"
+    "originSourceCheckedAt": "2026-12-15T02:17:38.735Z"
   },
   "saramin:55498946": {
     "sites": [],
@@ -58798,11 +58798,11 @@
     "employment": "정규직 0 명",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-12-13T10:57:23.831Z",
+    "checkedAt": "2026-12-15T02:17:27.567Z",
     "originId": "work24:VALIDATION:K150012611090037",
     "originUrl": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=K150012611090037&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet",
     "originEvidence": "공개 제휴 원문 링크",
-    "originSourceCheckedAt": "2026-12-13T10:57:23.831Z"
+    "originSourceCheckedAt": "2026-12-15T02:17:27.567Z"
   },
   "jobkorea:WN:5725298": {
     "sites": [
@@ -60539,11 +60539,11 @@
         "url": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=K172112611100011&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet"
       }
     ],
-    "checkedAt": "2026-12-14T05:49:23.551Z",
+    "checkedAt": "2026-12-15T02:15:30.451Z",
     "originId": "work24:VALIDATION:K172112611100011",
     "originUrl": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=K172112611100011&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet",
     "originEvidence": "공개 제휴 원문 링크",
-    "originSourceCheckedAt": "2026-12-14T05:49:23.551Z"
+    "originSourceCheckedAt": "2026-12-15T02:15:30.451Z"
   },
   "jobkorea:WN:5728840": {
     "sites": [],
@@ -61339,11 +61339,11 @@
     "employment": "정규직 0 명",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-12-13T10:57:20.329Z",
+    "checkedAt": "2026-12-15T02:17:24.081Z",
     "originId": "work24:VALIDATION:K172222611110005",
     "originUrl": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=K172222611110005&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet",
     "originEvidence": "공개 제휴 원문 링크",
-    "originSourceCheckedAt": "2026-12-13T10:57:20.329Z"
+    "originSourceCheckedAt": "2026-12-15T02:17:24.081Z"
   },
   "jobkorea:WN:5730471": {
     "sites": [
@@ -62040,7 +62040,7 @@
         "lat": 36.7655082448873,
         "lng": 126.727336344085,
         "source": "사람인 근무지",
-        "confirmedAt": "2026-12-14T05:48:56.219Z"
+        "confirmedAt": "2026-12-15T02:15:28.193Z"
       }
     ],
     "address": "(32400) 충남 예산군 고덕면 예당산단4길 102",
@@ -62051,7 +62051,7 @@
     "employment": "정규직",
     "education": "대졸(2,3년)이상",
     "conditions": [],
-    "checkedAt": "2026-12-14T05:48:56.230Z"
+    "checkedAt": "2026-12-15T02:15:28.204Z"
   },
   "saramin:55546853": {
     "sites": [
@@ -62390,7 +62390,7 @@
     "employment": "계약직3개월",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-12-14T05:49:35.253Z"
+    "checkedAt": "2026-12-15T02:15:57.105Z"
   },
   "work24:VALIDATION:K172112611120007": {
     "sites": [
@@ -63306,7 +63306,7 @@
     "employment": "계약직1년",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-12-14T05:47:47.007Z"
+    "checkedAt": "2026-12-15T02:14:24.124Z"
   },
   "jobkorea:50358289": {
     "sites": [],
@@ -63951,11 +63951,11 @@
     "employment": "정규직 0 명",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-12-13T10:57:16.863Z",
+    "checkedAt": "2026-12-15T02:17:20.604Z",
     "originId": "work24:VALIDATION:K172222611130010",
     "originUrl": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=K172222611130010&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet",
     "originEvidence": "공개 제휴 원문 링크",
-    "originSourceCheckedAt": "2026-12-13T10:57:16.863Z"
+    "originSourceCheckedAt": "2026-12-15T02:17:20.604Z"
   },
   "jobkorea:50362723": {
     "sites": [],
@@ -64567,11 +64567,11 @@
     "employment": "정규직 0 명",
     "education": "중졸이상",
     "conditions": [],
-    "checkedAt": "2026-12-13T10:59:08.887Z",
+    "checkedAt": "2026-12-15T02:19:13.278Z",
     "originId": "work24:VALIDATION:K172112611130045",
     "originUrl": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=K172112611130045&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet",
     "originEvidence": "공개 제휴 원문 링크",
-    "originSourceCheckedAt": "2026-12-13T10:59:08.887Z"
+    "originSourceCheckedAt": "2026-12-15T02:19:13.278Z"
   },
   "saramin:55575278": {
     "sites": [],
@@ -64664,7 +64664,7 @@
         "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55576382"
       }
     ],
-    "checkedAt": "2026-12-14T05:48:55.049Z"
+    "checkedAt": "2026-12-15T02:15:27.151Z"
   },
   "jobkorea:ALBAMON:120297466": {
     "sites": [],
@@ -64910,7 +64910,7 @@
         "lat": 36.7137157549385,
         "lng": 126.845628205001,
         "source": "사람인 근무지",
-        "confirmedAt": "2026-12-14T05:48:51.404Z"
+        "confirmedAt": "2026-12-15T02:15:23.353Z"
       }
     ],
     "address": "(32423) 충남 예산군 예산읍 벚꽃로388번길 37 유동금속",
@@ -64921,7 +64921,7 @@
     "employment": "정규직(수습기간)3개월",
     "education": "고졸 이상",
     "conditions": [],
-    "checkedAt": "2026-12-14T05:48:51.415Z"
+    "checkedAt": "2026-12-15T02:15:23.369Z"
   },
   "work24:VALIDATION:K172112611160018": {
     "sites": [],
@@ -64997,7 +64997,7 @@
     "employment": "정규직",
     "education": "학력무관(예정자가능)",
     "conditions": [],
-    "checkedAt": "2026-12-14T05:48:52.737Z"
+    "checkedAt": "2026-12-15T02:15:24.618Z"
   },
   "work24:VALIDATION:K172222611160006": {
     "sites": [
@@ -65070,7 +65070,7 @@
         "lat": 36.7706337424187,
         "lng": 126.718191710628,
         "source": "사람인 근무지",
-        "confirmedAt": "2026-12-14T05:48:53.804Z"
+        "confirmedAt": "2026-12-15T02:15:25.813Z"
       }
     ],
     "address": "(32400) 충남 예산군 고덕면 예당산단2길 19(주)프리맥스",
@@ -65081,7 +65081,7 @@
     "employment": "정규직(수습기간)3개월",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-12-14T05:48:53.817Z"
+    "checkedAt": "2026-12-15T02:15:25.830Z"
   },
   "work24:CSI:55579051": {
     "sites": [],
@@ -65576,7 +65576,7 @@
         "lat": 36.6848809525949,
         "lng": 126.829575465385,
         "source": "사람인 근무지",
-        "confirmedAt": "2026-12-14T05:48:48.826Z"
+        "confirmedAt": "2026-12-15T02:15:20.911Z"
       }
     ],
     "address": "(32431) 충남 예산군 예산읍 역전로 64",
@@ -65587,7 +65587,7 @@
     "employment": "정규직",
     "education": "대졸(2,3년)이상(예정자가능)",
     "conditions": [],
-    "checkedAt": "2026-12-14T05:48:48.838Z"
+    "checkedAt": "2026-12-15T02:15:20.927Z"
   },
   "work24:VALIDATION:K172112611160058": {
     "sites": [
@@ -65663,7 +65663,7 @@
     "employment": "정규직(수습기간)3개월",
     "education": "학력무관(예정자가능)",
     "conditions": [],
-    "checkedAt": "2026-12-14T05:48:50.197Z"
+    "checkedAt": "2026-12-15T02:15:22.454Z"
   },
   "work24:CSI:55582660": {
     "sites": [],
@@ -65954,7 +65954,7 @@
         "lat": 36.6616172852146,
         "lng": 126.680217670404,
         "source": "사람인 근무지",
-        "confirmedAt": "2026-12-14T05:48:47.678Z"
+        "confirmedAt": "2026-12-15T02:15:19.683Z"
       }
     ],
     "address": "(32416) 충남 예산군 삽교읍 청사로192번길 20",
@@ -65965,7 +65965,7 @@
     "employment": "정규직",
     "education": "고졸 이상",
     "conditions": [],
-    "checkedAt": "2026-12-14T05:48:47.689Z"
+    "checkedAt": "2026-12-15T02:15:19.700Z"
   },
   "saramin:55585169": {
     "sites": [],
@@ -66705,7 +66705,7 @@
         "lat": 36.6727169944946,
         "lng": 126.759947090765,
         "source": "사람인 근무지",
-        "confirmedAt": "2026-12-14T05:48:44.201Z"
+        "confirmedAt": "2026-12-15T02:15:17.301Z"
       }
     ],
     "address": "(32415) 충남 예산군 삽교읍 산단1길 144",
@@ -66716,7 +66716,7 @@
     "employment": "정규직(수습기간)3개월",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-12-14T05:48:44.214Z"
+    "checkedAt": "2026-12-15T02:15:17.321Z"
   },
   "work24:VALIDATION:K172112611170016": {
     "sites": [
@@ -66752,7 +66752,7 @@
         "lat": 36.6727169944946,
         "lng": 126.759947090765,
         "source": "사람인 근무지",
-        "confirmedAt": "2026-12-14T05:48:46.685Z"
+        "confirmedAt": "2026-12-15T02:15:18.457Z"
       }
     ],
     "address": "(32415) 충남 예산군 삽교읍 산단1길 144",
@@ -66763,7 +66763,7 @@
     "employment": "정규직(수습기간)3개월",
     "education": "고졸 이상(예정자가능)",
     "conditions": [],
-    "checkedAt": "2026-12-14T05:48:46.701Z"
+    "checkedAt": "2026-12-15T02:15:18.479Z"
   },
   "work24:VALIDATION:K172112611170008": {
     "sites": [
@@ -67590,7 +67590,7 @@
         "lat": 36.6647705349658,
         "lng": 126.676818881855,
         "source": "사람인 근무지",
-        "confirmedAt": "2026-12-14T05:48:41.526Z"
+        "confirmedAt": "2026-12-15T02:15:16.135Z"
       }
     ],
     "address": "(32416) 충남 예산군 삽교읍 예학로 81 6층 602호 SS프라자",
@@ -67601,7 +67601,7 @@
     "employment": "정규직(수습기간)-3개월계약직(무기계약직/정규직 전환가능)",
     "education": "대졸(2,3년)이상",
     "conditions": [],
-    "checkedAt": "2026-12-14T05:48:41.537Z"
+    "checkedAt": "2026-12-15T02:15:16.151Z"
   },
   "saramin:55602224": {
     "sites": [],
@@ -67844,11 +67844,11 @@
     "employment": "정규직 0 명",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-12-13T10:57:13.375Z",
+    "checkedAt": "2026-12-15T02:17:17.081Z",
     "originId": "work24:VALIDATION:K172222611170059",
     "originUrl": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=K172222611170059&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet",
     "originEvidence": "공개 제휴 원문 링크",
-    "originSourceCheckedAt": "2026-12-13T10:57:13.375Z"
+    "originSourceCheckedAt": "2026-12-15T02:17:17.081Z"
   },
   "jobkorea:50386325": {
     "sites": [],
@@ -67980,11 +67980,11 @@
     "employment": "정규직 0 명",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-12-13T10:59:05.371Z",
+    "checkedAt": "2026-12-15T02:19:09.777Z",
     "originId": "work24:VALIDATION:K172112611170058",
     "originUrl": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=K172112611170058&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet",
     "originEvidence": "공개 제휴 원문 링크",
-    "originSourceCheckedAt": "2026-12-13T10:59:05.371Z"
+    "originSourceCheckedAt": "2026-12-15T02:19:09.777Z"
   },
   "jobkorea:WN:5741901": {
     "sites": [],
@@ -68060,7 +68060,7 @@
         "lat": 36.7975170525643,
         "lng": 126.700914732168,
         "source": "사람인 근무지",
-        "confirmedAt": "2026-12-14T05:47:20.045Z"
+        "confirmedAt": "2026-12-15T02:13:54.689Z"
       }
     ],
     "address": "(32401) 충남 예산군 고덕면 상몽산단로 99",
@@ -68071,7 +68071,7 @@
     "employment": "계약직(정규직전환가능)6개월",
     "education": "고졸 이상",
     "conditions": [],
-    "checkedAt": "2026-12-14T05:47:20.056Z"
+    "checkedAt": "2026-12-15T02:13:54.705Z"
   },
   "saramin:55604937": {
     "sites": [
@@ -68080,7 +68080,7 @@
         "lat": 36.5653513464473,
         "lng": 126.651413502948,
         "source": "사람인 근무지",
-        "confirmedAt": "2026-12-14T05:47:21.005Z"
+        "confirmedAt": "2026-12-15T02:13:57.709Z"
       }
     ],
     "address": "(32214) 충남 홍성군 구항면 충서로966번길 41-41",
@@ -68091,7 +68091,7 @@
     "employment": "정규직계약직(무기계약직)",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-12-14T05:47:21.013Z"
+    "checkedAt": "2026-12-15T02:13:57.727Z"
   },
   "saramin:55604886": {
     "sites": [
@@ -68799,11 +68799,11 @@
     "employment": "정규직 0 명",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-12-13T10:59:01.874Z",
+    "checkedAt": "2026-12-15T02:19:06.267Z",
     "originId": "work24:VALIDATION:K172112611180048",
     "originUrl": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=K172112611180048&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet",
     "originEvidence": "공개 제휴 원문 링크",
-    "originSourceCheckedAt": "2026-12-13T10:59:01.874Z"
+    "originSourceCheckedAt": "2026-12-15T02:19:06.267Z"
   },
   "work24:VALIDATION:K172222611180029": {
     "sites": [
@@ -69126,7 +69126,7 @@
     "employment": "계약직1년",
     "education": "고졸 이상",
     "conditions": [],
-    "checkedAt": "2026-12-14T05:48:37.759Z"
+    "checkedAt": "2026-12-15T02:15:12.508Z"
   },
   "jobkorea:50393077": {
     "sites": [],
@@ -69152,7 +69152,7 @@
         "lat": 36.6707946983191,
         "lng": 126.753329475859,
         "source": "사람인 근무지",
-        "confirmedAt": "2026-12-14T05:48:39.178Z"
+        "confirmedAt": "2026-12-15T02:15:13.829Z"
       }
     ],
     "address": "충남 예산군 삽교읍 산단1길 69",
@@ -69163,7 +69163,7 @@
     "employment": "정규직",
     "education": "대졸(2,3년)이상",
     "conditions": [],
-    "checkedAt": "2026-12-14T05:48:39.191Z"
+    "checkedAt": "2026-12-15T02:15:13.846Z"
   },
   "saramin:55609849": {
     "sites": [
@@ -69172,7 +69172,7 @@
         "lat": 36.6707946983191,
         "lng": 126.753329475859,
         "source": "사람인 근무지",
-        "confirmedAt": "2026-12-14T05:48:40.368Z"
+        "confirmedAt": "2026-12-15T02:15:14.850Z"
       }
     ],
     "address": "충남 예산군 삽교읍 산단1길 69",
@@ -69183,7 +69183,7 @@
     "employment": "정규직",
     "education": "대졸(2,3년)이상",
     "conditions": [],
-    "checkedAt": "2026-12-14T05:48:40.381Z"
+    "checkedAt": "2026-12-15T02:15:14.867Z"
   },
   "jobkorea:50392993": {
     "sites": [],
@@ -69934,11 +69934,11 @@
     "employment": "계약직 0 명",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-12-13T10:58:54.864Z",
+    "checkedAt": "2026-12-15T02:18:59.272Z",
     "originId": "work24:VALIDATION:KJAG002611190002",
     "originUrl": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=KJAG002611190002&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet",
     "originEvidence": "공개 제휴 원문 링크",
-    "originSourceCheckedAt": "2026-12-13T10:58:54.864Z"
+    "originSourceCheckedAt": "2026-12-15T02:18:59.272Z"
   },
   "work24:VALIDATION:K172222611190025": {
     "sites": [],
@@ -70162,11 +70162,11 @@
     "employment": "정규직 0 명",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-12-13T10:57:09.845Z",
+    "checkedAt": "2026-12-15T02:17:13.620Z",
     "originId": "work24:VALIDATION:K172222611190017",
     "originUrl": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=K172222611190017&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet",
     "originEvidence": "공개 제휴 원문 링크",
-    "originSourceCheckedAt": "2026-12-13T10:57:09.845Z"
+    "originSourceCheckedAt": "2026-12-15T02:17:13.620Z"
   },
   "jobkorea:WN:5746840": {
     "sites": [
@@ -70235,11 +70235,11 @@
     "employment": "정규직 0 명",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-12-13T10:58:58.378Z",
+    "checkedAt": "2026-12-15T02:18:55.770Z",
     "originId": "work24:VALIDATION:K172112611190035",
     "originUrl": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=K172112611190035&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet",
     "originEvidence": "공개 제휴 원문 링크",
-    "originSourceCheckedAt": "2026-12-13T10:58:58.378Z"
+    "originSourceCheckedAt": "2026-12-15T02:18:55.770Z"
   },
   "work24:VALIDATION:K172222611190032": {
     "sites": [
@@ -70449,11 +70449,11 @@
     "employment": "정규직 0 명",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-12-13T10:57:06.341Z",
+    "checkedAt": "2026-12-15T02:17:10.081Z",
     "originId": "work24:VALIDATION:K172222611190025",
     "originUrl": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=K172222611190025&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet",
     "originEvidence": "공개 제휴 원문 링크",
-    "originSourceCheckedAt": "2026-12-13T10:57:06.341Z"
+    "originSourceCheckedAt": "2026-12-15T02:17:10.081Z"
   },
   "jobkorea:WN:5747472": {
     "sites": [],
@@ -70465,11 +70465,11 @@
     "employment": "정규직 0 명",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-12-14T05:47:35.938Z",
+    "checkedAt": "2026-12-15T02:14:16.823Z",
     "originId": "work24:VALIDATION:K172222611190030",
     "originUrl": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=K172222611190030&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet",
     "originEvidence": "공개 제휴 원문 링크",
-    "originSourceCheckedAt": "2026-12-14T05:47:35.938Z"
+    "originSourceCheckedAt": "2026-12-15T02:14:16.823Z"
   },
   "jobkorea:50401154": {
     "sites": [],
@@ -70538,11 +70538,11 @@
     "employment": "계약직 0 명",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-12-13T10:58:51.367Z",
+    "checkedAt": "2026-12-15T02:19:02.800Z",
     "originId": "work24:VALIDATION:KJAG002611190004",
     "originUrl": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=KJAG002611190004&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet",
     "originEvidence": "공개 제휴 원문 링크",
-    "originSourceCheckedAt": "2026-12-13T10:58:51.367Z"
+    "originSourceCheckedAt": "2026-12-15T02:19:02.800Z"
   },
   "work24:CSI:55626594": {
     "sites": [],
@@ -70732,11 +70732,11 @@
     "employment": "정규직 0 명",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-12-13T10:58:47.867Z",
+    "checkedAt": "2026-12-15T02:18:52.277Z",
     "originId": "work24:VALIDATION:K172112611200007",
     "originUrl": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=K172112611200007&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet",
     "originEvidence": "공개 제휴 원문 링크",
-    "originSourceCheckedAt": "2026-12-13T10:58:47.867Z"
+    "originSourceCheckedAt": "2026-12-15T02:18:52.277Z"
   },
   "work24:VALIDATION:KJNP002611200001": {
     "sites": [
@@ -72252,11 +72252,11 @@
     "employment": "정규직 0 명",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-12-13T10:58:44.386Z",
+    "checkedAt": "2026-12-15T02:18:48.784Z",
     "originId": "work24:VALIDATION:K172112611230029",
     "originUrl": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=K172112611230029&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet",
     "originEvidence": "공개 제휴 원문 링크",
-    "originSourceCheckedAt": "2026-12-13T10:58:44.386Z"
+    "originSourceCheckedAt": "2026-12-15T02:18:48.784Z"
   },
   "jobkorea:WN:5750704": {
     "sites": [],
@@ -73697,11 +73697,11 @@
     "employment": "정규직 0 명",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-12-13T10:57:02.822Z",
+    "checkedAt": "2026-12-15T02:17:06.601Z",
     "originId": "work24:VALIDATION:K172222611240031",
     "originUrl": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=K172222611240031&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet",
     "originEvidence": "공개 제휴 원문 링크",
-    "originSourceCheckedAt": "2026-12-13T10:57:02.822Z"
+    "originSourceCheckedAt": "2026-12-15T02:17:06.601Z"
   },
   "jobkorea:50412015": {
     "sites": [],
@@ -74458,11 +74458,11 @@
     "employment": "정규직 0 명",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-12-13T10:56:59.325Z",
+    "checkedAt": "2026-12-15T02:17:03.093Z",
     "originId": "work24:VALIDATION:K172112611250012",
     "originUrl": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=K172112611250012&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet",
     "originEvidence": "공개 제휴 원문 링크",
-    "originSourceCheckedAt": "2026-12-13T10:56:59.325Z"
+    "originSourceCheckedAt": "2026-12-15T02:17:03.093Z"
   },
   "jobkorea:WN:5756629": {
     "sites": [],
@@ -74474,11 +74474,11 @@
     "employment": "계약직 0 명",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-12-13T10:56:55.838Z",
+    "checkedAt": "2026-12-15T02:16:59.565Z",
     "originId": "work24:VALIDATION:KJAP002611250002",
     "originUrl": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=KJAP002611250002&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet",
     "originEvidence": "공개 제휴 원문 링크",
-    "originSourceCheckedAt": "2026-12-13T10:56:55.838Z"
+    "originSourceCheckedAt": "2026-12-15T02:16:59.565Z"
   },
   "jobkorea:WN:5756540": {
     "sites": [
@@ -74605,11 +74605,11 @@
     "employment": "정규직 0 명",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-12-13T10:58:37.362Z",
+    "checkedAt": "2026-12-15T02:18:45.360Z",
     "originId": "work24:VALIDATION:K172112611250005",
     "originUrl": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=K172112611250005&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet",
     "originEvidence": "공개 제휴 원문 링크",
-    "originSourceCheckedAt": "2026-12-13T10:58:37.362Z"
+    "originSourceCheckedAt": "2026-12-15T02:18:45.360Z"
   },
   "jobkorea:WN:5755897": {
     "sites": [],
@@ -74637,11 +74637,11 @@
     "employment": "정규직 0 명",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-12-13T10:58:40.858Z",
+    "checkedAt": "2026-12-15T02:18:41.753Z",
     "originId": "work24:VALIDATION:K180612611250027",
     "originUrl": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=K180612611250027&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet",
     "originEvidence": "공개 제휴 원문 링크",
-    "originSourceCheckedAt": "2026-12-13T10:58:40.858Z"
+    "originSourceCheckedAt": "2026-12-15T02:18:41.753Z"
   },
   "work24:CSI:55671254": {
     "sites": [
@@ -76123,11 +76123,11 @@
     "employment": "정규직 0 명",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-12-13T10:56:52.322Z",
+    "checkedAt": "2026-12-15T02:16:56.094Z",
     "originId": "work24:VALIDATION:K172222611270017",
     "originUrl": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=K172222611270017&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet",
     "originEvidence": "공개 제휴 원문 링크",
-    "originSourceCheckedAt": "2026-12-13T10:56:52.322Z"
+    "originSourceCheckedAt": "2026-12-15T02:16:56.094Z"
   },
   "jobkorea:50448030": {
     "sites": [],
@@ -76595,7 +76595,7 @@
         "lat": 36.767970669408506,
         "lng": 126.721132291507,
         "source": "고용24 근무예정지",
-        "confirmedAt": "2026-12-14T05:49:21.589Z"
+        "confirmedAt": "2026-12-15T02:15:27.577Z"
       }
     ],
     "address": "충청남도 예산군 고덕면 예당산단4길 19, 대달산업(주)",
@@ -76606,11 +76606,11 @@
     "employment": "기간의 정함이 없는 근로계약",
     "education": "대졸(2~3년)~석사",
     "conditions": [],
-    "checkedAt": "2026-12-14T05:49:19.921Z",
+    "checkedAt": "2026-12-15T02:15:27.024Z",
     "originId": "work24:VALIDATION:K172112611300037",
     "originUrl": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=K172112611300037&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet",
     "originEvidence": "공개 제휴 원문 링크",
-    "originSourceCheckedAt": "2026-12-14T05:49:19.921Z"
+    "originSourceCheckedAt": "2026-12-15T02:15:27.024Z"
   },
   "work24:VALIDATION:KC5W102612010001": {
     "sites": [
@@ -76967,7 +76967,7 @@
         "lat": 36.6999605961002,
         "lng": 126.839620595202,
         "source": "고용24 근무예정지",
-        "confirmedAt": "2026-12-14T05:49:17.990Z"
+        "confirmedAt": "2026-12-15T02:15:24.050Z"
       }
     ],
     "address": "충청남도 예산군 예산읍 벚꽃로 226-16, 1층 예산군시니어클럽",
@@ -76978,11 +76978,11 @@
     "employment": "기간의 정함이 있는 근로계약 · 12개월",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-12-14T05:49:16.453Z",
+    "checkedAt": "2026-12-15T02:15:23.486Z",
     "originId": "work24:VALIDATION:K172112611300054",
     "originUrl": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=K172112611300054&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet",
     "originEvidence": "공개 제휴 원문 링크",
-    "originSourceCheckedAt": "2026-12-14T05:49:16.453Z"
+    "originSourceCheckedAt": "2026-12-15T02:15:23.486Z"
   },
   "jobkorea:WN:5765074": {
     "sites": [
@@ -78290,11 +78290,11 @@
     "employment": "정규직 0 명",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-12-13T10:56:48.837Z",
+    "checkedAt": "2026-12-15T02:16:52.555Z",
     "originId": "work24:VALIDATION:K172222612010015",
     "originUrl": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=K172222612010015&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet",
     "originEvidence": "공개 제휴 원문 링크",
-    "originSourceCheckedAt": "2026-12-13T10:56:48.837Z"
+    "originSourceCheckedAt": "2026-12-15T02:16:52.555Z"
   },
   "jobkorea:WN:5766805": {
     "sites": [],
@@ -78329,11 +78329,11 @@
     "employment": "기간의 정함이 있는 근로계약 · 12개월",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-12-14T05:47:32.578Z",
+    "checkedAt": "2026-12-15T02:14:09.966Z",
     "originId": "work24:VALIDATION:KF11522612010001",
     "originUrl": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=KF11522612010001&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet",
     "originEvidence": "공개 제휴 원문 링크",
-    "originSourceCheckedAt": "2026-12-14T05:47:32.578Z"
+    "originSourceCheckedAt": "2026-12-15T02:14:09.966Z"
   },
   "jobkorea:WN:5766765": {
     "sites": [
@@ -78342,7 +78342,7 @@
         "lat": 36.6011516568375,
         "lng": 126.652606402233,
         "source": "고용24 근무예정지",
-        "confirmedAt": "2026-12-14T05:47:29.711Z"
+        "confirmedAt": "2026-12-15T02:14:08.137Z"
       }
     ],
     "address": "충청남도 홍성군 홍성읍 월계2길 3 (혜인빌딩)",
@@ -78353,11 +78353,11 @@
     "employment": "기간의 정함이 없는 근로계약",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-12-14T05:47:29.103Z",
+    "checkedAt": "2026-12-15T02:14:06.482Z",
     "originId": "work24:VALIDATION:K172222612010014",
     "originUrl": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=K172222612010014&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet",
     "originEvidence": "공개 제휴 원문 링크",
-    "originSourceCheckedAt": "2026-12-14T05:47:29.103Z"
+    "originSourceCheckedAt": "2026-12-15T02:14:06.482Z"
   },
   "jobkorea:WN:5767982": {
     "sites": [],
@@ -78392,28 +78392,20 @@
     "originSourceCheckedAt": "2026-12-10T23:24:28.906Z"
   },
   "jobkorea:WN:5765228": {
-    "sites": [
-      {
-        "address": "충청남도 홍성군 홍성읍 의사로 40",
-        "lat": 36.601007609045205,
-        "lng": 126.67130287411898,
-        "source": "고용24 근무예정지",
-        "confirmedAt": "2026-12-14T05:47:27.082Z"
-      }
-    ],
-    "address": "충청남도 홍성군 홍성읍 의사로 40",
-    "closed": false,
-    "locationNote": "",
+    "sites": [],
+    "address": "",
+    "closed": true,
+    "locationNote": "공개 상세공고에서 이 지역의 정확한 근무예정지 좌표를 확인하지 못했습니다.",
     "factsVersion": 5,
-    "salary": "월급 225만원 ~ 230만원 이하 협의가능",
-    "employment": "기간의 정함이 없는 근로계약",
-    "education": "대졸(2~3년)~석사",
+    "salary": "월급 225 ~230 만원",
+    "employment": "정규직 0 명",
+    "education": "초대졸이상",
     "conditions": [],
-    "checkedAt": "2026-12-14T05:47:25.576Z",
+    "checkedAt": "2026-12-15T02:14:13.314Z",
     "originId": "work24:VALIDATION:KC5W102612010001",
     "originUrl": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=KC5W102612010001&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet",
     "originEvidence": "공개 제휴 원문 링크",
-    "originSourceCheckedAt": "2026-12-14T05:47:25.576Z"
+    "originSourceCheckedAt": "2026-12-15T02:14:13.314Z"
   },
   "jobkorea:WN:5766755": {
     "sites": [],
@@ -78709,11 +78701,11 @@
     "employment": "기간의 정함이 있는 근로계약 · 12개월 (계약기간 만료 후 상용직 전환 검토)",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-12-14T05:49:02.733Z",
+    "checkedAt": "2026-12-15T02:15:20.158Z",
     "originId": "work24:VALIDATION:K172112612020001",
     "originUrl": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=K172112612020001&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet",
     "originEvidence": "공개 제휴 원문 링크",
-    "originSourceCheckedAt": "2026-12-14T05:49:02.733Z"
+    "originSourceCheckedAt": "2026-12-15T02:15:20.158Z"
   },
   "jobkorea:WN:5767628": {
     "sites": [
@@ -78967,11 +78959,11 @@
     "employment": "정규직 0 명",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-12-13T11:08:34.498Z",
+    "checkedAt": "2026-12-15T02:18:38.271Z",
     "originId": "work24:VALIDATION:K172112612020013",
     "originUrl": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=K172112612020013&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet",
     "originEvidence": "공개 제휴 원문 링크",
-    "originSourceCheckedAt": "2026-12-13T11:08:34.498Z"
+    "originSourceCheckedAt": "2026-12-15T02:18:38.271Z"
   },
   "jobkorea:WN:5768569": {
     "sites": [
@@ -78980,7 +78972,7 @@
         "lat": 36.6712850917451,
         "lng": 126.74850318141802,
         "source": "고용24 근무예정지",
-        "confirmedAt": "2026-12-14T05:49:00.490Z"
+        "confirmedAt": "2026-12-15T02:15:07.988Z"
       }
     ],
     "address": "충청남도 예산군 삽교읍 산단1길 25",
@@ -78998,11 +78990,11 @@
         "url": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=K180512612020027&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet"
       }
     ],
-    "checkedAt": "2026-12-14T05:48:58.265Z",
+    "checkedAt": "2026-12-15T02:15:07.054Z",
     "originId": "work24:VALIDATION:K180512612020027",
     "originUrl": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=K180512612020027&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet",
     "originEvidence": "공개 제휴 원문 링크",
-    "originSourceCheckedAt": "2026-12-14T05:48:58.265Z"
+    "originSourceCheckedAt": "2026-12-15T02:15:07.054Z"
   },
   "jobkorea:WN:5768578": {
     "sites": [
@@ -79597,7 +79589,7 @@
         "lat": 36.5995509905771,
         "lng": 126.647733764533,
         "source": "사람인 근무지",
-        "confirmedAt": "2026-12-14T05:47:08.819Z"
+        "confirmedAt": "2026-12-15T02:13:44.721Z"
       }
     ],
     "address": "(32226) 충남 홍성군 법원로 47, 새아스프라자 3층",
@@ -79608,7 +79600,7 @@
     "employment": "계약직1년",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-12-14T05:47:08.830Z"
+    "checkedAt": "2026-12-15T02:13:44.739Z"
   },
   "saramin:55731962": {
     "sites": [],
@@ -79685,7 +79677,7 @@
         "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55729683"
       }
     ],
-    "checkedAt": "2026-12-14T05:47:10.915Z"
+    "checkedAt": "2026-12-15T02:13:46.443Z"
   },
   "saramin:55729299": {
     "sites": [
@@ -79882,7 +79874,7 @@
     "employment": "계약직",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-12-14T05:47:12.227Z"
+    "checkedAt": "2026-12-15T02:13:47.798Z"
   },
   "saramin:55716717": {
     "sites": [],
@@ -80976,7 +80968,7 @@
         "lat": 36.6297578460518,
         "lng": 126.534315501825,
         "source": "사람인 근무지",
-        "confirmedAt": "2026-12-14T05:47:13.413Z"
+        "confirmedAt": "2026-12-15T02:13:48.576Z"
       }
     ],
     "address": "(32200) 충남 홍성군 산단로388번길 100",
@@ -80987,7 +80979,7 @@
     "employment": "정규직(수습기간)-3개월계약직(기간제/정규직 전환가능)",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-12-14T05:47:13.424Z"
+    "checkedAt": "2026-12-15T02:13:48.592Z"
   },
   "saramin:55637138": {
     "sites": [
@@ -80996,7 +80988,7 @@
         "lat": 36.6351231150814,
         "lng": 126.679146675517,
         "source": "사람인 근무지",
-        "confirmedAt": "2026-12-14T05:47:14.533Z"
+        "confirmedAt": "2026-12-15T02:13:50.226Z"
       }
     ],
     "address": "(32277) 충남 홍성군 홍북읍 첨단산단4길 59",
@@ -81007,7 +80999,7 @@
     "employment": "정규직(수습기간)3개월",
     "education": "고졸 이상",
     "conditions": [],
-    "checkedAt": "2026-12-14T05:47:14.544Z"
+    "checkedAt": "2026-12-15T02:13:50.244Z"
   },
   "saramin:55637134": {
     "sites": [
@@ -81016,7 +81008,7 @@
         "lat": 36.6351231150814,
         "lng": 126.679146675517,
         "source": "사람인 근무지",
-        "confirmedAt": "2026-12-14T05:47:15.789Z"
+        "confirmedAt": "2026-12-15T02:13:51.137Z"
       }
     ],
     "address": "(32277) 충남 홍성군 홍북읍 첨단산단4길 59",
@@ -81027,7 +81019,7 @@
     "employment": "정규직(수습기간)3개월",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-12-14T05:47:15.801Z"
+    "checkedAt": "2026-12-15T02:13:51.154Z"
   },
   "saramin:55630314": {
     "sites": [
@@ -81134,7 +81126,7 @@
         "lat": 36.6144853882329,
         "lng": 126.600654450719,
         "source": "사람인 근무지",
-        "confirmedAt": "2026-12-14T05:47:16.948Z"
+        "confirmedAt": "2026-12-15T02:13:52.263Z"
       }
     ],
     "address": "(32213) 충남 홍성군 구항면 구성북로 295-52",
@@ -81145,7 +81137,7 @@
     "employment": "정규직(수습기간)-3개월계약직(정규직 전환가능)-1년",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-12-14T05:47:16.959Z"
+    "checkedAt": "2026-12-15T02:13:52.278Z"
   },
   "saramin:55616331": {
     "sites": [
@@ -81154,7 +81146,7 @@
         "lat": 36.6076947227072,
         "lng": 126.648242630625,
         "source": "사람인 근무지",
-        "confirmedAt": "2026-12-14T05:47:18.641Z"
+        "confirmedAt": "2026-12-15T02:13:53.485Z"
       }
     ],
     "address": "(32216) 충남 홍성군 소향길91번길 89",
@@ -81165,7 +81157,7 @@
     "employment": "정규직(수습기간)1개월",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-12-14T05:47:18.652Z"
+    "checkedAt": "2026-12-15T02:13:53.506Z"
   },
   "saramin:55724729": {
     "sites": [],
@@ -81189,7 +81181,7 @@
     "employment": "정규직",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-12-14T05:47:44.716Z"
+    "checkedAt": "2026-12-15T02:14:20.497Z"
   },
   "saramin:55726436": {
     "sites": [],
@@ -81201,7 +81193,7 @@
     "employment": "계약직1년",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-12-14T05:47:43.500Z"
+    "checkedAt": "2026-12-15T02:14:21.610Z"
   },
   "saramin:55726936": {
     "sites": [
@@ -81297,7 +81289,7 @@
     "employment": "정규직",
     "education": "대졸(2,3년)이상",
     "conditions": [],
-    "checkedAt": "2026-12-14T05:47:46.019Z"
+    "checkedAt": "2026-12-15T02:14:22.940Z"
   },
   "saramin:55725258": {
     "sites": [],
@@ -81827,7 +81819,7 @@
         "lat": 36.7623156268342,
         "lng": 126.721861594571,
         "source": "사람인 근무지",
-        "confirmedAt": "2026-12-14T05:48:09.872Z"
+        "confirmedAt": "2026-12-15T02:14:47.290Z"
       }
     ],
     "address": "(32400) 충남 예산군 고덕면 가래울길 5-6",
@@ -81838,7 +81830,7 @@
     "employment": "정규직",
     "education": "대졸(4년)이상",
     "conditions": [],
-    "checkedAt": "2026-12-14T05:48:09.883Z"
+    "checkedAt": "2026-12-15T02:14:47.301Z"
   },
   "saramin:55730692": {
     "sites": [],
@@ -81850,7 +81842,7 @@
     "employment": "정규직",
     "education": "대졸(2,3년)이상",
     "conditions": [],
-    "checkedAt": "2026-12-14T05:48:11.164Z"
+    "checkedAt": "2026-12-15T02:14:48.538Z"
   },
   "saramin:55729793": {
     "sites": [
@@ -81859,7 +81851,7 @@
         "lat": 36.6899703616951,
         "lng": 126.751297490857,
         "source": "사람인 근무지",
-        "confirmedAt": "2026-12-14T05:48:12.395Z"
+        "confirmedAt": "2026-12-15T02:14:49.752Z"
       }
     ],
     "address": "(32413) 충남 예산군 삽교읍 두루머리길 8",
@@ -81870,7 +81862,7 @@
     "employment": "정규직(수습기간)3개월",
     "education": "대졸(4년)이상",
     "conditions": [],
-    "checkedAt": "2026-12-14T05:48:12.406Z"
+    "checkedAt": "2026-12-15T02:14:49.769Z"
   },
   "saramin:55729600": {
     "sites": [
@@ -81941,7 +81933,7 @@
     "employment": "정규직(수습기간)3개월",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-12-14T05:48:13.428Z"
+    "checkedAt": "2026-12-15T02:14:50.760Z"
   },
   "saramin:55727030": {
     "sites": [],
@@ -81953,7 +81945,7 @@
     "employment": "정규직",
     "education": "대졸(4년)이상",
     "conditions": [],
-    "checkedAt": "2026-12-14T05:48:14.712Z"
+    "checkedAt": "2026-12-15T02:14:52.091Z"
   },
   "saramin:55722348": {
     "sites": [
@@ -81985,7 +81977,7 @@
     "employment": "정규직",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-12-14T05:48:16.003Z"
+    "checkedAt": "2026-12-15T02:14:53.415Z"
   },
   "saramin:55721417": {
     "sites": [
@@ -82548,7 +82540,7 @@
     "employment": "정규직",
     "education": "대졸(2,3년)이상",
     "conditions": [],
-    "checkedAt": "2026-12-14T05:48:18.384Z"
+    "checkedAt": "2026-12-15T02:14:54.256Z"
   },
   "saramin:55703612": {
     "sites": [],
@@ -82560,7 +82552,7 @@
     "employment": "정규직",
     "education": "대졸(2,3년)이상",
     "conditions": [],
-    "checkedAt": "2026-12-14T05:48:19.616Z"
+    "checkedAt": "2026-12-15T02:14:55.873Z"
   },
   "saramin:55703410": {
     "sites": [
@@ -83401,7 +83393,7 @@
     "employment": "정규직(수습기간)3개월",
     "education": "대졸(4년)이상(예정자가능)",
     "conditions": [],
-    "checkedAt": "2026-12-14T05:48:23.193Z"
+    "checkedAt": "2026-12-15T02:14:56.992Z"
   },
   "saramin:55668202": {
     "sites": [
@@ -83834,7 +83826,7 @@
         "lat": 36.6824988621424,
         "lng": 126.756187477785,
         "source": "사람인 근무지",
-        "confirmedAt": "2026-12-14T05:48:24.316Z"
+        "confirmedAt": "2026-12-15T02:14:58.023Z"
       }
     ],
     "address": "(32415) 충남 예산군 삽교읍 효림송석길 275 유아이헬리콥터",
@@ -83845,7 +83837,7 @@
     "employment": "계약직(정규직전환가능)1년",
     "education": "대졸(2,3년)이상",
     "conditions": [],
-    "checkedAt": "2026-12-14T05:48:24.327Z"
+    "checkedAt": "2026-12-15T02:14:58.039Z"
   },
   "saramin:55649217": {
     "sites": [],
@@ -83929,7 +83921,7 @@
     "employment": "정규직",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-12-14T05:48:25.711Z"
+    "checkedAt": "2026-12-15T02:14:59.277Z"
   },
   "saramin:55647501": {
     "sites": [
@@ -84134,7 +84126,7 @@
         "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55631838"
       }
     ],
-    "checkedAt": "2026-12-14T05:48:26.781Z"
+    "checkedAt": "2026-12-15T02:15:00.564Z"
   },
   "saramin:55631017": {
     "sites": [],
@@ -84146,7 +84138,7 @@
     "employment": "정규직계약직",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-12-14T05:58:42.468Z"
+    "checkedAt": "2026-12-15T02:15:01.837Z"
   },
   "saramin:55630131": {
     "sites": [],
@@ -84204,7 +84196,7 @@
         "lat": 36.6831702703961,
         "lng": 126.826904024787,
         "source": "사람인 근무지",
-        "confirmedAt": "2026-12-14T05:48:27.946Z"
+        "confirmedAt": "2026-12-15T02:15:02.938Z"
       }
     ],
     "address": "(32431) 충남 예산군 예산읍 충서로 846 배터리총판 제일비앤티",
@@ -84215,7 +84207,7 @@
     "employment": "정규직(수습기간)3개월",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-12-14T05:48:27.957Z"
+    "checkedAt": "2026-12-15T02:15:02.953Z"
   },
   "saramin:55626763": {
     "sites": [
@@ -84224,7 +84216,7 @@
         "lat": 36.767890510499996,
         "lng": 126.72564559570002,
         "source": "사람인 근무지",
-        "confirmedAt": "2026-12-14T05:48:29.236Z"
+        "confirmedAt": "2026-12-15T02:15:04.129Z"
       }
     ],
     "address": "충남 예산군 고덕면 예당산단4길 62",
@@ -84235,7 +84227,7 @@
     "employment": "정규직",
     "education": "고졸 이상",
     "conditions": [],
-    "checkedAt": "2026-12-14T05:48:29.247Z"
+    "checkedAt": "2026-12-15T02:15:04.145Z"
   },
   "saramin:55626327": {
     "sites": [],
@@ -84247,7 +84239,7 @@
     "employment": "정규직계약직",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-12-14T05:48:30.463Z"
+    "checkedAt": "2026-12-15T02:15:05.244Z"
   },
   "saramin:55625592": {
     "sites": [],
@@ -84355,7 +84347,7 @@
         "lat": 36.6795157525789,
         "lng": 126.821000414985,
         "source": "사람인 근무지",
-        "confirmedAt": "2026-12-14T05:48:31.723Z"
+        "confirmedAt": "2026-12-15T02:15:06.457Z"
       }
     ],
     "address": "(32427) 충남 예산군 오가면 예산산업단지로 85",
@@ -84366,7 +84358,7 @@
     "employment": "정규직(수습기간)3개월",
     "education": "대졸(2,3년)이상(예정자가능)",
     "conditions": [],
-    "checkedAt": "2026-12-14T05:48:31.735Z"
+    "checkedAt": "2026-12-15T02:15:06.474Z"
   },
   "saramin:55616055": {
     "sites": [
@@ -84395,7 +84387,7 @@
         "lat": 36.6691782646047,
         "lng": 126.754513546103,
         "source": "사람인 근무지",
-        "confirmedAt": "2026-12-14T05:48:32.823Z"
+        "confirmedAt": "2026-12-15T02:15:07.695Z"
       }
     ],
     "address": "충남 예산군 응봉면 주령리 406-1",
@@ -84406,7 +84398,7 @@
     "employment": "정규직",
     "education": "고졸 이상",
     "conditions": [],
-    "checkedAt": "2026-12-14T05:48:32.833Z"
+    "checkedAt": "2026-12-15T02:15:07.712Z"
   },
   "saramin:55615352": {
     "sites": [
@@ -84415,7 +84407,7 @@
         "lat": 36.6693021288314,
         "lng": 126.752187542853,
         "source": "사람인 근무지",
-        "confirmedAt": "2026-12-14T05:48:34.024Z"
+        "confirmedAt": "2026-12-15T02:15:08.714Z"
       }
     ],
     "address": "(32446) 충남 예산군 응봉면 산단1길 66",
@@ -84426,7 +84418,7 @@
     "employment": "정규직",
     "education": "대졸(2,3년)이상",
     "conditions": [],
-    "checkedAt": "2026-12-14T05:48:34.035Z"
+    "checkedAt": "2026-12-15T02:15:08.725Z"
   },
   "saramin:55615349": {
     "sites": [
@@ -84435,7 +84427,7 @@
         "lat": 36.7686910466728,
         "lng": 126.718617498761,
         "source": "사람인 근무지",
-        "confirmedAt": "2026-12-14T05:48:35.354Z"
+        "confirmedAt": "2026-12-15T02:15:09.998Z"
       }
     ],
     "address": "(32400) 충남 예산군 고덕면 예당산단2길 14-16",
@@ -84446,7 +84438,7 @@
     "employment": "정규직",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-12-14T05:48:35.365Z"
+    "checkedAt": "2026-12-15T02:15:10.017Z"
   },
   "saramin:55615339": {
     "sites": [
@@ -84455,7 +84447,7 @@
         "lat": 36.7686910466728,
         "lng": 126.718617498761,
         "source": "사람인 근무지",
-        "confirmedAt": "2026-12-14T05:48:36.665Z"
+        "confirmedAt": "2026-12-15T02:15:11.341Z"
       }
     ],
     "address": "(32400) 충남 예산군 고덕면 예당산단2길 14-16",
@@ -84466,7 +84458,7 @@
     "employment": "정규직",
     "education": "고졸 이상",
     "conditions": [],
-    "checkedAt": "2026-12-14T05:48:36.676Z"
+    "checkedAt": "2026-12-15T02:15:11.358Z"
   },
   "saramin:55724728": {
     "sites": [
@@ -84475,7 +84467,7 @@
         "lat": 36.6588359645881,
         "lng": 126.663317861405,
         "source": "사람인 근무지",
-        "confirmedAt": "2026-12-14T05:49:30.237Z"
+        "confirmedAt": "2026-12-15T02:15:51.016Z"
       }
     ],
     "address": "충청남도 예산군 산수길 16 충남육아지원센타",
@@ -84486,7 +84478,7 @@
     "employment": "계약직1년",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-12-14T05:49:30.247Z"
+    "checkedAt": "2026-12-15T02:15:51.031Z"
   },
   "saramin:55725199": {
     "sites": [],
@@ -84558,7 +84550,7 @@
     "employment": "계약직3개월",
     "education": "대졸(4년)이상",
     "conditions": [],
-    "checkedAt": "2026-12-14T05:49:29.066Z"
+    "checkedAt": "2026-12-15T02:15:52.323Z"
   },
   "saramin:55712307": {
     "sites": [],
@@ -84570,7 +84562,7 @@
     "employment": "정규직",
     "education": "대졸(2,3년)이상",
     "conditions": [],
-    "checkedAt": "2026-12-14T05:49:31.360Z"
+    "checkedAt": "2026-12-15T02:15:53.330Z"
   },
   "saramin:55712317": {
     "sites": [],
@@ -84714,7 +84706,7 @@
     "employment": "정규직",
     "education": "고졸 이상",
     "conditions": [],
-    "checkedAt": "2026-12-13T10:49:34.547Z"
+    "checkedAt": "2026-12-15T02:17:34.641Z"
   },
   "saramin:55663381": {
     "sites": [],
@@ -84870,7 +84862,7 @@
     "employment": "정규직",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-12-13T10:49:35.664Z"
+    "checkedAt": "2026-12-15T02:17:35.860Z"
   },
   "saramin:55663355": {
     "sites": [],
@@ -84918,7 +84910,7 @@
     "employment": "정규직",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-12-14T05:49:32.463Z"
+    "checkedAt": "2026-12-15T02:15:54.777Z"
   },
   "saramin:55635418": {
     "sites": [],
@@ -85098,7 +85090,7 @@
     "employment": "계약직6개월",
     "education": "고졸 이상",
     "conditions": [],
-    "checkedAt": "2026-12-14T05:49:33.717Z"
+    "checkedAt": "2026-12-15T02:15:55.985Z"
   },
   "saramin:55613691": {
     "sites": [],
@@ -85464,7 +85456,7 @@
         "lat": 36.6548644186431,
         "lng": 126.674438150977,
         "source": "사람인 근무지",
-        "confirmedAt": "2026-12-14T05:47:02.910Z"
+        "confirmedAt": "2026-12-15T02:13:42.626Z"
       }
     ],
     "address": "(32263) 충남 홍성군 홍북읍 상하천로 24-1 유앤아이 빌딩",
@@ -85475,7 +85467,7 @@
     "employment": "계약직(기간제)1년",
     "education": "대졸(4년)이상",
     "conditions": [],
-    "checkedAt": "2026-12-14T05:47:02.921Z"
+    "checkedAt": "2026-12-15T02:13:42.641Z"
   },
   "saramin:55734658": {
     "sites": [
@@ -85524,7 +85516,7 @@
         "lat": 36.5995509905771,
         "lng": 126.647733764533,
         "source": "사람인 근무지",
-        "confirmedAt": "2026-12-14T05:47:06.232Z"
+        "confirmedAt": "2026-12-15T02:13:43.534Z"
       }
     ],
     "address": "(32226) 충남 홍성군 법원로 47",
@@ -85535,7 +85527,7 @@
     "employment": "계약직1년",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-12-14T05:47:06.243Z"
+    "checkedAt": "2026-12-15T02:13:43.550Z"
   },
   "work24:CIN:2612020003616": {
     "sites": [],
@@ -85787,7 +85779,7 @@
     "employment": "프리랜서",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-12-12T22:37:29.931Z"
+    "checkedAt": "2026-12-15T02:16:54.564Z"
   },
   "saramin:55737957": {
     "sites": [],
@@ -86367,11 +86359,11 @@
     "employment": "정규직 0 명",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-12-13T10:56:45.341Z",
+    "checkedAt": "2026-12-15T02:16:49.074Z",
     "originId": "work24:VALIDATION:K172222612020035",
     "originUrl": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=K172222612020035&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet",
     "originEvidence": "공개 제휴 원문 링크",
-    "originSourceCheckedAt": "2026-12-13T10:56:45.341Z"
+    "originSourceCheckedAt": "2026-12-15T02:16:49.074Z"
   },
   "jobkorea:WN:5770563": {
     "sites": [
@@ -86467,7 +86459,7 @@
     "employment": "정규직",
     "education": "고졸 이상",
     "conditions": [],
-    "checkedAt": "2026-12-14T05:49:21.672Z"
+    "checkedAt": "2026-12-15T02:15:49.800Z"
   },
   "saramin:55737877": {
     "sites": [],
@@ -86479,7 +86471,7 @@
     "employment": "계약직1년",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-12-14T05:49:24.109Z"
+    "checkedAt": "2026-12-15T02:15:43.896Z"
   },
   "saramin:55738534": {
     "sites": [],
@@ -86491,7 +86483,7 @@
     "employment": "정규직",
     "education": "고졸 이상",
     "conditions": [],
-    "checkedAt": "2026-12-14T05:49:27.826Z"
+    "checkedAt": "2026-12-15T02:15:47.475Z"
   },
   "saramin:55737908": {
     "sites": [],
@@ -86515,7 +86507,7 @@
     "employment": "정규직",
     "education": "고졸 이상",
     "conditions": [],
-    "checkedAt": "2026-12-14T05:49:25.349Z"
+    "checkedAt": "2026-12-15T02:15:45.253Z"
   },
   "saramin:55739389": {
     "sites": [],
@@ -86539,7 +86531,7 @@
     "employment": "정규직",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-12-13T10:49:31.766Z"
+    "checkedAt": "2026-12-15T02:17:33.739Z"
   },
   "saramin:55737927": {
     "sites": [],
@@ -86563,7 +86555,7 @@
     "employment": "정규직",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-12-13T10:49:30.702Z"
+    "checkedAt": "2026-12-15T02:17:32.285Z"
   },
   "saramin:55738558": {
     "sites": [],
@@ -86575,7 +86567,7 @@
     "employment": "정규직",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-12-14T05:49:26.569Z"
+    "checkedAt": "2026-12-15T02:15:46.431Z"
   },
   "saramin:55737874": {
     "sites": [],
@@ -86914,7 +86906,7 @@
         "lat": 36.72504283196301,
         "lng": 126.83445770325599,
         "source": "고용24 근무예정지",
-        "confirmedAt": "2026-12-14T05:48:55.974Z"
+        "confirmedAt": "2026-12-15T02:14:56.106Z"
       }
     ],
     "address": "충청남도 예산군 창신로19번길 9",
@@ -86925,11 +86917,11 @@
     "employment": "기간의 정함이 없는 근로계약(시간(선택)제)",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-12-14T05:48:54.703Z",
+    "checkedAt": "2026-12-15T02:14:55.551Z",
     "originId": "work24:VALIDATION:K180512612030004",
     "originUrl": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=K180512612030004&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet",
     "originEvidence": "공개 제휴 원문 링크",
-    "originSourceCheckedAt": "2026-12-14T05:48:54.703Z"
+    "originSourceCheckedAt": "2026-12-15T02:14:55.551Z"
   },
   "jobkorea:WN:5772484": {
     "sites": [
@@ -86938,7 +86930,7 @@
         "lat": 36.693910776284,
         "lng": 126.83357188392898,
         "source": "고용24 근무예정지",
-        "confirmedAt": "2026-12-14T05:55:01.159Z"
+        "confirmedAt": "2026-12-15T02:15:03.073Z"
       }
     ],
     "address": "충청남도 예산군 예산읍 금오대로 49-5",
@@ -86949,11 +86941,11 @@
     "employment": "기간의 정함이 있는 근로계약 · 12개월",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-12-14T06:13:28.458Z",
+    "checkedAt": "2026-12-15T02:15:02.486Z",
     "originId": "work24:VALIDATION:K172112612030026",
     "originUrl": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=K172112612030026&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet",
     "originEvidence": "공개 제휴 원문 링크",
-    "originSourceCheckedAt": "2026-12-14T06:13:28.458Z"
+    "originSourceCheckedAt": "2026-12-15T02:15:02.486Z"
   },
   "jobkorea:WN:5772485": {
     "sites": [],
@@ -86965,11 +86957,11 @@
     "employment": "기간의 정함이 없는 근로계약",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-12-14T06:13:25.085Z",
+    "checkedAt": "2026-12-15T02:14:58.941Z",
     "originId": "work24:VALIDATION:K172112612030027",
     "originUrl": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=K172112612030027&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet",
     "originEvidence": "공개 제휴 원문 링크",
-    "originSourceCheckedAt": "2026-12-14T06:13:25.085Z"
+    "originSourceCheckedAt": "2026-12-15T02:14:58.941Z"
   },
   "jobkorea:WN:5770928": {
     "sites": [],
@@ -87001,7 +86993,7 @@
         "lat": 36.6635328581086,
         "lng": 126.78609914326098,
         "source": "고용24 근무예정지",
-        "confirmedAt": "2026-12-14T05:49:11.426Z"
+        "confirmedAt": "2026-12-15T02:15:13.533Z"
       }
     ],
     "address": "충청남도 예산군 제이산단2길 133",
@@ -87012,11 +87004,11 @@
     "employment": "기간의 정함이 없는 근로계약",
     "education": "대졸(4년)",
     "conditions": [],
-    "checkedAt": "2026-12-14T05:49:09.411Z",
+    "checkedAt": "2026-12-15T02:15:12.976Z",
     "originId": "work24:VALIDATION:K180432612020012",
     "originUrl": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=K180432612020012&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet",
     "originEvidence": "공개 제휴 원문 링크",
-    "originSourceCheckedAt": "2026-12-14T05:49:09.411Z"
+    "originSourceCheckedAt": "2026-12-15T02:15:12.976Z"
   },
   "jobkorea:WN:5770597": {
     "sites": [
@@ -87025,7 +87017,7 @@
         "lat": 36.6635328581086,
         "lng": 126.78609914326098,
         "source": "고용24 근무예정지",
-        "confirmedAt": "2026-12-14T05:49:15.473Z"
+        "confirmedAt": "2026-12-15T02:15:17.134Z"
       }
     ],
     "address": "충청남도 예산군 제이산단2길 133",
@@ -87036,11 +87028,11 @@
     "employment": "기간의 정함이 없는 근로계약",
     "education": "고졸",
     "conditions": [],
-    "checkedAt": "2026-12-14T05:49:12.925Z",
+    "checkedAt": "2026-12-15T02:15:16.586Z",
     "originId": "work24:VALIDATION:K180432612020013",
     "originUrl": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=K180432612020013&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet",
     "originEvidence": "공개 제휴 원문 링크",
-    "originSourceCheckedAt": "2026-12-14T05:49:12.925Z"
+    "originSourceCheckedAt": "2026-12-15T02:15:16.586Z"
   },
   "jobkorea:WN:5770168": {
     "sites": [
@@ -87073,7 +87065,7 @@
         "lat": 36.6635328581086,
         "lng": 126.78609914326098,
         "source": "고용24 근무예정지",
-        "confirmedAt": "2026-12-14T05:49:08.898Z"
+        "confirmedAt": "2026-12-15T02:15:10.076Z"
       }
     ],
     "address": "충청남도 예산군 제이산단2길 133",
@@ -87084,11 +87076,11 @@
     "employment": "기간의 정함이 없는 근로계약",
     "education": "고졸",
     "conditions": [],
-    "checkedAt": "2026-12-14T05:49:05.315Z",
+    "checkedAt": "2026-12-15T02:15:09.518Z",
     "originId": "work24:VALIDATION:K180432612020011",
     "originUrl": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=K180432612020011&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet",
     "originEvidence": "공개 제휴 원문 링크",
-    "originSourceCheckedAt": "2026-12-14T05:49:05.315Z"
+    "originSourceCheckedAt": "2026-12-15T02:15:09.518Z"
   },
   "jobkorea:50480923": {
     "sites": [],
@@ -87732,11 +87724,11 @@
     "employment": "기간의 정함이 있는 근로계약 · 9개월",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-12-14T05:47:18.732Z",
+    "checkedAt": "2026-12-15T02:14:02.998Z",
     "originId": "work24:VALIDATION:K172222612040037",
     "originUrl": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=K172222612040037&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet",
     "originEvidence": "공개 제휴 원문 링크",
-    "originSourceCheckedAt": "2026-12-14T05:47:18.732Z"
+    "originSourceCheckedAt": "2026-12-15T02:14:02.998Z"
   },
   "jobkorea:WN:5775411": {
     "sites": [
@@ -87772,7 +87764,7 @@
     "employment": "정규직",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-12-14T05:47:34.842Z"
+    "checkedAt": "2026-12-15T02:14:13.069Z"
   },
   "saramin:55761515": {
     "sites": [
@@ -87781,7 +87773,7 @@
         "lat": 36.6539147116302,
         "lng": 126.666874980529,
         "source": "사람인 근무지",
-        "confirmedAt": "2026-12-14T05:47:37.604Z"
+        "confirmedAt": "2026-12-15T02:14:16.774Z"
       }
     ],
     "address": "충청남도 홍성군 홍북읍 홍예공원로 20 충남공감마루 1-1",
@@ -87792,7 +87784,7 @@
     "employment": "계약직1년",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-12-14T05:47:37.615Z"
+    "checkedAt": "2026-12-15T02:14:16.785Z"
   },
   "saramin:55761512": {
     "sites": [],
@@ -87813,7 +87805,7 @@
         "lat": 36.6539147116302,
         "lng": 126.666874980529,
         "source": "사람인 근무지",
-        "confirmedAt": "2026-12-14T05:47:39.126Z"
+        "confirmedAt": "2026-12-15T02:14:14.426Z"
       }
     ],
     "address": "충청남도 홍성군 홍북읍 홍예공원로 20 충남공감마루 3층",
@@ -87824,7 +87816,7 @@
     "employment": "계약직9개월",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-12-14T05:47:39.136Z"
+    "checkedAt": "2026-12-15T02:14:14.441Z"
   },
   "saramin:55761521": {
     "sites": [
@@ -87833,7 +87825,7 @@
         "lat": 36.6539147116302,
         "lng": 126.666874980529,
         "source": "사람인 근무지",
-        "confirmedAt": "2026-12-14T05:47:36.079Z"
+        "confirmedAt": "2026-12-15T02:14:15.743Z"
       }
     ],
     "address": "충청남도 홍성군 홍북읍 홍예공원로 20 충남공감마루 3층",
@@ -87844,7 +87836,7 @@
     "employment": "정규직",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-12-14T05:47:36.088Z"
+    "checkedAt": "2026-12-15T02:14:15.753Z"
   },
   "saramin:55761504": {
     "sites": [],
@@ -87877,7 +87869,7 @@
         "lat": 36.6548644186431,
         "lng": 126.674438150977,
         "source": "사람인 근무지",
-        "confirmedAt": "2026-12-14T05:47:40.184Z"
+        "confirmedAt": "2026-12-15T02:14:17.933Z"
       }
     ],
     "address": "충청남도 홍성군 홍북읍 상하천로 24-1 충남서부아동보호전문기관",
@@ -87888,7 +87880,7 @@
     "employment": "계약직11개월",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-12-14T05:47:40.193Z"
+    "checkedAt": "2026-12-15T02:14:17.948Z"
   },
   "saramin:55749830": {
     "sites": [
@@ -87897,7 +87889,7 @@
         "lat": 36.6548644186431,
         "lng": 126.674438150977,
         "source": "사람인 근무지",
-        "confirmedAt": "2026-12-14T05:47:41.850Z"
+        "confirmedAt": "2026-12-15T02:14:19.092Z"
       }
     ],
     "address": "충청남도 홍성군 홍북읍 상하천로 24-1 충남서부아동보호전문기관",
@@ -87908,7 +87900,7 @@
     "employment": "계약직1년",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-12-14T05:47:41.861Z"
+    "checkedAt": "2026-12-15T02:14:19.102Z"
   },
   "saramin:55761498": {
     "sites": [],
@@ -87932,7 +87924,7 @@
     "employment": "정규직",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-12-12T05:27:32.192Z"
+    "checkedAt": "2026-12-15T02:16:57.151Z"
   },
   "saramin:55749818": {
     "sites": [],
@@ -87944,7 +87936,7 @@
     "employment": "정규직",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-12-12T22:37:35.079Z"
+    "checkedAt": "2026-12-15T02:16:55.931Z"
   },
   "saramin:55749824": {
     "sites": [],
@@ -87956,7 +87948,7 @@
     "employment": "정규직",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-12-11T15:31:45.192Z"
+    "checkedAt": "2026-12-15T02:16:58.579Z"
   },
   "saramin:55749820": {
     "sites": [],
@@ -88049,7 +88041,7 @@
     "employment": "정규직",
     "education": "고졸 이상",
     "conditions": [],
-    "checkedAt": "2026-12-14T05:47:58.825Z"
+    "checkedAt": "2026-12-15T02:14:35.965Z"
   },
   "saramin:55757265": {
     "sites": [
@@ -88138,7 +88130,7 @@
         "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55754703"
       }
     ],
-    "checkedAt": "2026-12-14T05:47:59.998Z"
+    "checkedAt": "2026-12-15T02:14:37.257Z"
   },
   "saramin:55754566": {
     "sites": [],
@@ -88150,7 +88142,7 @@
     "employment": "정규직",
     "education": "고졸 이상",
     "conditions": [],
-    "checkedAt": "2026-12-14T05:48:01.216Z"
+    "checkedAt": "2026-12-15T02:14:38.341Z"
   },
   "saramin:55752989": {
     "sites": [],
@@ -88162,7 +88154,7 @@
     "employment": "정규직",
     "education": "대졸(2,3년)이상",
     "conditions": [],
-    "checkedAt": "2026-12-14T05:48:02.334Z"
+    "checkedAt": "2026-12-15T02:14:40.150Z"
   },
   "saramin:55752863": {
     "sites": [],
@@ -88174,7 +88166,7 @@
     "employment": "정규직",
     "education": "대졸(4년)이상",
     "conditions": [],
-    "checkedAt": "2026-12-14T05:48:06.471Z"
+    "checkedAt": "2026-12-15T02:14:43.530Z"
   },
   "saramin:55752802": {
     "sites": [],
@@ -88269,7 +88261,7 @@
     "employment": "정규직",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-12-14T05:49:12.811Z"
+    "checkedAt": "2026-12-15T02:15:35.268Z"
   },
   "saramin:55761466": {
     "sites": [],
@@ -88317,7 +88309,7 @@
     "employment": "정규직",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-12-14T05:49:15.318Z"
+    "checkedAt": "2026-12-15T02:15:37.694Z"
   },
   "saramin:55761450": {
     "sites": [],
@@ -88329,7 +88321,7 @@
     "employment": "정규직",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-12-14T05:49:14.151Z"
+    "checkedAt": "2026-12-15T02:15:36.597Z"
   },
   "saramin:55749791": {
     "sites": [],
@@ -88341,7 +88333,7 @@
     "employment": "정규직",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-12-14T05:49:16.482Z"
+    "checkedAt": "2026-12-15T02:15:39.007Z"
   },
   "saramin:55749771": {
     "sites": [],
@@ -88377,7 +88369,7 @@
     "employment": "계약직1년",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-12-14T05:49:17.853Z"
+    "checkedAt": "2026-12-15T02:15:40.265Z"
   },
   "saramin:55749776": {
     "sites": [],
@@ -88401,7 +88393,7 @@
     "employment": "프리랜서",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-12-14T05:49:20.572Z"
+    "checkedAt": "2026-12-15T02:15:42.802Z"
   },
   "saramin:55761428": {
     "sites": [],
@@ -88413,7 +88405,7 @@
     "employment": "정규직",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-12-14T05:49:19.068Z"
+    "checkedAt": "2026-12-15T02:15:41.572Z"
   },
   "saramin:55737866": {
     "sites": [],
@@ -88457,7 +88449,7 @@
     "employment": "정규직(수습기간)3개월",
     "education": "고졸 이상(예정자가능)",
     "conditions": [],
-    "checkedAt": "2026-12-14T05:47:57.595Z"
+    "checkedAt": "2026-12-15T02:14:34.808Z"
   },
   "saramin:55752949": {
     "sites": [],
@@ -88469,7 +88461,7 @@
     "employment": "계약직(정규직전환가능)",
     "education": "대졸(4년)이상",
     "conditions": [],
-    "checkedAt": "2026-12-14T05:48:03.439Z"
+    "checkedAt": "2026-12-15T02:14:41.189Z"
   },
   "saramin:55752947": {
     "sites": [],
@@ -88481,7 +88473,7 @@
     "employment": "정규직(수습기간)3개월",
     "education": "고졸 이상",
     "conditions": [],
-    "checkedAt": "2026-12-14T05:48:04.836Z"
+    "checkedAt": "2026-12-15T02:14:42.409Z"
   },
   "saramin:55751542": {
     "sites": [],
@@ -88493,7 +88485,7 @@
     "employment": "정규직",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-12-14T05:48:07.408Z"
+    "checkedAt": "2026-12-15T02:14:45.044Z"
   },
   "jobkorea:ALBAMON:120635540": {
     "sites": [
@@ -88619,7 +88611,7 @@
     "employment": "정규직",
     "education": "대졸(4년)이상",
     "conditions": [],
-    "checkedAt": "2026-12-14T05:47:56.502Z"
+    "checkedAt": "2026-12-15T02:14:33.537Z"
   },
   "saramin:55765148": {
     "sites": [],
@@ -88663,7 +88655,7 @@
     "employment": "정규직",
     "education": "대졸(4년)이상",
     "conditions": [],
-    "checkedAt": "2026-12-14T05:49:22.916Z"
+    "checkedAt": "2026-12-15T02:15:48.626Z"
   },
   "saramin:55749751": {
     "sites": [],
@@ -88955,7 +88947,7 @@
         "lat": 36.6712850917451,
         "lng": 126.748503181418,
         "source": "사람인 근무지",
-        "confirmedAt": "2026-12-14T05:47:00.946Z"
+        "confirmedAt": "2026-12-15T02:13:41.029Z"
       }
     ],
     "address": "(32415) 충남 예산군 삽교읍 산단1길 25 한국바스프(주)예산공장 내(주)GK네트웍스",
@@ -88973,7 +88965,7 @@
         "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55768095"
       }
     ],
-    "checkedAt": "2026-12-14T05:47:00.957Z"
+    "checkedAt": "2026-12-15T02:13:41.046Z"
   },
   "work24:VALIDATION:K120032612040040": {
     "sites": [
@@ -89897,7 +89889,7 @@
     "employment": "정규직",
     "education": "대졸(4년)이상",
     "conditions": [],
-    "checkedAt": "2026-12-14T05:55:55.613Z"
+    "checkedAt": "2026-12-15T02:14:32.447Z"
   },
   "saramin:55772255": {
     "sites": [
@@ -90313,7 +90305,7 @@
         "lat": 36.59530998741659,
         "lng": 126.66818460854302,
         "source": "고용24 근무예정지",
-        "confirmedAt": "2026-12-14T05:48:48.112Z"
+        "confirmedAt": "2026-12-15T02:13:57.522Z"
       }
     ],
     "address": "충청남도 홍성군 홍성읍 충절로1053번길 105-3, 1층",
@@ -90324,11 +90316,11 @@
     "employment": "기간의 정함이 있는 근로계약 · 3개월 (계약기간 만료 후 상용직 전환 검토)",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-12-14T06:00:00.819Z",
+    "checkedAt": "2026-12-15T02:13:55.922Z",
     "originId": "work24:VALIDATION:K172222612070014",
     "originUrl": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=K172222612070014&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet",
     "originEvidence": "공개 제휴 원문 링크",
-    "originSourceCheckedAt": "2026-12-14T06:00:00.819Z"
+    "originSourceCheckedAt": "2026-12-15T02:13:55.922Z"
   },
   "jobkorea:WN:5775755": {
     "sites": [
@@ -90364,11 +90356,11 @@
     "employment": "기간의 정함이 없는 근로계약",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-12-14T05:47:22.061Z",
+    "checkedAt": "2026-12-15T02:13:59.496Z",
     "originId": "work24:VALIDATION:K172222612040038",
     "originUrl": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=K172222612040038&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet",
     "originEvidence": "공개 제휴 원문 링크",
-    "originSourceCheckedAt": "2026-12-14T05:47:22.061Z"
+    "originSourceCheckedAt": "2026-12-15T02:13:59.496Z"
   },
   "jobkorea:50493063": {
     "sites": [],
@@ -90985,7 +90977,7 @@
         "lat": 36.66931641597711,
         "lng": 126.755042661854,
         "source": "고용24 근무예정지",
-        "confirmedAt": "2026-12-14T05:54:56.926Z"
+        "confirmedAt": "2026-12-15T02:14:52.611Z"
       }
     ],
     "address": "충청남도 예산군 응봉면 산단1길 78, (주)영신에프앤에스",
@@ -91009,11 +91001,11 @@
         "url": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=K172112612030043&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet"
       }
     ],
-    "checkedAt": "2026-12-14T06:13:21.673Z",
+    "checkedAt": "2026-12-15T02:14:51.985Z",
     "originId": "work24:VALIDATION:K172112612030043",
     "originUrl": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=K172112612030043&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet",
     "originEvidence": "공개 제휴 원문 링크",
-    "originSourceCheckedAt": "2026-12-14T06:13:21.673Z"
+    "originSourceCheckedAt": "2026-12-15T02:14:51.985Z"
   },
   "jobkorea:WN:5775938": {
     "sites": [
@@ -91899,7 +91891,7 @@
         "lat": 36.6586347872038,
         "lng": 126.687609626307,
         "source": "사람인 근무지",
-        "confirmedAt": "2026-12-14T05:46:59.722Z"
+        "confirmedAt": "2026-12-15T02:13:40.297Z"
       }
     ],
     "address": "(32258) 충남 홍성군 홍북읍 홍예로 360 서해안기후환경연구소",
@@ -91910,7 +91902,7 @@
     "employment": "계약직(기간제)",
     "education": "대졸(2,3년)이상(예정자가능)",
     "conditions": [],
-    "checkedAt": "2026-12-14T05:46:59.733Z"
+    "checkedAt": "2026-12-15T02:13:40.313Z"
   },
   "saramin:55782066": {
     "sites": [
@@ -92025,7 +92017,7 @@
     "employment": "정규직",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-12-14T05:52:56.063Z"
+    "checkedAt": "2026-12-15T02:14:10.851Z"
   },
   "saramin:55790335": {
     "sites": [],
@@ -92061,7 +92053,7 @@
     "employment": "계약직3개월",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-12-14T05:53:00.740Z"
+    "checkedAt": "2026-12-15T02:14:09.577Z"
   },
   "saramin:55778373": {
     "sites": [],
@@ -92097,7 +92089,7 @@
     "employment": "계약직3개월",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-12-14T05:47:33.821Z"
+    "checkedAt": "2026-12-15T02:14:11.861Z"
   },
   "saramin:55778617": {
     "sites": [],
@@ -92409,7 +92401,7 @@
     "employment": "정규직(수습기간)3개월",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-12-14T05:55:38.293Z"
+    "checkedAt": "2026-12-15T02:14:31.391Z"
   },
   "saramin:55782801": {
     "sites": [],
@@ -92610,7 +92602,7 @@
     "employment": "정규직(수습기간)2개월",
     "education": "고졸 이상",
     "conditions": [],
-    "checkedAt": "2026-12-14T05:48:08.738Z"
+    "checkedAt": "2026-12-15T02:14:45.898Z"
   },
   "jobkorea:WN:5779828": {
     "sites": [
@@ -92705,7 +92697,7 @@
     "employment": "계약직3개월",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-12-14T06:00:02.801Z"
+    "checkedAt": "2026-12-15T02:15:34.239Z"
   },
   "saramin:55789986": {
     "sites": [],
@@ -93194,7 +93186,7 @@
         "lat": 36.6017210411625,
         "lng": 126.661389171054,
         "source": "사람인 근무지",
-        "confirmedAt": "2026-12-13T10:48:35.571Z"
+        "confirmedAt": "2026-12-15T02:16:40.311Z"
       }
     ],
     "address": "(32228) 충남 홍성군 홍성읍 아문길 27",
@@ -93205,7 +93197,7 @@
     "employment": "정규직",
     "education": "대졸(2,3년)이상(예정자가능)",
     "conditions": [],
-    "checkedAt": "2026-12-13T10:48:35.593Z"
+    "checkedAt": "2026-12-15T02:16:40.328Z"
   },
   "saramin:55797366": {
     "sites": [],
@@ -93217,7 +93209,7 @@
     "employment": "정규직(수습기간)3개월",
     "education": "대졸(4년)이상(예정자가능)",
     "conditions": [],
-    "checkedAt": "2026-12-14T05:46:58.341Z"
+    "checkedAt": "2026-12-15T02:13:38.894Z"
   },
   "work24:CSI:55768265": {
     "sites": [],
@@ -93249,7 +93241,7 @@
         "lat": 36.5972891781307,
         "lng": 126.669976326205,
         "source": "사람인 근무지",
-        "confirmedAt": "2026-12-13T10:48:36.862Z"
+        "confirmedAt": "2026-12-15T02:16:41.313Z"
       }
     ],
     "address": "(32234) 충남 홍성군 홍성읍 홍장북로 480 프라임수학학원",
@@ -93260,7 +93252,7 @@
     "employment": "정규직(수습기간)-3개월계약직(정규직 전환가능)-3개월프리랜서",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-12-13T10:48:36.883Z"
+    "checkedAt": "2026-12-15T02:16:41.330Z"
   },
   "saramin:55796663": {
     "sites": [
@@ -93269,7 +93261,7 @@
         "lat": 36.622072994109665,
         "lng": 126.72523309358336,
         "source": "사람인 근무지",
-        "confirmedAt": "2026-12-13T10:48:40.502Z"
+        "confirmedAt": "2026-12-15T02:16:42.821Z"
       }
     ],
     "address": "(32280) 충남 홍성군 충서로 2176",
@@ -93280,7 +93272,7 @@
     "employment": "정규직(수습기간)3개월",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-12-13T10:48:40.522Z"
+    "checkedAt": "2026-12-15T02:16:42.837Z"
   },
   "saramin:55795797": {
     "sites": [
@@ -93289,7 +93281,7 @@
         "lat": 36.5653513464473,
         "lng": 126.651413502948,
         "source": "사람인 근무지",
-        "confirmedAt": "2026-12-13T10:48:41.802Z"
+        "confirmedAt": "2026-12-15T02:16:43.761Z"
       }
     ],
     "address": "(32214) 충남 홍성군 구항면 충서로966번길 41-41",
@@ -93300,7 +93292,7 @@
     "employment": "정규직(수습기간)3개월",
     "education": "고졸 이상",
     "conditions": [],
-    "checkedAt": "2026-12-13T10:48:41.821Z"
+    "checkedAt": "2026-12-15T02:16:43.791Z"
   },
   "work24:CSI:55454002": {
     "sites": [],
@@ -93335,7 +93327,7 @@
         "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55795771"
       }
     ],
-    "checkedAt": "2026-12-13T10:48:42.729Z"
+    "checkedAt": "2026-12-15T02:16:44.955Z"
   },
   "work24:VALIDATION:K172112612090044": {
     "sites": [],
@@ -93359,7 +93351,7 @@
     "employment": "정규직(수습기간)3개월",
     "education": "대졸(2,3년)이상",
     "conditions": [],
-    "checkedAt": "2026-12-13T10:48:44.016Z"
+    "checkedAt": "2026-12-15T02:16:46.280Z"
   },
   "work24:VALIDATION:K172112612090036": {
     "sites": [
@@ -93388,7 +93380,7 @@
         "lat": 36.5667356644651,
         "lng": 126.6533852832,
         "source": "사람인 근무지",
-        "confirmedAt": "2026-12-13T10:48:45.060Z"
+        "confirmedAt": "2026-12-15T02:16:47.355Z"
       }
     ],
     "address": "(32214) 충남 홍성군 구항면 충서로966번길 41-66",
@@ -93406,7 +93398,7 @@
         "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55794797"
       }
     ],
-    "checkedAt": "2026-12-13T10:48:45.080Z"
+    "checkedAt": "2026-12-15T02:16:47.371Z"
   },
   "work24:VALIDATION:KF11522612090002": {
     "sites": [],
@@ -93427,7 +93419,7 @@
         "lat": 36.7225255588619,
         "lng": 126.725662854451,
         "source": "사람인 근무지",
-        "confirmedAt": "2026-12-13T10:49:06.529Z"
+        "confirmedAt": "2026-12-15T02:17:11.111Z"
       }
     ],
     "address": "(32402) 충남 예산군 고덕면 삽교평야로 467",
@@ -93445,7 +93437,7 @@
         "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55797849"
       }
     ],
-    "checkedAt": "2026-12-13T10:49:06.548Z"
+    "checkedAt": "2026-12-15T02:17:11.126Z"
   },
   "work24:VALIDATION:K172112612090030": {
     "sites": [
@@ -93494,7 +93486,7 @@
         "lat": 36.7129329454517,
         "lng": 126.833845935987,
         "source": "사람인 근무지",
-        "confirmedAt": "2026-12-13T10:49:07.754Z"
+        "confirmedAt": "2026-12-15T02:17:12.013Z"
       }
     ],
     "address": "(32423) 충남 예산군 예산읍 신례원로 26 예산명지병원",
@@ -93505,7 +93497,7 @@
     "employment": "정규직",
     "education": "학력무관(예정자가능)",
     "conditions": [],
-    "checkedAt": "2026-12-13T10:49:07.772Z"
+    "checkedAt": "2026-12-15T02:17:12.029Z"
   },
   "work24:VALIDATION:K172112612090019": {
     "sites": [
@@ -93534,7 +93526,7 @@
         "lat": 36.7682185764065,
         "lng": 126.715579063353,
         "source": "사람인 근무지",
-        "confirmedAt": "2026-12-13T10:49:10.034Z"
+        "confirmedAt": "2026-12-15T02:17:13.454Z"
       }
     ],
     "address": "충남 예산군 고덕면 오추리 596-3",
@@ -93545,7 +93537,7 @@
     "employment": "계약직3개월",
     "education": "대졸(2,3년)이상",
     "conditions": [],
-    "checkedAt": "2026-12-13T10:49:10.058Z"
+    "checkedAt": "2026-12-15T02:17:13.465Z"
   },
   "work24:VALIDATION:K172222612090013": {
     "sites": [
@@ -93577,7 +93569,7 @@
     "employment": "정규직(수습기간)3개월",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-12-13T10:49:11.804Z"
+    "checkedAt": "2026-12-15T02:17:14.962Z"
   },
   "work24:VALIDATION:K172112612090008": {
     "sites": [
@@ -93609,7 +93601,7 @@
     "employment": "정규직(수습기간)3개월",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-12-13T10:49:15.344Z"
+    "checkedAt": "2026-12-15T02:17:15.988Z"
   },
   "work24:VALIDATION:K180012612090005": {
     "sites": [
@@ -93638,7 +93630,7 @@
         "lat": 36.6752425460684,
         "lng": 126.760059170231,
         "source": "사람인 근무지",
-        "confirmedAt": "2026-12-13T10:49:16.356Z"
+        "confirmedAt": "2026-12-15T02:17:17.157Z"
       }
     ],
     "address": "(32415) 충남 예산군 삽교읍 산단2길 166 (주)KFM",
@@ -93649,7 +93641,7 @@
     "employment": "정규직",
     "education": "학력무관(예정자가능)",
     "conditions": [],
-    "checkedAt": "2026-12-13T10:49:16.374Z"
+    "checkedAt": "2026-12-15T02:17:17.174Z"
   },
   "work24:CSI:55797036": {
     "sites": [
@@ -93718,7 +93710,7 @@
         "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55789245"
       }
     ],
-    "checkedAt": "2026-12-13T10:49:17.514Z"
+    "checkedAt": "2026-12-15T02:17:18.334Z"
   },
   "saramin:55786122": {
     "sites": [],
@@ -93737,7 +93729,7 @@
         "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55786122"
       }
     ],
-    "checkedAt": "2026-12-13T10:49:18.708Z"
+    "checkedAt": "2026-12-15T02:17:19.840Z"
   },
   "saramin:55780931": {
     "sites": [
@@ -93746,7 +93738,7 @@
         "lat": 36.6752064193491,
         "lng": 126.748575440629,
         "source": "사람인 근무지",
-        "confirmedAt": "2026-12-13T10:49:20.375Z"
+        "confirmedAt": "2026-12-15T02:17:21.404Z"
       }
     ],
     "address": "(32415) 충남 예산군 삽교읍 산단3길 50",
@@ -93757,7 +93749,7 @@
     "employment": "정규직(수습기간)3개월",
     "education": "대졸(4년)이상(예정자가능)",
     "conditions": [],
-    "checkedAt": "2026-12-13T10:49:20.393Z"
+    "checkedAt": "2026-12-15T02:17:21.421Z"
   },
   "saramin:55679156": {
     "sites": [],
@@ -93769,7 +93761,7 @@
     "employment": "정규직(수습기간)-3개월계약직(정규직 전환가능)-3개월",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-12-13T10:49:21.371Z"
+    "checkedAt": "2026-12-15T02:17:22.644Z"
   },
   "saramin:55675566": {
     "sites": [],
@@ -93781,7 +93773,7 @@
     "employment": "계약직파견직-1년",
     "education": "대졸(2,3년)이상",
     "conditions": [],
-    "checkedAt": "2026-12-13T10:49:22.537Z"
+    "checkedAt": "2026-12-15T02:17:24.018Z"
   },
   "work24:CSI:55679156": {
     "sites": [],
@@ -94480,7 +94472,7 @@
         "lat": 36.6560081360071,
         "lng": 126.67801945328,
         "source": "사람인 근무지",
-        "confirmedAt": "2026-12-14T05:50:06.809Z"
+        "confirmedAt": "2026-12-15T02:13:36.449Z"
       }
     ],
     "address": "(32263) 충남 홍성군 홍북읍 충남대로 64 NH농협충남통합본부",
@@ -94491,7 +94483,7 @@
     "employment": "계약직(무기계약직)",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-12-14T05:50:06.820Z"
+    "checkedAt": "2026-12-15T02:13:36.466Z"
   },
   "saramin:55805478": {
     "sites": [
@@ -94827,7 +94819,7 @@
         "lat": 36.73249447833926,
         "lng": 126.7118580112887,
         "source": "사람인 근무지",
-        "confirmedAt": "2026-12-14T05:47:55.295Z"
+        "confirmedAt": "2026-12-15T02:14:30.032Z"
       }
     ],
     "address": "(32402) 충남 예산군 사리용리길 250-8",
@@ -94845,7 +94837,7 @@
         "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55805124"
       }
     ],
-    "checkedAt": "2026-12-14T05:47:55.306Z"
+    "checkedAt": "2026-12-15T02:14:30.049Z"
   },
   "saramin:55805090": {
     "sites": [],
@@ -94965,7 +94957,7 @@
     "employment": "정규직",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-12-12T22:44:11.428Z"
+    "checkedAt": "2026-12-15T02:17:27.296Z"
   },
   "saramin:55801548": {
     "sites": [],
@@ -94977,7 +94969,7 @@
     "employment": "계약직1년",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-12-12T22:44:13.818Z"
+    "checkedAt": "2026-12-15T02:17:28.514Z"
   },
   "saramin:55801456": {
     "sites": [],
@@ -95264,7 +95256,7 @@
         "lat": 36.6423329091681,
         "lng": 126.675258557106,
         "source": "사람인 근무지",
-        "confirmedAt": "2026-12-13T10:48:26.416Z"
+        "confirmedAt": "2026-12-15T02:16:35.567Z"
       }
     ],
     "address": "(32275) 충남 홍성군 홍북읍 첨단산단2길 67",
@@ -95275,7 +95267,7 @@
     "employment": "프리랜서",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-12-13T10:48:26.435Z"
+    "checkedAt": "2026-12-15T02:16:35.584Z"
   },
   "work24:CSI:55808340": {
     "sites": [
@@ -95352,7 +95344,7 @@
         "lat": 36.6767732575084,
         "lng": 126.754339508345,
         "source": "사람인 근무지",
-        "confirmedAt": "2026-12-13T10:48:29.288Z"
+        "confirmedAt": "2026-12-15T02:16:36.671Z"
       }
     ],
     "address": "(32415) 충남 예산군 삽교읍 산단3길 93",
@@ -95363,7 +95355,7 @@
     "employment": "정규직(수습기간)3개월",
     "education": "학력무관(예정자가능)",
     "conditions": [],
-    "checkedAt": "2026-12-13T10:48:29.307Z"
+    "checkedAt": "2026-12-15T02:16:36.687Z"
   },
   "saramin:55807562": {
     "sites": [
@@ -95372,7 +95364,7 @@
         "lat": 36.6290285453726,
         "lng": 126.529380660051,
         "source": "사람인 근무지",
-        "confirmedAt": "2026-12-13T10:48:32.771Z"
+        "confirmedAt": "2026-12-15T02:16:37.827Z"
       }
     ],
     "address": "(32200) 충남 홍성군 갈산면 산단로 467 일진전기 홍성공장",
@@ -95383,7 +95375,7 @@
     "employment": "정규직(수습기간)3개월",
     "education": "고졸 이상",
     "conditions": [],
-    "checkedAt": "2026-12-13T10:48:32.799Z"
+    "checkedAt": "2026-12-15T02:16:37.845Z"
   },
   "saramin:55807526": {
     "sites": [
@@ -95392,7 +95384,7 @@
         "lat": 36.6290285453726,
         "lng": 126.529380660051,
         "source": "사람인 근무지",
-        "confirmedAt": "2026-12-13T10:48:34.022Z"
+        "confirmedAt": "2026-12-15T02:16:39.215Z"
       }
     ],
     "address": "(32200) 충남 홍성군 갈산면 산단로 467 일진전기 홍성공장",
@@ -95403,7 +95395,7 @@
     "employment": "정규직(수습기간)3개월",
     "education": "고졸 이상",
     "conditions": [],
-    "checkedAt": "2026-12-13T10:48:34.041Z"
+    "checkedAt": "2026-12-15T02:16:39.237Z"
   },
   "saramin:55647888": {
     "sites": [
@@ -95412,7 +95404,7 @@
         "lat": 36.6473516311213,
         "lng": 126.67573882157,
         "source": "사람인 근무지",
-        "confirmedAt": "2026-12-13T10:48:46.840Z"
+        "confirmedAt": "2026-12-15T02:16:48.677Z"
       }
     ],
     "address": "(32265) 충남 홍성군 홍북읍 홍학로 87 엘가프라자",
@@ -95423,7 +95415,7 @@
     "employment": "프리랜서",
     "education": "학력무관(예정자가능)",
     "conditions": [],
-    "checkedAt": "2026-12-13T10:48:46.860Z"
+    "checkedAt": "2026-12-15T02:16:48.694Z"
   },
   "saramin:55812135": {
     "sites": [],
@@ -95435,7 +95427,7 @@
     "employment": "계약직3개월",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-12-13T10:48:48.089Z"
+    "checkedAt": "2026-12-15T02:16:52.112Z"
   },
   "saramin:55813297": {
     "sites": [],
@@ -95447,7 +95439,7 @@
     "employment": "정규직",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-12-13T10:48:49.491Z"
+    "checkedAt": "2026-12-15T02:14:08.309Z"
   },
   "saramin:55812136": {
     "sites": [],
@@ -95459,7 +95451,7 @@
     "employment": "정규직",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-12-13T10:48:51.602Z"
+    "checkedAt": "2026-12-15T02:16:49.791Z"
   },
   "saramin:55811575": {
     "sites": [],
@@ -95471,7 +95463,7 @@
     "employment": "계약직1년",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-12-13T10:48:50.747Z"
+    "checkedAt": "2026-12-15T02:16:51.013Z"
   },
   "saramin:55813296": {
     "sites": [],
@@ -95483,7 +95475,7 @@
     "employment": "정규직",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-12-13T10:48:52.924Z"
+    "checkedAt": "2026-12-15T02:16:53.505Z"
   },
   "jobkorea:50451781": {
     "sites": [],
@@ -95529,7 +95521,7 @@
         "lat": 36.7682185764065,
         "lng": 126.715579063353,
         "source": "사람인 근무지",
-        "confirmedAt": "2026-12-13T10:48:54.522Z"
+        "confirmedAt": "2026-12-15T02:17:01.035Z"
       }
     ],
     "address": "충남 예산군 고덕면 오추리 596-3",
@@ -95540,7 +95532,7 @@
     "employment": "계약직(정규직전환가능)3개월",
     "education": "대졸(2,3년)이상",
     "conditions": [],
-    "checkedAt": "2026-12-13T10:48:54.541Z"
+    "checkedAt": "2026-12-15T02:17:01.051Z"
   },
   "saramin:55808791": {
     "sites": [
@@ -95549,7 +95541,7 @@
         "lat": 36.6693672821091,
         "lng": 126.757795090005,
         "source": "사람인 근무지",
-        "confirmedAt": "2026-12-13T10:48:55.502Z"
+        "confirmedAt": "2026-12-15T02:17:02.280Z"
       }
     ],
     "address": "(32446) 충남 예산군 응봉면 산단1길 110",
@@ -95560,7 +95552,7 @@
     "employment": "정규직(수습기간)3개월",
     "education": "대졸(4년)이상",
     "conditions": [],
-    "checkedAt": "2026-12-13T10:48:55.520Z"
+    "checkedAt": "2026-12-15T02:17:02.297Z"
   },
   "saramin:55808753": {
     "sites": [
@@ -95569,7 +95561,7 @@
         "lat": 36.6588359645881,
         "lng": 126.663317861405,
         "source": "사람인 근무지",
-        "confirmedAt": "2026-12-14T05:47:51.741Z"
+        "confirmedAt": "2026-12-15T02:14:26.497Z"
       }
     ],
     "address": "(32416) 충남 예산군 삽교읍 산수길 16 충남육아종합지원센터",
@@ -95580,7 +95572,7 @@
     "employment": "계약직(기간제)",
     "education": "학력무관(예정자가능)",
     "conditions": [],
-    "checkedAt": "2026-12-14T05:47:51.752Z"
+    "checkedAt": "2026-12-15T02:14:26.507Z"
   },
   "saramin:55808736": {
     "sites": [
@@ -95589,7 +95581,7 @@
         "lat": 36.6588359645881,
         "lng": 126.663317861405,
         "source": "사람인 근무지",
-        "confirmedAt": "2026-12-14T05:47:52.808Z"
+        "confirmedAt": "2026-12-15T02:14:27.615Z"
       }
     ],
     "address": "(32416) 충남 예산군 삽교읍 산수길 16 충남육아종합지원센터",
@@ -95600,7 +95592,7 @@
     "employment": "계약직(기간제)",
     "education": "학력무관(예정자가능)",
     "conditions": [],
-    "checkedAt": "2026-12-14T05:47:52.819Z"
+    "checkedAt": "2026-12-15T02:14:27.631Z"
   },
   "saramin:55808702": {
     "sites": [
@@ -95609,7 +95601,7 @@
         "lat": 36.6588359645881,
         "lng": 126.663317861405,
         "source": "사람인 근무지",
-        "confirmedAt": "2026-12-14T05:47:54.027Z"
+        "confirmedAt": "2026-12-15T02:14:28.732Z"
       }
     ],
     "address": "(32416) 충남 예산군 삽교읍 산수길 16 충남육아종합지원센터",
@@ -95620,7 +95612,7 @@
     "employment": "계약직(기간제)",
     "education": "대졸(2,3년)이상",
     "conditions": [],
-    "checkedAt": "2026-12-14T05:47:54.038Z"
+    "checkedAt": "2026-12-15T02:14:28.742Z"
   },
   "saramin:55808583": {
     "sites": [
@@ -95629,7 +95621,7 @@
         "lat": 36.6767732575084,
         "lng": 126.754339508345,
         "source": "사람인 근무지",
-        "confirmedAt": "2026-12-13T10:48:56.686Z"
+        "confirmedAt": "2026-12-15T02:17:03.419Z"
       }
     ],
     "address": "(32415) 충남 예산군 삽교읍 산단3길 93",
@@ -95640,7 +95632,7 @@
     "employment": "정규직(수습기간)3개월",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-12-13T10:48:56.703Z"
+    "checkedAt": "2026-12-15T02:17:03.435Z"
   },
   "saramin:55808340": {
     "sites": [
@@ -95649,7 +95641,7 @@
         "lat": 36.6498286013041,
         "lng": 126.7610616713,
         "source": "사람인 근무지",
-        "confirmedAt": "2026-12-13T10:48:57.934Z"
+        "confirmedAt": "2026-12-15T02:17:04.958Z"
       }
     ],
     "address": "(32446) 충남 예산군 응봉면 응봉로 50-10 나이스엘엠에스",
@@ -95660,7 +95652,7 @@
     "employment": "정규직",
     "education": "대졸(2,3년)이상",
     "conditions": [],
-    "checkedAt": "2026-12-13T10:48:57.951Z"
+    "checkedAt": "2026-12-15T02:17:04.969Z"
   },
   "saramin:55808318": {
     "sites": [
@@ -95669,7 +95661,7 @@
         "lat": 36.6631387149905,
         "lng": 126.676135124778,
         "source": "사람인 근무지",
-        "confirmedAt": "2026-12-13T10:48:59.124Z"
+        "confirmedAt": "2026-12-15T02:17:06.051Z"
       }
     ],
     "address": "(32416) 충남 예산군 삽교읍 청사로 217 엔젤스타워",
@@ -95680,7 +95672,7 @@
     "employment": "프리랜서",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-12-13T10:48:59.142Z"
+    "checkedAt": "2026-12-15T02:17:06.068Z"
   },
   "saramin:55807852": {
     "sites": [],
@@ -95692,7 +95684,7 @@
     "employment": "정규직(수습기간)1개월",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-12-13T10:49:03.217Z"
+    "checkedAt": "2026-12-15T02:17:07.617Z"
   },
   "saramin:55807020": {
     "sites": [],
@@ -95704,7 +95696,7 @@
     "employment": "정규직",
     "education": "대졸(4년)이상",
     "conditions": [],
-    "checkedAt": "2026-12-13T10:49:04.196Z"
+    "checkedAt": "2026-12-15T02:17:08.595Z"
   },
   "saramin:55806387": {
     "sites": [],
@@ -95716,7 +95708,7 @@
     "employment": "정규직(수습기간)3개월",
     "education": "대졸(2,3년)이상",
     "conditions": [],
-    "checkedAt": "2026-12-13T10:49:05.399Z"
+    "checkedAt": "2026-12-15T02:17:10.014Z"
   },
   "jobkorea:50519702": {
     "sites": [],
@@ -95808,7 +95800,7 @@
     "employment": "정규직",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-12-13T10:49:25.229Z"
+    "checkedAt": "2026-12-15T02:17:26.004Z"
   },
   "saramin:55812096": {
     "sites": [],
@@ -95861,7 +95853,7 @@
     "employment": "계약직1년",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-12-13T10:49:24.191Z"
+    "checkedAt": "2026-12-15T02:17:24.920Z"
   },
   "saramin:55812061": {
     "sites": [],
@@ -95873,7 +95865,7 @@
     "employment": "정규직",
     "education": "고졸 이상",
     "conditions": [],
-    "checkedAt": "2026-12-13T10:49:27.755Z"
+    "checkedAt": "2026-12-15T02:17:29.669Z"
   },
   "saramin:55801424": {
     "sites": [],
@@ -95885,7 +95877,7 @@
     "employment": "정규직",
     "education": "대졸(2,3년)이상",
     "conditions": [],
-    "checkedAt": "2026-12-13T10:49:28.957Z"
+    "checkedAt": "2026-12-15T02:17:30.991Z"
   },
   "jobkorea:ALBAMON:120713863": {
     "sites": [
@@ -97115,7 +97107,7 @@
     "employment": "계약직1년",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-12-14T05:47:32.387Z"
+    "checkedAt": "2026-12-15T02:14:05.857Z"
   },
   "saramin:55822660": {
     "sites": [],
@@ -97139,7 +97131,7 @@
     "employment": "정규직",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-12-14T05:47:29.493Z"
+    "checkedAt": "2026-12-15T02:14:07.124Z"
   },
   "saramin:55822655": {
     "sites": [],
@@ -97821,7 +97813,7 @@
         "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55824017"
       }
     ],
-    "checkedAt": "2026-12-13T10:48:25.336Z"
+    "checkedAt": "2026-12-15T02:16:59.924Z"
   },
   "jobkorea:50530699": {
     "sites": [],
@@ -98572,5 +98564,1351 @@
     "originUrl": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=K172112612140018&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet",
     "originEvidence": "공개 제휴 원문 링크",
     "originSourceCheckedAt": "2026-12-14T05:50:11.121Z"
+  },
+  "work24:VALIDATION:K172222612150005": {
+    "sites": [],
+    "address": "충청남도 홍성군 홍성읍 월산1길 38, 3층",
+    "closed": false,
+    "locationNote": "공개 상세공고에서 이 지역의 정확한 근무예정지 좌표를 확인하지 못했습니다.",
+    "factsVersion": 5,
+    "salary": "월급 230만원 ~ 260만원 이하 (기본급 기준 상여금 별도 : 350%) 협의가능",
+    "employment": "기간의 정함이 없는 근로계약",
+    "education": "학력무관",
+    "conditions": [],
+    "checkedAt": "2026-12-15T02:13:17.725Z"
+  },
+  "work24:CIN:2612150000255": {
+    "sites": [],
+    "address": "",
+    "closed": false,
+    "locationNote": "공개 상세공고에서 이 지역의 정확한 근무예정지 좌표를 확인하지 못했습니다.",
+    "factsVersion": 5,
+    "salary": "-",
+    "employment": "정규직",
+    "education": "학력무관",
+    "conditions": [
+      {
+        "id": "dorm",
+        "label": "기숙사 안내",
+        "evidence": "기숙사무료",
+        "url": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=2612150000255&infoTypeCd=CIN&infoTypeGroup=tb_workinfogubun"
+      }
+    ],
+    "checkedAt": "2026-12-15T02:13:18.766Z"
+  },
+  "work24:VALIDATION:K172222612140036": {
+    "sites": [
+      {
+        "address": "충청남도 홍성군 광천읍 홍남로 578-46, 고운주식회사",
+        "lat": 36.5003266701392,
+        "lng": 126.613623811277,
+        "source": "고용24 근무예정지",
+        "confirmedAt": "2026-12-15T02:13:20.084Z"
+      }
+    ],
+    "address": "충청남도 홍성군 광천읍 홍남로 578-46, 고운주식회사",
+    "closed": false,
+    "locationNote": "",
+    "factsVersion": 5,
+    "salary": "월급 230만원 이상",
+    "employment": "기간의 정함이 없는 근로계약",
+    "education": "학력무관",
+    "conditions": [],
+    "checkedAt": "2026-12-15T02:13:20.117Z"
+  },
+  "work24:VALIDATION:K172222612140035": {
+    "sites": [
+      {
+        "address": "충청남도 홍성군 홍북읍 상하천로 50 (충남통합보훈회관)",
+        "lat": 36.6549642731666,
+        "lng": 126.677389214065,
+        "source": "고용24 근무예정지",
+        "confirmedAt": "2026-12-15T02:13:21.312Z"
+      }
+    ],
+    "address": "충청남도 홍성군 홍북읍 상하천로 50 (충남통합보훈회관)",
+    "closed": false,
+    "locationNote": "",
+    "factsVersion": 5,
+    "salary": "월급 236만원 ~ 238만원 이하 (기본급 기준 상여금 별도 : 120%)",
+    "employment": "기간의 정함이 있는 근로계약 · 12개월",
+    "education": "학력무관",
+    "conditions": [],
+    "checkedAt": "2026-12-15T02:13:21.341Z"
+  },
+  "work24:VALIDATION:K172222612140034": {
+    "sites": [
+      {
+        "address": "충청남도 홍성군 홍성읍 대학1길 19, 대학본부 총무팀",
+        "lat": 36.57978637449139,
+        "lng": 126.659168993286,
+        "source": "고용24 근무예정지",
+        "confirmedAt": "2026-12-15T02:13:22.514Z"
+      }
+    ],
+    "address": "충청남도 홍성군 홍성읍 대학1길 19, 대학본부 총무팀",
+    "closed": false,
+    "locationNote": "",
+    "factsVersion": 5,
+    "salary": "월급 230만원 이상",
+    "employment": "기간의 정함이 없는 근로계약",
+    "education": "학력무관",
+    "conditions": [],
+    "checkedAt": "2026-12-15T02:13:22.541Z"
+  },
+  "work24:CSI:55836337": {
+    "sites": [
+      {
+        "address": "(32299) 충남 홍성군 장곡면 무한로749번길 54",
+        "lat": 36.4808777786483,
+        "lng": 126.73385779534,
+        "source": "사람인 근무지",
+        "confirmedAt": "2026-12-15T02:13:37.279Z"
+      }
+    ],
+    "address": "(32299) 충남 홍성군 장곡면 무한로749번길 54",
+    "closed": false,
+    "locationNote": "",
+    "factsVersion": 5,
+    "salary": "면접 후 결정",
+    "employment": "정규직(수습기간)3개월",
+    "education": "학력무관",
+    "conditions": [],
+    "checkedAt": "2026-12-15T02:13:23.576Z",
+    "originId": "saramin:55836337",
+    "originUrl": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55836337",
+    "originEvidence": "공개 제휴 원문 링크",
+    "originSourceCheckedAt": "2026-12-15T02:13:23.576Z"
+  },
+  "work24:CJK:51954812": {
+    "sites": [],
+    "address": "",
+    "closed": false,
+    "locationNote": "공개 상세공고에서 이 지역의 정확한 근무예정지 좌표를 확인하지 못했습니다.",
+    "factsVersion": 5,
+    "salary": "-",
+    "employment": "정규직",
+    "education": "고졸",
+    "conditions": [
+      {
+        "id": "shift",
+        "label": "교대 근무",
+        "evidence": "2교대",
+        "url": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=51954812&infoTypeCd=CJK&infoTypeGroup=tb_workinfogubun"
+      }
+    ],
+    "checkedAt": "2026-12-15T02:13:37.981Z"
+  },
+  "work24:VALIDATION:KJNP002612150001": {
+    "sites": [],
+    "address": "충청남도 예산군 삽교읍 홍예로 406, 충남스포츠센터",
+    "closed": false,
+    "locationNote": "공개 상세공고에서 이 지역의 정확한 근무예정지 좌표를 확인하지 못했습니다.",
+    "factsVersion": 5,
+    "salary": "월급 261만원 ~ 261만원 이하",
+    "employment": "기간의 정함이 있는 근로계약 · 12개월",
+    "education": "학력무관",
+    "conditions": [],
+    "checkedAt": "2026-12-15T02:13:39.061Z"
+  },
+  "work24:VALIDATION:K172112612150005": {
+    "sites": [],
+    "address": "충청남도 예산군 삽교읍 홍예로 406, 충남스포츠센터",
+    "closed": false,
+    "locationNote": "공개 상세공고에서 이 지역의 정확한 근무예정지 좌표를 확인하지 못했습니다.",
+    "factsVersion": 5,
+    "salary": "월급 263만원 이상",
+    "employment": "기간의 정함이 있는 근로계약 · 11개월 대체인력 채용",
+    "education": "학력무관",
+    "conditions": [],
+    "checkedAt": "2026-12-15T02:13:40.260Z"
+  },
+  "work24:VALIDATION:K172112612150003": {
+    "sites": [],
+    "address": "충청남도 예산군 고덕면 상몽1길 63-5",
+    "closed": false,
+    "locationNote": "공개 상세공고에서 이 지역의 정확한 근무예정지 좌표를 확인하지 못했습니다.",
+    "factsVersion": 5,
+    "salary": "시급 10,700원 ~ 10,700원 이하",
+    "employment": "기간의 정함이 없는 근로계약",
+    "education": "학력무관",
+    "conditions": [],
+    "checkedAt": "2026-12-15T02:13:41.340Z"
+  },
+  "work24:VALIDATION:K172112612150002": {
+    "sites": [
+      {
+        "address": "충청남도 예산군 고덕면 예당산단4길 19, 대달산업(주)",
+        "lat": 36.767970669408506,
+        "lng": 126.721132291507,
+        "source": "고용24 근무예정지",
+        "confirmedAt": "2026-12-15T02:13:42.662Z"
+      }
+    ],
+    "address": "충청남도 예산군 고덕면 예당산단4길 19, 대달산업(주)",
+    "closed": false,
+    "locationNote": "",
+    "factsVersion": 5,
+    "salary": "연봉 6,000만원 이상 협의가능",
+    "employment": "기간의 정함이 없는 근로계약",
+    "education": "대졸(4년)~박사",
+    "conditions": [],
+    "checkedAt": "2026-12-15T02:13:42.691Z"
+  },
+  "work24:VALIDATION:K172112612150001": {
+    "sites": [
+      {
+        "address": "충청남도 예산군 오가면 윤봉길로 1896",
+        "lat": 36.685217446045,
+        "lng": 126.77975788239098,
+        "source": "고용24 근무예정지",
+        "confirmedAt": "2026-12-15T02:13:43.870Z"
+      }
+    ],
+    "address": "충청남도 예산군 오가면 윤봉길로 1896",
+    "closed": false,
+    "locationNote": "",
+    "factsVersion": 5,
+    "salary": "연봉 3,300만원 ~ 3,800만원 이하",
+    "employment": "기간의 정함이 없는 근로계약",
+    "education": "고졸~대졸(4년)",
+    "conditions": [],
+    "checkedAt": "2026-12-15T02:13:43.900Z"
+  },
+  "work24:VALIDATION:K172112612140073": {
+    "sites": [],
+    "address": "충청남도 예산군 응봉면 산단1길 26",
+    "closed": false,
+    "locationNote": "공개 상세공고에서 이 지역의 정확한 근무예정지 좌표를 확인하지 못했습니다.",
+    "factsVersion": 5,
+    "salary": "연봉 4,000만원 이상",
+    "employment": "기간의 정함이 없는 근로계약",
+    "education": "학력무관",
+    "conditions": [],
+    "checkedAt": "2026-12-15T02:13:45.084Z"
+  },
+  "work24:VALIDATION:K172112612140072": {
+    "sites": [
+      {
+        "address": "충청남도 예산군 응봉면 산단1길 26",
+        "lat": 36.66873003732981,
+        "lng": 126.74944833252502,
+        "source": "고용24 근무예정지",
+        "confirmedAt": "2026-12-15T02:13:46.257Z"
+      }
+    ],
+    "address": "충청남도 예산군 응봉면 산단1길 26",
+    "closed": false,
+    "locationNote": "",
+    "factsVersion": 5,
+    "salary": "시급 10,320원 이상",
+    "employment": "기간의 정함이 없는 근로계약",
+    "education": "학력무관",
+    "conditions": [],
+    "checkedAt": "2026-12-15T02:13:46.287Z"
+  },
+  "work24:VALIDATION:K172112612140071": {
+    "sites": [
+      {
+        "address": "충청남도 예산군 응봉면 산단1길 26",
+        "lat": 36.66873003732981,
+        "lng": 126.74944833252502,
+        "source": "고용24 근무예정지",
+        "confirmedAt": "2026-12-15T02:13:47.524Z"
+      }
+    ],
+    "address": "충청남도 예산군 응봉면 산단1길 26",
+    "closed": false,
+    "locationNote": "",
+    "factsVersion": 5,
+    "salary": "시급 10,320원 이상",
+    "employment": "기간의 정함이 없는 근로계약",
+    "education": "학력무관",
+    "conditions": [],
+    "checkedAt": "2026-12-15T02:13:47.555Z"
+  },
+  "work24:VALIDATION:K172112612140070": {
+    "sites": [
+      {
+        "address": "충청남도 예산군 응봉면 산단1길 26",
+        "lat": 36.66873003732981,
+        "lng": 126.74944833252502,
+        "source": "고용24 근무예정지",
+        "confirmedAt": "2026-12-15T02:13:48.651Z"
+      }
+    ],
+    "address": "충청남도 예산군 응봉면 산단1길 26",
+    "closed": false,
+    "locationNote": "",
+    "factsVersion": 5,
+    "salary": "연봉 3,000만원 이상",
+    "employment": "기간의 정함이 없는 근로계약",
+    "education": "학력무관",
+    "conditions": [],
+    "checkedAt": "2026-12-15T02:13:48.677Z"
+  },
+  "work24:VALIDATION:K172112612140069": {
+    "sites": [
+      {
+        "address": "충청남도 예산군 응봉면 산단1길 26",
+        "lat": 36.66873003732981,
+        "lng": 126.74944833252502,
+        "source": "고용24 근무예정지",
+        "confirmedAt": "2026-12-15T02:13:49.882Z"
+      }
+    ],
+    "address": "충청남도 예산군 응봉면 산단1길 26",
+    "closed": false,
+    "locationNote": "",
+    "factsVersion": 5,
+    "salary": "시급 10,320원 이상",
+    "employment": "기간의 정함이 없는 근로계약",
+    "education": "학력무관",
+    "conditions": [],
+    "checkedAt": "2026-12-15T02:13:49.908Z"
+  },
+  "work24:VALIDATION:K172112612140068": {
+    "sites": [
+      {
+        "address": "충청남도 예산군 응봉면 산단1길 26",
+        "lat": 36.66873003732981,
+        "lng": 126.74944833252502,
+        "source": "고용24 근무예정지",
+        "confirmedAt": "2026-12-15T02:13:51.040Z"
+      }
+    ],
+    "address": "충청남도 예산군 응봉면 산단1길 26",
+    "closed": false,
+    "locationNote": "",
+    "factsVersion": 5,
+    "salary": "시급 10,320원 이상",
+    "employment": "기간의 정함이 없는 근로계약",
+    "education": "학력무관",
+    "conditions": [],
+    "checkedAt": "2026-12-15T02:13:51.073Z"
+  },
+  "work24:VALIDATION:K172112612140067": {
+    "sites": [
+      {
+        "address": "충청남도 예산군 응봉면 산단1길 26",
+        "lat": 36.66873003732981,
+        "lng": 126.74944833252502,
+        "source": "고용24 근무예정지",
+        "confirmedAt": "2026-12-15T02:13:53.292Z"
+      }
+    ],
+    "address": "충청남도 예산군 응봉면 산단1길 26",
+    "closed": false,
+    "locationNote": "",
+    "factsVersion": 5,
+    "salary": "시급 10,320원 ~ 10,320원 이하",
+    "employment": "기간의 정함이 없는 근로계약",
+    "education": "학력무관",
+    "conditions": [],
+    "checkedAt": "2026-12-15T02:13:53.318Z"
+  },
+  "work24:CSI:55832213": {
+    "sites": [
+      {
+        "address": "(32451) 충남 예산군 신양면 당진영덕고속도로 33 예산휴게소 상행",
+        "lat": 36.619634467276654,
+        "lng": 126.84657884471419,
+        "source": "사람인 근무지",
+        "confirmedAt": "2026-12-15T02:13:56.094Z"
+      }
+    ],
+    "address": "(32451) 충남 예산군 신양면 당진영덕고속도로 33 예산휴게소 상행",
+    "closed": false,
+    "locationNote": "",
+    "factsVersion": 5,
+    "salary": "월급 283 만원 (주 40시간) 급여 근무 시간 주 40시간 기준 최저임금은 2,156,880원 입니다. (단, 이는 연장,야간,휴일 수당이 제외된 금액일 수 있습니다.) 닫기",
+    "employment": "계약직(정규직전환가능)1년",
+    "education": "학력무관",
+    "conditions": [],
+    "checkedAt": "2026-12-15T02:13:53.621Z",
+    "originId": "saramin:55832213",
+    "originUrl": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55832213",
+    "originEvidence": "공개 제휴 원문 링크",
+    "originSourceCheckedAt": "2026-12-15T02:13:53.621Z"
+  },
+  "work24:CSI:55833452": {
+    "sites": [
+      {
+        "address": "(32417) 충남 예산군 신암면 추사로 235-4 녹십자수의약품주식회사",
+        "lat": 36.7470705660258,
+        "lng": 126.824155405004,
+        "source": "사람인 근무지",
+        "confirmedAt": "2026-12-15T02:13:59.930Z"
+      }
+    ],
+    "address": "(32417) 충남 예산군 신암면 추사로 235-4 녹십자수의약품주식회사",
+    "closed": false,
+    "locationNote": "",
+    "factsVersion": 5,
+    "salary": "면접 후 결정",
+    "employment": "정규직(수습기간)3개월",
+    "education": "대졸(2,3년)이상(예정자가능)",
+    "conditions": [],
+    "checkedAt": "2026-12-15T02:13:57.817Z",
+    "originId": "saramin:55833452",
+    "originUrl": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55833452",
+    "originEvidence": "공개 제휴 원문 링크",
+    "originSourceCheckedAt": "2026-12-15T02:13:57.817Z"
+  },
+  "jobkorea:50532080": {
+    "sites": [],
+    "address": "충남 서산시 갈산동 175-1 거주지 인근 배정근무",
+    "closed": false,
+    "multiArea": false,
+    "locationNote": "공개 상세공고에서 이 지역의 정확한 근무지 좌표를 확인하지 못했습니다.",
+    "title": "당진,서산,충남) 택배기사채용 (차량지원o,보증금x)/월480이상/초보o",
+    "company": "비에스글로벌로지스",
+    "expiresAt": "2027-12-14T08:22:00.000Z",
+    "experience": "경력무관",
+    "factsVersion": 5,
+    "salary": "월급 480~490만원(면접 후 결정)",
+    "employment": "OTHER",
+    "education": "학력무관",
+    "conditions": [],
+    "checkedAt": "2026-12-15T02:15:41.520Z"
+  },
+  "jobkorea:50541171": {
+    "sites": [],
+    "address": "충남 홍성군 구항면 오봉리 662-5 인근",
+    "closed": false,
+    "multiArea": false,
+    "locationNote": "공개 상세공고에서 이 지역의 정확한 근무지 좌표를 확인하지 못했습니다.",
+    "title": "중견기업 상여400프로 주간 교대 오퍼레이터 채용 기숙사무료",
+    "company": "푸드에이스",
+    "expiresAt": "2027-12-14T06:00:00.000Z",
+    "experience": "신입",
+    "factsVersion": 5,
+    "salary": "연봉 5,500~6,000만원",
+    "employment": "FULL_TIME · CONTRACTOR",
+    "education": "학력무관",
+    "conditions": [
+      {
+        "id": "dorm",
+        "label": "기숙사 안내",
+        "evidence": "기숙사무료",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50541171"
+      }
+    ],
+    "checkedAt": "2026-12-15T02:15:44.797Z"
+  },
+  "jobkorea:50540841": {
+    "sites": [],
+    "address": "충남 홍성군 홍성읍 대학1길 19 (남장리, 혜전대학교대학본부) 혜전대학교",
+    "closed": false,
+    "multiArea": false,
+    "locationNote": "공개 상세공고에서 이 지역의 정확한 근무지 좌표를 확인하지 못했습니다.",
+    "title": "혜전대학교 기술직 직원 채용 공고(기계설비유지관리 및 일반행정)",
+    "company": "혜전대학교",
+    "expiresAt": "2026-12-23T06:00:00.000Z",
+    "experience": "경력무관",
+    "factsVersion": 5,
+    "salary": "월급 230만원",
+    "employment": "FULL_TIME",
+    "education": "학력무관",
+    "conditions": [],
+    "checkedAt": "2026-12-15T02:15:47.962Z"
+  },
+  "jobkorea:50540432": {
+    "sites": [],
+    "address": "충남 홍성군 홍성읍 법원로 29 (월산리) 율산빌딩 4층",
+    "closed": false,
+    "multiArea": false,
+    "locationNote": "공개 상세공고에서 이 지역의 정확한 근무지 좌표를 확인하지 못했습니다.",
+    "title": "변호사 조윤성법률사무소 사무직원 채용 공고",
+    "company": "변호사 조윤성법률사무소",
+    "expiresAt": "2027-01-15T14:59:00.000Z",
+    "experience": "신입·경력",
+    "factsVersion": 5,
+    "salary": "월급 225만원",
+    "employment": "FULL_TIME",
+    "education": "고졸 이상",
+    "conditions": [],
+    "checkedAt": "2026-12-15T02:15:51.516Z"
+  },
+  "jobkorea:50537577": {
+    "sites": [],
+    "address": "경기 광명시 신기로 21 (일직동, 대호엠스퀘어) (GS스틸타워) 11층 1103호",
+    "closed": false,
+    "multiArea": false,
+    "locationNote": "공개 상세공고에서 이 지역의 정확한 근무지 좌표를 확인하지 못했습니다.",
+    "title": "(장기근무 가능자 지원)화물차운전원/고정노선/화물차기사",
+    "company": "주식회사 한길통운",
+    "expiresAt": "2027-03-13T14:59:00.000Z",
+    "experience": "경력무관",
+    "factsVersion": 5,
+    "salary": "월급 750만원(면접 후 결정)",
+    "employment": "FULL_TIME · CONTRACTOR · CONTRACTOR",
+    "education": "학력무관",
+    "conditions": [],
+    "checkedAt": "2026-12-15T02:15:55.366Z"
+  },
+  "saramin:55842033": {
+    "sites": [
+      {
+        "address": "(32213) 충남 홍성군 구성북로 201",
+        "lat": 36.60323476435284,
+        "lng": 126.60663101942248,
+        "source": "사람인 근무지",
+        "confirmedAt": "2026-12-15T02:15:58.296Z"
+      }
+    ],
+    "address": "(32213) 충남 홍성군 구성북로 201",
+    "closed": false,
+    "locationNote": "",
+    "factsVersion": 5,
+    "salary": "면접 후 결정",
+    "employment": "정규직(수습기간)2개월",
+    "education": "학력무관",
+    "conditions": [],
+    "checkedAt": "2026-12-15T02:15:58.314Z"
+  },
+  "jobkorea:50539386": {
+    "sites": [],
+    "address": "충남 홍성군 용봉산2길 41 (상하리) 케이카페",
+    "closed": false,
+    "multiArea": false,
+    "locationNote": "공개 상세공고에서 이 지역의 정확한 근무지 좌표를 확인하지 못했습니다.",
+    "title": "바리스타 정직원 구합니다",
+    "company": "케이(k-cafe)",
+    "expiresAt": "2026-12-21T14:59:00.000Z",
+    "experience": "경력무관",
+    "factsVersion": 5,
+    "salary": "회사 내규에 따름",
+    "employment": "FULL_TIME",
+    "education": "학력무관",
+    "conditions": [],
+    "checkedAt": "2026-12-15T02:15:59.391Z"
+  },
+  "saramin:55841619": {
+    "sites": [
+      {
+        "address": "(32244) 충남 홍성군 홍성읍 대학1길 19 혜전대학교",
+        "lat": 36.5797863744914,
+        "lng": 126.659168993286,
+        "source": "사람인 근무지",
+        "confirmedAt": "2026-12-15T02:15:59.429Z"
+      }
+    ],
+    "address": "(32244) 충남 홍성군 홍성읍 대학1길 19 혜전대학교",
+    "closed": false,
+    "locationNote": "",
+    "factsVersion": 5,
+    "salary": "월급 230 만원 (주 40시간) 급여 근무 시간 주 40시간 기준 최저임금은 2,156,880원 입니다. (단, 이는 연장,야간,휴일 수당이 제외된 금액일 수 있습니다.) 닫기",
+    "employment": "정규직(수습기간)1년",
+    "education": "학력무관",
+    "conditions": [],
+    "checkedAt": "2026-12-15T02:15:59.447Z"
+  },
+  "saramin:55841040": {
+    "sites": [
+      {
+        "address": "(32226) 충남 홍성군 홍성읍 법원로 29",
+        "lat": 36.599551776175,
+        "lng": 126.649651130146,
+        "source": "사람인 근무지",
+        "confirmedAt": "2026-12-15T02:16:00.857Z"
+      }
+    ],
+    "address": "(32226) 충남 홍성군 홍성읍 법원로 29",
+    "closed": false,
+    "locationNote": "",
+    "factsVersion": 5,
+    "salary": "월급 225 만원 (주 40시간) 급여 근무 시간 주 40시간 기준 최저임금은 2,156,880원 입니다. (단, 이는 연장,야간,휴일 수당이 제외된 금액일 수 있습니다.) 닫기",
+    "employment": "정규직(수습기간)3개월",
+    "education": "고졸 이상(예정자가능)",
+    "conditions": [],
+    "checkedAt": "2026-12-15T02:16:00.873Z"
+  },
+  "jobkorea:WN:5790243": {
+    "sites": [],
+    "address": "충청남도 홍성군 홍성읍 법원로 41, 503호 (홍성법조타운)",
+    "closed": false,
+    "locationNote": "공개 상세공고에서 이 지역의 정확한 근무예정지 좌표를 확인하지 못했습니다.",
+    "factsVersion": 5,
+    "salary": "연봉 2,600만원 이상",
+    "employment": "기간의 정함이 없는 근로계약",
+    "education": "학력무관",
+    "conditions": [],
+    "checkedAt": "2026-12-15T02:16:02.054Z",
+    "originId": "work24:VALIDATION:K172222612140019",
+    "originUrl": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=K172222612140019&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet",
+    "originEvidence": "공개 제휴 원문 링크",
+    "originSourceCheckedAt": "2026-12-15T02:16:02.054Z"
+  },
+  "saramin:55840453": {
+    "sites": [
+      {
+        "address": "(32210) 충남 홍성군 은하면 충서로 77",
+        "lat": 36.4914378530546,
+        "lng": 126.614117176146,
+        "source": "사람인 근무지",
+        "confirmedAt": "2026-12-15T02:16:02.082Z"
+      }
+    ],
+    "address": "(32210) 충남 홍성군 은하면 충서로 77",
+    "closed": false,
+    "locationNote": "",
+    "factsVersion": 5,
+    "salary": "면접 후 결정",
+    "employment": "정규직(수습기간)3개월",
+    "education": "고졸 이상",
+    "conditions": [],
+    "checkedAt": "2026-12-15T02:16:02.099Z"
+  },
+  "saramin:55837253": {
+    "sites": [
+      {
+        "address": "(32265) 충남 홍성군 홍북읍 홍학로 81 모아빌딩",
+        "lat": 36.6477203470037,
+        "lng": 126.675133502942,
+        "source": "사람인 근무지",
+        "confirmedAt": "2026-12-15T02:16:02.970Z"
+      }
+    ],
+    "address": "(32265) 충남 홍성군 홍북읍 홍학로 81 모아빌딩",
+    "closed": false,
+    "locationNote": "",
+    "factsVersion": 5,
+    "salary": "면접 후 결정",
+    "employment": "계약직(무기계약직)-1년프리랜서",
+    "education": "대졸(4년)이상(예정자가능)",
+    "conditions": [],
+    "checkedAt": "2026-12-15T02:16:02.985Z"
+  },
+  "saramin:55836562": {
+    "sites": [
+      {
+        "address": "(32277) 충남 홍성군 홍북읍 첨단산단5길 6",
+        "lat": 36.6349741813481,
+        "lng": 126.667037039203,
+        "source": "사람인 근무지",
+        "confirmedAt": "2026-12-15T02:16:04.420Z"
+      }
+    ],
+    "address": "(32277) 충남 홍성군 홍북읍 첨단산단5길 6",
+    "closed": false,
+    "locationNote": "",
+    "factsVersion": 5,
+    "salary": "면접 후 결정",
+    "employment": "정규직(수습기간)-3개월계약직(기간제/정규직 전환가능)",
+    "education": "대졸(2,3년)이상",
+    "conditions": [],
+    "checkedAt": "2026-12-15T02:16:04.436Z"
+  },
+  "saramin:55836337": {
+    "sites": [
+      {
+        "address": "(32299) 충남 홍성군 장곡면 무한로749번길 54",
+        "lat": 36.4808777786483,
+        "lng": 126.73385779534,
+        "source": "사람인 근무지",
+        "confirmedAt": "2026-12-15T02:16:05.456Z"
+      }
+    ],
+    "address": "(32299) 충남 홍성군 장곡면 무한로749번길 54",
+    "closed": false,
+    "locationNote": "",
+    "factsVersion": 5,
+    "salary": "면접 후 결정",
+    "employment": "정규직(수습기간)3개월",
+    "education": "학력무관",
+    "conditions": [],
+    "checkedAt": "2026-12-15T02:16:05.473Z"
+  },
+  "jobkorea:WN:5790059": {
+    "sites": [
+      {
+        "address": "충청남도 홍성군 원천1길 73-10, 1층",
+        "lat": 36.55321124506839,
+        "lng": 126.657674540662,
+        "source": "고용24 근무예정지",
+        "confirmedAt": "2026-12-14T05:46:53.133Z"
+      }
+    ],
+    "address": "충청남도 홍성군 원천1길 73-10, 1층",
+    "closed": false,
+    "locationNote": "",
+    "factsVersion": 5,
+    "salary": "시급 10,700원 ~ 10,700원 이하",
+    "employment": "기간의 정함이 없는 근로계약",
+    "education": "학력무관",
+    "conditions": [],
+    "checkedAt": "2026-12-15T02:16:05.503Z",
+    "originId": "work24:VALIDATION:KEC0172612140004",
+    "originUrl": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=KEC0172612140004&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet",
+    "originEvidence": "공개 제휴 원문 링크",
+    "originSourceCheckedAt": "2026-12-15T02:16:05.503Z"
+  },
+  "saramin:55835874": {
+    "sites": [
+      {
+        "address": "(32214) 충남 홍성군 구항면 충서로966번길 41-41",
+        "lat": 36.5653513464473,
+        "lng": 126.651413502948,
+        "source": "사람인 근무지",
+        "confirmedAt": "2026-12-15T02:16:06.903Z"
+      }
+    ],
+    "address": "(32214) 충남 홍성군 구항면 충서로966번길 41-41",
+    "closed": false,
+    "locationNote": "",
+    "factsVersion": 5,
+    "salary": "연봉 3,800 만원 (주 40시간) 급여 근무 시간 주 40시간 기준 최저임금은 25,882,560원 입니다. (단, 이는 연장,야간,휴일 수당이 제외된 금액일 수 있습니다.) 닫기",
+    "employment": "계약직(무기계약직)1년",
+    "education": "고졸 이상",
+    "conditions": [],
+    "checkedAt": "2026-12-15T02:16:06.918Z"
+  },
+  "saramin:55839211": {
+    "sites": [],
+    "address": "충청남도 홍성군 홍북읍 상하천로 50",
+    "closed": false,
+    "locationNote": "공개 페이지에서 정확한 근무지 좌표를 확인하지 못했습니다.",
+    "factsVersion": 5,
+    "salary": "연봉 2,832 만원",
+    "employment": "계약직1년",
+    "education": "학력무관",
+    "conditions": [],
+    "checkedAt": "2026-12-15T02:16:07.996Z"
+  },
+  "jobkorea:WN:5791678": {
+    "sites": [
+      {
+        "address": "충청남도 홍성군 홍성읍 대학1길 19, 대학본부 총무팀",
+        "lat": 36.57978637449139,
+        "lng": 126.659168993286,
+        "source": "고용24 근무예정지",
+        "confirmedAt": "2026-12-15T02:13:22.514Z"
+      }
+    ],
+    "address": "충청남도 홍성군 홍성읍 대학1길 19, 대학본부 총무팀",
+    "closed": false,
+    "locationNote": "",
+    "factsVersion": 5,
+    "salary": "월급 230만원 이상",
+    "employment": "기간의 정함이 없는 근로계약",
+    "education": "학력무관",
+    "conditions": [],
+    "checkedAt": "2026-12-15T02:16:09.013Z",
+    "originId": "work24:VALIDATION:K172222612140034",
+    "originUrl": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=K172222612140034&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet",
+    "originEvidence": "공개 제휴 원문 링크",
+    "originSourceCheckedAt": "2026-12-15T02:16:09.013Z"
+  },
+  "saramin:55839210": {
+    "sites": [],
+    "address": "충청남도 홍성군 홍성읍 대학1길 19 대학본부 총무팀",
+    "closed": false,
+    "locationNote": "공개 페이지에서 정확한 근무지 좌표를 확인하지 못했습니다.",
+    "factsVersion": 5,
+    "salary": "연봉 2,760 만원",
+    "employment": "정규직",
+    "education": "학력무관",
+    "conditions": [],
+    "checkedAt": "2026-12-15T02:16:09.060Z"
+  },
+  "saramin:55839196": {
+    "sites": [],
+    "address": "충청남도 홍성군 장곡면 홍장남로144번길 163-119 홍성농장",
+    "closed": false,
+    "locationNote": "공개 페이지에서 정확한 근무지 좌표를 확인하지 못했습니다.",
+    "factsVersion": 5,
+    "salary": "시급 10,320 원",
+    "employment": "정규직",
+    "education": "학력무관",
+    "conditions": [],
+    "checkedAt": "2026-12-15T02:16:10.304Z"
+  },
+  "saramin:55839198": {
+    "sites": [],
+    "address": "충청남도 홍성군 홍성읍 법원로 41 503호",
+    "closed": false,
+    "locationNote": "공개 페이지에서 정확한 근무지 좌표를 확인하지 못했습니다.",
+    "factsVersion": 5,
+    "salary": "연봉 2,600 만원",
+    "employment": "정규직",
+    "education": "학력무관",
+    "conditions": [],
+    "checkedAt": "2026-12-15T02:16:11.497Z"
+  },
+  "jobkorea:50536592": {
+    "sites": [],
+    "address": "충남 천안시 동남구 해솔1길 27 (구성동) 지하1층",
+    "closed": false,
+    "multiArea": false,
+    "locationNote": "공개 상세공고에서 이 지역의 정확한 근무지 좌표를 확인하지 못했습니다.",
+    "title": "[천안] 베리뷔페 조리부 정직원 및 아르바이트 모집",
+    "company": "주식회사베리",
+    "expiresAt": "2027-01-14T14:59:00.000Z",
+    "experience": "신입·경력",
+    "factsVersion": 5,
+    "salary": "회사 내규에 따름(면접 후 결정)",
+    "employment": "FULL_TIME · PART_TIME",
+    "education": "고졸 이상",
+    "conditions": [],
+    "checkedAt": "2026-12-15T02:16:12.567Z"
+  },
+  "saramin:55842862": {
+    "sites": [
+      {
+        "address": "충남 예산군 신암면 추사로 235-15 (충남동물약품수출단지내: 구)신암산업단지)",
+        "lat": 36.7459889181,
+        "lng": 126.8218906376,
+        "source": "사람인 근무지",
+        "confirmedAt": "2026-12-15T02:16:12.833Z"
+      }
+    ],
+    "address": "충남 예산군 신암면 추사로 235-15 (충남동물약품수출단지내: 구)신암산업단지)",
+    "closed": false,
+    "locationNote": "",
+    "factsVersion": 5,
+    "salary": "연봉 3,200 만원 (주 40시간) 급여 근무 시간 주 40시간 기준 최저임금은 25,882,560원 입니다. (단, 이는 연장,야간,휴일 수당이 제외된 금액일 수 있습니다.) 닫기",
+    "employment": "정규직",
+    "education": "대졸(4년)이상(예정자가능)",
+    "conditions": [],
+    "checkedAt": "2026-12-15T02:16:12.851Z"
+  },
+  "saramin:55842733": {
+    "sites": [
+      {
+        "address": "(32413) 충남 예산군 삽교읍 두루머리길 33",
+        "lat": 36.6926891493307,
+        "lng": 126.751210184032,
+        "source": "사람인 근무지",
+        "confirmedAt": "2026-12-15T02:16:13.764Z"
+      }
+    ],
+    "address": "(32413) 충남 예산군 삽교읍 두루머리길 33",
+    "closed": false,
+    "locationNote": "",
+    "factsVersion": 5,
+    "salary": "월급 350 만원 (주 40시간) 급여 근무 시간 주 40시간 기준 최저임금은 2,156,880원 입니다. (단, 이는 연장,야간,휴일 수당이 제외된 금액일 수 있습니다.) 닫기",
+    "employment": "정규직(수습기간)6개월",
+    "education": "고졸 이상",
+    "conditions": [
+      {
+        "id": "shift",
+        "label": "교대 근무",
+        "evidence": "2교대 외",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55842733"
+      }
+    ],
+    "checkedAt": "2026-12-15T02:16:13.780Z"
+  },
+  "saramin:55842275": {
+    "sites": [
+      {
+        "address": "(32400) 충남 예산군 고덕면 예당산단4길 19",
+        "lat": 36.7679706694085,
+        "lng": 126.721132291507,
+        "source": "사람인 근무지",
+        "confirmedAt": "2026-12-15T02:16:14.852Z"
+      }
+    ],
+    "address": "(32400) 충남 예산군 고덕면 예당산단4길 19",
+    "closed": false,
+    "locationNote": "",
+    "factsVersion": 5,
+    "salary": "면접 후 결정",
+    "employment": "정규직(수습기간)3개월",
+    "education": "대졸(4년)이상",
+    "conditions": [],
+    "checkedAt": "2026-12-15T02:16:14.869Z"
+  },
+  "jobkorea:50415278": {
+    "sites": [],
+    "address": "경기 광명시 신기로 21 (일직동, 대호엠스퀘어) 1103호, 1104호",
+    "closed": false,
+    "multiArea": false,
+    "locationNote": "공개 상세공고에서 이 지역의 정확한 근무지 좌표를 확인하지 못했습니다.",
+    "title": "[5톤화물차운전기사] 초기비용선지원 / 고정노선 / 정년X 상하차 X/5톤기사",
+    "company": "㈜서진로지스",
+    "expiresAt": "2027-02-13T14:59:00.000Z",
+    "experience": "신입",
+    "factsVersion": 5,
+    "salary": "월급 500~900만원",
+    "employment": "CONTRACTOR",
+    "education": "학력무관",
+    "conditions": [],
+    "checkedAt": "2026-12-15T02:16:16.182Z"
+  },
+  "saramin:55841775": {
+    "sites": [
+      {
+        "address": "(32441) 충남 예산군 마상길 9",
+        "lat": 36.6780097034951,
+        "lng": 126.83433265638,
+        "source": "사람인 근무지",
+        "confirmedAt": "2026-12-15T02:16:16.343Z"
+      }
+    ],
+    "address": "(32441) 충남 예산군 마상길 9",
+    "closed": false,
+    "locationNote": "",
+    "factsVersion": 5,
+    "salary": "면접 후 결정",
+    "employment": "정규직(수습기간)3개월",
+    "education": "학력무관",
+    "conditions": [],
+    "checkedAt": "2026-12-15T02:16:16.359Z"
+  },
+  "saramin:55841719": {
+    "sites": [
+      {
+        "address": "(32441) 충남 예산군 예산읍 마상길 9",
+        "lat": 36.6780097034951,
+        "lng": 126.83433265638,
+        "source": "사람인 근무지",
+        "confirmedAt": "2026-12-15T02:16:17.511Z"
+      }
+    ],
+    "address": "(32441) 충남 예산군 예산읍 마상길 9",
+    "closed": false,
+    "locationNote": "",
+    "factsVersion": 5,
+    "salary": "면접 후 결정",
+    "employment": "정규직(수습기간)3개월",
+    "education": "학력무관",
+    "conditions": [],
+    "checkedAt": "2026-12-15T02:16:17.528Z"
+  },
+  "saramin:55841677": {
+    "sites": [],
+    "address": "",
+    "closed": false,
+    "locationNote": "공개 페이지에서 정확한 근무지 좌표를 확인하지 못했습니다.",
+    "factsVersion": 5,
+    "salary": "면접 후 결정",
+    "employment": "정규직(수습기간)3개월",
+    "education": "학력무관",
+    "conditions": [
+      {
+        "id": "dorm",
+        "label": "기숙사 안내",
+        "evidence": "기숙사 지원]프리미엄 레저시설 조리팀 채용",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55841677"
+      }
+    ],
+    "checkedAt": "2026-12-15T02:16:18.693Z"
+  },
+  "saramin:55834217": {
+    "sites": [
+      {
+        "address": "(32401) 충남 예산군 상몽산단로 111",
+        "lat": 36.7984184368705,
+        "lng": 126.700665727567,
+        "source": "사람인 근무지",
+        "confirmedAt": "2026-12-15T02:16:19.742Z"
+      }
+    ],
+    "address": "(32401) 충남 예산군 상몽산단로 111",
+    "closed": false,
+    "locationNote": "",
+    "factsVersion": 5,
+    "salary": "연봉 3,510 만원 (주 40시간) 급여 근무 시간 주 40시간 기준 최저임금은 25,882,560원 입니다. (단, 이는 연장,야간,휴일 수당이 제외된 금액일 수 있습니다.) 닫기",
+    "employment": "정규직(수습기간)3개월",
+    "education": "고졸 이상",
+    "conditions": [],
+    "checkedAt": "2026-12-15T02:16:19.758Z"
+  },
+  "jobkorea:50541502": {
+    "sites": [],
+    "address": "충남 천안시 동남구 청수9로 47 (청당동) 엠피스비즈니스센터 5층 AIA프리미어파트너스 Aone본부",
+    "closed": false,
+    "multiArea": false,
+    "locationNote": "공개 상세공고에서 이 지역의 정확한 근무지 좌표를 확인하지 못했습니다.",
+    "title": "[천안시-직전연봉 60프로/리쿨비 900만] 지점장,사업단장,본부장 채용",
+    "company": "에이아이프리미어파트너스㈜",
+    "expiresAt": "2027-01-15T14:59:00.000Z",
+    "experience": "경력무관",
+    "factsVersion": 5,
+    "salary": "회사 내규에 따름",
+    "employment": "CONTRACTOR",
+    "education": "학력무관",
+    "conditions": [],
+    "checkedAt": "2026-12-15T02:16:20.171Z"
+  },
+  "saramin:55834205": {
+    "sites": [
+      {
+        "address": "(32415) 충남 예산군 삽교읍 산단3길 93",
+        "lat": 36.6767732575084,
+        "lng": 126.754339508345,
+        "source": "사람인 근무지",
+        "confirmedAt": "2026-12-15T02:16:21.194Z"
+      }
+    ],
+    "address": "(32415) 충남 예산군 삽교읍 산단3길 93",
+    "closed": false,
+    "locationNote": "",
+    "factsVersion": 5,
+    "salary": "면접 후 결정",
+    "employment": "정규직",
+    "education": "학력무관",
+    "conditions": [],
+    "checkedAt": "2026-12-15T02:16:21.211Z"
+  },
+  "saramin:55834098": {
+    "sites": [
+      {
+        "address": "충남 예산군 응봉면 193-3",
+        "lat": 36.65443,
+        "lng": 126.7695681,
+        "source": "사람인 근무지",
+        "confirmedAt": "2026-12-15T02:16:22.231Z"
+      }
+    ],
+    "address": "충남 예산군 응봉면 193-3",
+    "closed": false,
+    "locationNote": "",
+    "factsVersion": 5,
+    "salary": "연봉 4,500 만원 (주 50시간) 급여 근무 시간 주 50시간 기준 최저임금은 31,207,680원 입니다. (단, 이는 연장,야간,휴일 수당이 제외된 금액일 수 있습니다.) 닫기",
+    "employment": "정규직(수습기간)3개월",
+    "education": "고졸 이상",
+    "conditions": [],
+    "checkedAt": "2026-12-15T02:16:22.250Z"
+  },
+  "saramin:55833812": {
+    "sites": [],
+    "address": "(32415) 충남 예산군 삽교읍 산단2길 ***",
+    "closed": false,
+    "locationNote": "공개 페이지에서 정확한 근무지 좌표를 확인하지 못했습니다.",
+    "factsVersion": 5,
+    "salary": "면접 후 결정",
+    "employment": "정규직",
+    "education": "학력무관",
+    "conditions": [],
+    "checkedAt": "2026-12-15T02:16:23.361Z"
+  },
+  "jobkorea:50536802": {
+    "sites": [],
+    "address": "충남 예산군 삽교읍 산단3길 93 (효림리)",
+    "closed": false,
+    "multiArea": false,
+    "locationNote": "공개 상세공고에서 이 지역의 정확한 근무지 좌표를 확인하지 못했습니다.",
+    "title": "물류팀 물류배송기사 및 수행기사 모십니다.",
+    "company": "㈜신성티엔에프",
+    "expiresAt": "2027-01-14T14:59:00.000Z",
+    "experience": "경력",
+    "factsVersion": 5,
+    "salary": "회사 내규에 따름(면접 후 결정)",
+    "employment": "FULL_TIME",
+    "education": "학력무관",
+    "conditions": [],
+    "checkedAt": "2026-12-15T02:16:23.837Z"
+  },
+  "jobkorea:ALBAMON:120783173": {
+    "sites": [],
+    "address": "충남 홍성군 홍북로718번길 2 (갈산리) 1층",
+    "expiresAt": null,
+    "closed": false,
+    "locationNote": "공개 제휴공고에서 정확한 근무지 좌표를 확인하지 못했습니다.",
+    "factsVersion": 5,
+    "salary": "시급10,320원연장.특근별도2026년 최저시급 10,320원급여계산기",
+    "employment": "정규직, 계약직",
+    "education": "학력무관",
+    "conditions": [
+      {
+        "id": "bus",
+        "label": "통근버스 안내",
+        "evidence": "통근버스 운행",
+        "url": "https://www.albamon.com/jobs/detail/120783173"
+      }
+    ],
+    "checkedAt": "2026-12-15T02:16:24.336Z"
+  },
+  "saramin:55833452": {
+    "sites": [
+      {
+        "address": "(32417) 충남 예산군 신암면 추사로 235-4 녹십자수의약품주식회사",
+        "lat": 36.7470705660258,
+        "lng": 126.824155405004,
+        "source": "사람인 근무지",
+        "confirmedAt": "2026-12-15T02:16:24.656Z"
+      }
+    ],
+    "address": "(32417) 충남 예산군 신암면 추사로 235-4 녹십자수의약품주식회사",
+    "closed": false,
+    "locationNote": "",
+    "factsVersion": 5,
+    "salary": "면접 후 결정",
+    "employment": "정규직(수습기간)3개월",
+    "education": "대졸(2,3년)이상(예정자가능)",
+    "conditions": [],
+    "checkedAt": "2026-12-15T02:16:24.674Z"
+  },
+  "saramin:55832213": {
+    "sites": [
+      {
+        "address": "(32451) 충남 예산군 신양면 당진영덕고속도로 33 예산휴게소 상행",
+        "lat": 36.619634467276654,
+        "lng": 126.84657884471419,
+        "source": "사람인 근무지",
+        "confirmedAt": "2026-12-15T02:16:25.754Z"
+      }
+    ],
+    "address": "(32451) 충남 예산군 신양면 당진영덕고속도로 33 예산휴게소 상행",
+    "closed": false,
+    "locationNote": "",
+    "factsVersion": 5,
+    "salary": "월급 283 만원 (주 40시간) 급여 근무 시간 주 40시간 기준 최저임금은 2,156,880원 입니다. (단, 이는 연장,야간,휴일 수당이 제외된 금액일 수 있습니다.) 닫기",
+    "employment": "계약직(정규직전환가능)1년",
+    "education": "학력무관",
+    "conditions": [],
+    "checkedAt": "2026-12-15T02:16:25.771Z"
+  },
+  "saramin:55581900": {
+    "sites": [
+      {
+        "address": "(32446) 충남 예산군 응봉면 산단1길 26",
+        "lat": 36.6687300373298,
+        "lng": 126.749448332525,
+        "source": "사람인 근무지",
+        "confirmedAt": "2026-12-15T02:16:27.272Z"
+      }
+    ],
+    "address": "(32446) 충남 예산군 응봉면 산단1길 26",
+    "closed": false,
+    "locationNote": "",
+    "factsVersion": 5,
+    "salary": "면접 후 결정",
+    "employment": "정규직",
+    "education": "대졸(4년)이상",
+    "conditions": [],
+    "checkedAt": "2026-12-15T02:16:27.287Z"
+  },
+  "jobkorea:ALBAMON:120765657": {
+    "sites": [
+      {
+        "address": "충남 예산군 예산시장길 2 (예산리) 108-109호, 낙원약과",
+        "lat": 36.677032470703125,
+        "lng": 126.84964752197266,
+        "source": "잡코리아 제휴 알바몬 근무지",
+        "confirmedAt": "2026-12-15T02:16:27.760Z"
+      }
+    ],
+    "address": "충남 예산군 예산시장길 2 (예산리) 108-109호, 낙원약과",
+    "expiresAt": null,
+    "closed": false,
+    "locationNote": "",
+    "factsVersion": 5,
+    "salary": "시급11,000원수습기간있음수습시간 동안 급여 변동은 없음.2026년 최저시급 10,320원급여계산기",
+    "employment": "정규직",
+    "education": "학력무관",
+    "conditions": [],
+    "checkedAt": "2026-12-15T02:16:27.765Z"
+  },
+  "saramin:55839167": {
+    "sites": [],
+    "address": "충청남도 예산군 응봉면 산단1길 26",
+    "closed": false,
+    "locationNote": "공개 페이지에서 정확한 근무지 좌표를 확인하지 못했습니다.",
+    "factsVersion": 5,
+    "salary": "시급 10,320 원",
+    "employment": "정규직",
+    "education": "학력무관",
+    "conditions": [],
+    "checkedAt": "2026-12-15T02:16:28.170Z"
+  },
+  "jobkorea:WN:5790965": {
+    "sites": [
+      {
+        "address": "충청남도 예산군 응봉면 산단1길 26",
+        "lat": 36.66873003732981,
+        "lng": 126.74944833252502,
+        "source": "고용24 근무예정지",
+        "confirmedAt": "2026-12-15T02:13:47.524Z"
+      }
+    ],
+    "address": "충청남도 예산군 응봉면 산단1길 26",
+    "closed": false,
+    "locationNote": "",
+    "factsVersion": 5,
+    "salary": "시급 10,320원 이상",
+    "employment": "기간의 정함이 없는 근로계약",
+    "education": "학력무관",
+    "conditions": [],
+    "checkedAt": "2026-12-15T02:16:28.244Z",
+    "originId": "work24:VALIDATION:K172112612140071",
+    "originUrl": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=K172112612140071&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet",
+    "originEvidence": "공개 제휴 원문 링크",
+    "originSourceCheckedAt": "2026-12-15T02:16:28.244Z"
+  },
+  "saramin:55839168": {
+    "sites": [],
+    "address": "충청남도 예산군 응봉면 산단1길 26",
+    "closed": false,
+    "locationNote": "공개 페이지에서 정확한 근무지 좌표를 확인하지 못했습니다.",
+    "factsVersion": 5,
+    "salary": "연봉 4,000 만원",
+    "employment": "정규직",
+    "education": "학력무관",
+    "conditions": [],
+    "checkedAt": "2026-12-15T02:16:29.385Z"
+  },
+  "saramin:55839164": {
+    "sites": [],
+    "address": "충청남도 예산군 응봉면 산단1길 26",
+    "closed": false,
+    "locationNote": "공개 페이지에서 정확한 근무지 좌표를 확인하지 못했습니다.",
+    "factsVersion": 5,
+    "salary": "시급 10,320 원",
+    "employment": "정규직",
+    "education": "학력무관",
+    "conditions": [],
+    "checkedAt": "2026-12-15T02:16:30.585Z"
+  },
+  "jobkorea:WN:5790966": {
+    "sites": [
+      {
+        "address": "충청남도 예산군 응봉면 산단1길 26",
+        "lat": 36.66873003732981,
+        "lng": 126.74944833252502,
+        "source": "고용24 근무예정지",
+        "confirmedAt": "2026-12-15T02:13:46.257Z"
+      }
+    ],
+    "address": "충청남도 예산군 응봉면 산단1길 26",
+    "closed": false,
+    "locationNote": "",
+    "factsVersion": 5,
+    "salary": "시급 10,320원 이상",
+    "employment": "기간의 정함이 없는 근로계약",
+    "education": "학력무관",
+    "conditions": [],
+    "checkedAt": "2026-12-15T02:16:31.751Z",
+    "originId": "work24:VALIDATION:K172112612140072",
+    "originUrl": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=K172112612140072&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet",
+    "originEvidence": "공개 제휴 원문 링크",
+    "originSourceCheckedAt": "2026-12-15T02:16:31.751Z"
+  },
+  "saramin:55839132": {
+    "sites": [],
+    "address": "충청남도 예산군 신양면 당진영덕고속도로 34 예산(대전방향)휴게소",
+    "closed": false,
+    "locationNote": "공개 페이지에서 정확한 근무지 좌표를 확인하지 못했습니다.",
+    "factsVersion": 5,
+    "salary": "연봉 3,520 만원",
+    "employment": "정규직",
+    "education": "학력무관",
+    "conditions": [],
+    "checkedAt": "2026-12-15T02:16:31.832Z"
+  },
+  "saramin:55839166": {
+    "sites": [],
+    "address": "충청남도 예산군 응봉면 산단1길 26",
+    "closed": false,
+    "locationNote": "공개 페이지에서 정확한 근무지 좌표를 확인하지 못했습니다.",
+    "factsVersion": 5,
+    "salary": "시급 10,320 원",
+    "employment": "정규직",
+    "education": "학력무관",
+    "conditions": [],
+    "checkedAt": "2026-12-15T02:16:33.143Z"
+  },
+  "saramin:55839165": {
+    "sites": [],
+    "address": "충청남도 예산군 응봉면 산단1길 26",
+    "closed": false,
+    "locationNote": "공개 페이지에서 정확한 근무지 좌표를 확인하지 못했습니다.",
+    "factsVersion": 5,
+    "salary": "시급 10,320 원",
+    "employment": "정규직",
+    "education": "학력무관",
+    "conditions": [],
+    "checkedAt": "2026-12-15T02:16:34.166Z"
+  },
+  "jobkorea:WN:5790968": {
+    "sites": [
+      {
+        "address": "충청남도 예산군 응봉면 산단1길 26",
+        "lat": 36.66873003732981,
+        "lng": 126.74944833252502,
+        "source": "고용24 근무예정지",
+        "confirmedAt": "2026-12-15T02:13:51.040Z"
+      }
+    ],
+    "address": "충청남도 예산군 응봉면 산단1길 26",
+    "closed": false,
+    "locationNote": "",
+    "factsVersion": 5,
+    "salary": "시급 10,320원 이상",
+    "employment": "기간의 정함이 없는 근로계약",
+    "education": "학력무관",
+    "conditions": [],
+    "checkedAt": "2026-12-15T02:16:35.244Z",
+    "originId": "work24:VALIDATION:K172112612140068",
+    "originUrl": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=K172112612140068&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet",
+    "originEvidence": "공개 제휴 원문 링크",
+    "originSourceCheckedAt": "2026-12-15T02:16:35.244Z"
+  },
+  "jobkorea:WN:5791278": {
+    "sites": [
+      {
+        "address": "충청남도 예산군 응봉면 산단1길 26",
+        "lat": 36.66873003732981,
+        "lng": 126.74944833252502,
+        "source": "고용24 근무예정지",
+        "confirmedAt": "2026-12-15T02:13:48.651Z"
+      }
+    ],
+    "address": "충청남도 예산군 응봉면 산단1길 26",
+    "closed": false,
+    "locationNote": "",
+    "factsVersion": 5,
+    "salary": "연봉 3,000만원 이상",
+    "employment": "기간의 정함이 없는 근로계약",
+    "education": "학력무관",
+    "conditions": [],
+    "checkedAt": "2026-12-15T02:16:38.708Z",
+    "originId": "work24:VALIDATION:K172112612140070",
+    "originUrl": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=K172112612140070&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet",
+    "originEvidence": "공개 제휴 원문 링크",
+    "originSourceCheckedAt": "2026-12-15T02:16:38.708Z"
+  },
+  "jobkorea:WN:5791279": {
+    "sites": [],
+    "address": "충청남도 예산군 응봉면 산단1길 26",
+    "closed": false,
+    "locationNote": "공개 상세공고에서 이 지역의 정확한 근무예정지 좌표를 확인하지 못했습니다.",
+    "factsVersion": 5,
+    "salary": "연봉 4,000만원 이상",
+    "employment": "기간의 정함이 없는 근로계약",
+    "education": "학력무관",
+    "conditions": [],
+    "checkedAt": "2026-12-15T02:16:43.267Z",
+    "originId": "work24:VALIDATION:K172112612140073",
+    "originUrl": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=K172112612140073&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet",
+    "originEvidence": "공개 제휴 원문 링크",
+    "originSourceCheckedAt": "2026-12-15T02:16:43.267Z"
+  },
+  "jobkorea:WN:5790969": {
+    "sites": [
+      {
+        "address": "충청남도 예산군 응봉면 산단1길 26",
+        "lat": 36.66873003732981,
+        "lng": 126.74944833252502,
+        "source": "고용24 근무예정지",
+        "confirmedAt": "2026-12-15T02:13:49.882Z"
+      }
+    ],
+    "address": "충청남도 예산군 응봉면 산단1길 26",
+    "closed": false,
+    "locationNote": "",
+    "factsVersion": 5,
+    "salary": "시급 10,320원 이상",
+    "employment": "기간의 정함이 없는 근로계약",
+    "education": "학력무관",
+    "conditions": [],
+    "checkedAt": "2026-12-15T02:16:45.712Z",
+    "originId": "work24:VALIDATION:K172112612140069",
+    "originUrl": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=K172112612140069&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet",
+    "originEvidence": "공개 제휴 원문 링크",
+    "originSourceCheckedAt": "2026-12-15T02:16:45.712Z"
   }
 }
