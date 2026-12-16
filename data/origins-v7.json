@@ -5067,12 +5067,12 @@
   "work24:CSI:55836337": {
     "originId": "saramin:55836337",
     "originUrl": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55836337",
-    "sourceCheckedAt": "2026-12-15T02:13:23.576Z"
+    "sourceCheckedAt": "2026-12-16T11:50:13.995Z"
   },
   "work24:CSI:55832213": {
     "originId": "saramin:55832213",
     "originUrl": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55832213",
-    "sourceCheckedAt": "2026-12-15T02:13:53.621Z"
+    "sourceCheckedAt": "2026-12-16T11:50:33.098Z"
   },
   "work24:CSI:55833452": {
     "originId": "saramin:55833452",
@@ -5183,5 +5183,15 @@
     "originId": "work24:VALIDATION:K172112612150043",
     "originUrl": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=K172112612150043&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet",
     "sourceCheckedAt": "2026-12-15T23:32:38.980Z"
+  },
+  "work24:CSI:55859918": {
+    "originId": "saramin:55859918",
+    "originUrl": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55859918",
+    "sourceCheckedAt": "2026-12-16T11:49:50.592Z"
+  },
+  "work24:CSI:55853719": {
+    "originId": "saramin:55853719",
+    "originUrl": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55853719",
+    "sourceCheckedAt": "2026-12-16T11:50:05.369Z"
   }
 }
