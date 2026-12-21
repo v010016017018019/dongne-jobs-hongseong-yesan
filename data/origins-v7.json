@@ -2167,7 +2167,7 @@
   "jobkorea:WN:5695568": {
     "originId": "work24:VALIDATION:K172222610220011",
     "originUrl": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=K172222610220011&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet",
-    "sourceCheckedAt": "2026-12-19T17:14:35.899Z"
+    "sourceCheckedAt": "2026-12-21T10:56:12.620Z"
   },
   "jobkorea:WN:5695690": {
     "originId": "work24:VALIDATION:K172222610220018",
@@ -2182,7 +2182,7 @@
   "jobkorea:WN:5696510": {
     "originId": "work24:VALIDATION:K172222610220025",
     "originUrl": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=K172222610220025&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet",
-    "sourceCheckedAt": "2026-12-19T17:14:39.666Z"
+    "sourceCheckedAt": "2026-12-21T10:56:16.240Z"
   },
   "jobkorea:WN:5696551": {
     "originId": "work24:VALIDATION:KJNP002609110001",
@@ -2197,7 +2197,7 @@
   "jobkorea:WN:5696936": {
     "originId": "work24:VALIDATION:K172112610230001",
     "originUrl": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=K172112610230001&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet",
-    "sourceCheckedAt": "2026-12-19T17:15:07.613Z"
+    "sourceCheckedAt": "2026-12-21T10:56:59.989Z"
   },
   "jobkorea:WN:5696926": {
     "originId": "work24:VALIDATION:K172112610230014",
@@ -2217,12 +2217,12 @@
   "jobkorea:WN:5697362": {
     "originId": "work24:VALIDATION:K172112610230003",
     "originUrl": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=K172112610230003&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet",
-    "sourceCheckedAt": "2026-12-19T17:15:10.979Z"
+    "sourceCheckedAt": "2026-12-21T10:56:45.971Z"
   },
   "jobkorea:WN:5696019": {
     "originId": "work24:VALIDATION:K172222610220029",
     "originUrl": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=K172222610220029&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet",
-    "sourceCheckedAt": "2026-12-19T17:15:21.600Z"
+    "sourceCheckedAt": "2026-12-21T10:57:03.550Z"
   },
   "work24:CSI:55379268": {
     "originId": "saramin:55379268",
@@ -2247,22 +2247,22 @@
   "jobkorea:WN:5698399": {
     "originId": "work24:VALIDATION:K172222610230018",
     "originUrl": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=K172222610230018&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet",
-    "sourceCheckedAt": "2026-12-19T17:14:32.544Z"
+    "sourceCheckedAt": "2026-12-21T10:56:05.713Z"
   },
   "jobkorea:WN:5697630": {
     "originId": "work24:VALIDATION:K120142610230015",
     "originUrl": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=K120142610230015&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet",
-    "sourceCheckedAt": "2026-12-19T17:15:03.991Z"
+    "sourceCheckedAt": "2026-12-21T10:56:56.470Z"
   },
   "jobkorea:WN:5697770": {
     "originId": "work24:VALIDATION:K172112610230036",
     "originUrl": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=K172112610230036&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet",
-    "sourceCheckedAt": "2026-12-19T17:15:14.624Z"
+    "sourceCheckedAt": "2026-12-21T10:56:52.976Z"
   },
   "jobkorea:WN:5698028": {
     "originId": "work24:VALIDATION:K172112610230050",
     "originUrl": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=K172112610230050&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet",
-    "sourceCheckedAt": "2026-12-19T17:15:17.966Z"
+    "sourceCheckedAt": "2026-12-21T10:56:49.466Z"
   },
   "work24:CSI:55352939": {
     "originId": "saramin:55352939",
@@ -2272,7 +2272,7 @@
   "jobkorea:WN:5698741": {
     "originId": "work24:VALIDATION:K180342610220008",
     "originUrl": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=K180342610220008&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet",
-    "sourceCheckedAt": "2026-12-19T17:14:42.963Z"
+    "sourceCheckedAt": "2026-12-21T10:56:09.128Z"
   },
   "jobkorea:WN:5699916": {
     "originId": "work24:VALIDATION:KJNL002610260001",
@@ -4032,7 +4032,7 @@
   "work24:CSI:55658994": {
     "originId": "saramin:55658994",
     "originUrl": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55658994",
-    "sourceCheckedAt": "2026-12-20T19:28:43.625Z"
+    "sourceCheckedAt": "2026-12-21T10:55:10.567Z"
   },
   "work24:CSI:55646965": {
     "originId": "saramin:55646965",
@@ -4557,7 +4557,7 @@
   "jobkorea:WN:5775411": {
     "originId": "work24:VALIDATION:K172222612040027",
     "originUrl": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=K172222612040027&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet",
-    "sourceCheckedAt": "2026-12-19T17:14:29.024Z"
+    "sourceCheckedAt": "2026-12-21T10:56:02.162Z"
   },
   "work24:CSI:55768330": {
     "originId": "saramin:55768330",
@@ -4712,7 +4712,7 @@
   "jobkorea:WN:5778939": {
     "originId": "work24:VALIDATION:K172112612070062",
     "originUrl": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=K172112612070062&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet",
-    "sourceCheckedAt": "2026-12-19T17:14:53.647Z"
+    "sourceCheckedAt": "2026-12-21T10:56:42.530Z"
   },
   "jobkorea:WN:5778361": {
     "originId": "work24:VALIDATION:K172112612070060",
@@ -4722,7 +4722,7 @@
   "work24:CSI:55782066": {
     "originId": "saramin:55782066",
     "originUrl": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55782066",
-    "sourceCheckedAt": "2026-12-20T19:27:15.666Z"
+    "sourceCheckedAt": "2026-12-21T10:54:55.299Z"
   },
   "work24:CSI:55783384": {
     "originId": "saramin:55783384",
@@ -4777,7 +4777,7 @@
   "jobkorea:WN:5781644": {
     "originId": "work24:VALIDATION:K172112612080065",
     "originUrl": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=K172112612080065&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet",
-    "sourceCheckedAt": "2026-12-19T17:14:50.079Z"
+    "sourceCheckedAt": "2026-12-21T10:56:39.013Z"
   },
   "jobkorea:WN:5780590": {
     "originId": "work24:VALIDATION:K172112612080053",
@@ -4787,7 +4787,7 @@
   "work24:CSI:55768265": {
     "originId": "saramin:55768265",
     "originUrl": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55768265",
-    "sourceCheckedAt": "2026-12-20T19:27:24.914Z"
+    "sourceCheckedAt": "2026-12-21T10:55:06.566Z"
   },
   "work24:CSI:55454002": {
     "originId": "saramin:55454002",
@@ -4837,7 +4837,7 @@
   "jobkorea:WN:5782681": {
     "originId": "work24:VALIDATION:K180012612090005",
     "originUrl": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=K180012612090005&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet",
-    "sourceCheckedAt": "2026-12-19T17:14:46.471Z"
+    "sourceCheckedAt": "2026-12-21T10:56:35.484Z"
   },
   "jobkorea:WN:5782980": {
     "originId": "work24:VALIDATION:K172112612090044",
@@ -4872,7 +4872,7 @@
   "jobkorea:WN:5783589": {
     "originId": "work24:VALIDATION:K172112612090062",
     "originUrl": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=K172112612090062&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet",
-    "sourceCheckedAt": "2026-12-20T12:58:51.842Z"
+    "sourceCheckedAt": "2026-12-21T10:56:32.094Z"
   },
   "work24:CSI:55804766": {
     "originId": "saramin:55804766",
@@ -5042,7 +5042,7 @@
   "work24:CSI:55829845": {
     "originId": "saramin:55829845",
     "originUrl": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55829845",
-    "sourceCheckedAt": "2026-12-20T19:30:37.535Z"
+    "sourceCheckedAt": "2026-12-21T10:55:15.266Z"
   },
   "work24:CSI:55832433": {
     "originId": "saramin:55832433",
@@ -5057,12 +5057,12 @@
   "jobkorea:WN:5788696": {
     "originId": "work24:VALIDATION:K172222612080008",
     "originUrl": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=K172222612080008&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet",
-    "sourceCheckedAt": "2026-12-19T17:14:25.522Z"
+    "sourceCheckedAt": "2026-12-21T10:55:58.748Z"
   },
   "jobkorea:WN:5789276": {
     "originId": "work24:VALIDATION:K172112612140018",
     "originUrl": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=K172112612140018&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet",
-    "sourceCheckedAt": "2026-12-20T12:57:45.351Z"
+    "sourceCheckedAt": "2026-12-21T10:56:29.166Z"
   },
   "work24:CSI:55836337": {
     "originId": "saramin:55836337",
@@ -5092,7 +5092,7 @@
   "jobkorea:WN:5791678": {
     "originId": "work24:VALIDATION:K172222612140034",
     "originUrl": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=K172222612140034&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet",
-    "sourceCheckedAt": "2026-12-20T12:42:51.207Z"
+    "sourceCheckedAt": "2026-12-21T10:55:55.850Z"
   },
   "jobkorea:WN:5790965": {
     "originId": "work24:VALIDATION:K172112612140071",
@@ -5343,5 +5343,75 @@
     "originId": "work24:VALIDATION:K172222612180003",
     "originUrl": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=K172222612180003&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet",
     "sourceCheckedAt": "2026-12-20T12:42:16.143Z"
+  },
+  "work24:CSI:55888135": {
+    "originId": "saramin:55888135",
+    "originUrl": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55888135",
+    "sourceCheckedAt": "2026-12-21T10:55:34.721Z"
+  },
+  "work24:CSI:55888136": {
+    "originId": "saramin:55888136",
+    "originUrl": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55888136",
+    "sourceCheckedAt": "2026-12-21T10:55:37.183Z"
+  },
+  "work24:CSI:55888389": {
+    "originId": "saramin:55888389",
+    "originUrl": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55888389",
+    "sourceCheckedAt": "2026-12-21T10:55:39.610Z"
+  },
+  "work24:CSI:55893643": {
+    "originId": "saramin:55893643",
+    "originUrl": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55893643",
+    "sourceCheckedAt": "2026-12-21T10:55:41.992Z"
+  },
+  "work24:CSI:55894657": {
+    "originId": "saramin:55894657",
+    "originUrl": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55894657",
+    "sourceCheckedAt": "2026-12-21T10:55:43.221Z"
+  },
+  "work24:CSI:55895147": {
+    "originId": "saramin:55895147",
+    "originUrl": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55895147",
+    "sourceCheckedAt": "2026-12-21T10:55:45.612Z"
+  },
+  "jobkorea:WN:5802396": {
+    "originId": "work24:VALIDATION:K172222612210009",
+    "originUrl": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=K172222612210009&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet",
+    "sourceCheckedAt": "2026-12-21T10:57:21.008Z"
+  },
+  "jobkorea:WN:5802398": {
+    "originId": "work24:VALIDATION:K172222612210005",
+    "originUrl": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=K172222612210005&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet",
+    "sourceCheckedAt": "2026-12-21T10:57:24.505Z"
+  },
+  "jobkorea:WN:5802218": {
+    "originId": "work24:VALIDATION:K180022612210021",
+    "originUrl": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=K180022612210021&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet",
+    "sourceCheckedAt": "2026-12-21T10:57:27.999Z"
+  },
+  "jobkorea:WN:5804059": {
+    "originId": "work24:VALIDATION:K172222612210021",
+    "originUrl": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=K172222612210021&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet",
+    "sourceCheckedAt": "2026-12-21T10:57:31.482Z"
+  },
+  "jobkorea:WN:5802621": {
+    "originId": "work24:VALIDATION:K172112612210003",
+    "originUrl": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=K172112612210003&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet",
+    "sourceCheckedAt": "2026-12-21T10:57:59.542Z"
+  },
+  "jobkorea:WN:5802062": {
+    "originId": "work24:VALIDATION:K172112612210011",
+    "originUrl": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=K172112612210011&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet",
+    "sourceCheckedAt": "2026-12-21T10:58:03.048Z"
+  },
+  "jobkorea:WN:5801805": {
+    "originId": "work24:VALIDATION:K172112612210012",
+    "originUrl": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=K172112612210012&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet",
+    "sourceCheckedAt": "2026-12-21T10:58:06.562Z"
+  },
+  "jobkorea:WN:5802060": {
+    "originId": "work24:VALIDATION:K172112612210009",
+    "originUrl": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=K172112612210009&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet",
+    "sourceCheckedAt": "2026-12-21T10:58:10.051Z"
   }
 }
