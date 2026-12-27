@@ -110971,5 +110971,30 @@
     "education": "학력무관",
     "conditions": [],
     "checkedAt": "2026-12-27T06:02:21.395Z"
+  },
+  "jobkorea:50600655": {
+    "sites": [],
+    "address": "",
+    "closed": false,
+    "multiArea": false,
+    "locationNote": "공개 상세공고에서 이 지역의 정확한 근무지 좌표를 확인하지 못했습니다.",
+    "factsVersion": 5,
+    "salary": "300~420만원",
+    "employment": "· 정규직",
+    "conditions": [
+      {
+        "id": "shift",
+        "label": "교대 근무",
+        "evidence": "2교대]화장품 포장",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50600655"
+      },
+      {
+        "id": "bus",
+        "label": "통근버스 안내",
+        "evidence": "통근버스",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50600655"
+      }
+    ],
+    "checkedAt": "2026-12-27T13:40:58.680Z"
   }
 }
