@@ -70979,18 +70979,18 @@
         "lat": 36.50705737954232,
         "lng": 126.66302804172,
         "source": "고용24 근무예정지",
-        "confirmedAt": "2026-12-29T23:51:14.115Z"
+        "confirmedAt": "2026-12-30T06:52:04.677Z"
       }
     ],
     "address": "충청남도 홍성군 광천읍 홍남동로126번길 142, 정우식품",
     "closed": false,
     "locationNote": "",
     "factsVersion": 5,
-    "salary": "월급 215만원 ~ 215만원 이하",
+    "salary": "월급 223만원 ~ 223만원 이하",
     "employment": "기간의 정함이 없는 근로계약",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-12-29T23:51:14.142Z"
+    "checkedAt": "2026-12-30T06:52:04.718Z"
   },
   "work24:CIN:2611200001862": {
     "sites": [],
@@ -77898,7 +77898,7 @@
     "employment": "정규직",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-12-29T23:54:17.456Z"
+    "checkedAt": "2026-12-30T06:52:05.715Z"
   },
   "work24:CSI:55703410": {
     "sites": [
@@ -92228,7 +92228,7 @@
     "employment": "계약직(무기계약직)1년",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-12-29T23:50:35.131Z"
+    "checkedAt": "2026-12-30T06:52:18.923Z"
   },
   "saramin:55784907": {
     "sites": [],
@@ -92253,7 +92253,7 @@
         "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55784907"
       }
     ],
-    "checkedAt": "2026-12-29T23:50:36.074Z"
+    "checkedAt": "2026-12-30T06:52:20.020Z"
   },
   "saramin:55784107": {
     "sites": [],
@@ -97165,7 +97165,7 @@
     "employment": "계약직(정규직전환가능)2년",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-12-29T23:50:33.353Z"
+    "checkedAt": "2026-12-30T06:52:17.499Z"
   },
   "saramin:55820055": {
     "sites": [],
@@ -107573,14 +107573,14 @@
     "locationNote": "공개 상세공고에서 이 지역의 정확한 근무지 좌표를 확인하지 못했습니다.",
     "title": "5톤화물/땀흘린만큼 벌어가실 분/ 고정노선으로 수월/ 몸쓰는거없이 운전만",
     "company": "㈜더에이스로드에프비",
-    "expiresAt": "2027-01-22T14:59:00.000Z",
+    "expiresAt": "2027-12-21T06:00:00.000Z",
     "experience": "경력무관",
     "factsVersion": 5,
     "salary": "연봉 5,000~8,000만원",
     "employment": "CONTRACTOR",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-12-29T23:50:23.424Z"
+    "checkedAt": "2026-12-30T06:52:40.899Z"
   },
   "jobkorea:50584020": {
     "sites": [],
@@ -111324,7 +111324,7 @@
         "lat": 36.552299738754,
         "lng": 126.643347818513,
         "source": "사람인 근무지",
-        "confirmedAt": "2026-12-28T11:54:51.366Z"
+        "confirmedAt": "2026-12-29T17:26:22.536Z"
       }
     ],
     "address": "(32214) 충남 홍성군 구항면 충서로 829-7 , 102호",
@@ -111335,11 +111335,11 @@
     "employment": "계약직1년",
     "education": "고졸 이상",
     "conditions": [],
-    "checkedAt": "2026-12-28T11:54:55.000Z",
+    "checkedAt": "2026-12-30T06:52:16.515Z",
     "originId": "saramin:55941749",
     "originUrl": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55941749",
     "originEvidence": "공개 제휴 원문 링크",
-    "originSourceCheckedAt": "2026-12-28T11:54:55.000Z"
+    "originSourceCheckedAt": "2026-12-30T06:52:16.515Z"
   },
   "work24:CSI:55942322": {
     "sites": [],
@@ -112312,7 +112312,7 @@
     "employment": "계약직1년",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-12-28T22:47:49.366Z"
+    "checkedAt": "2026-12-30T06:52:30.735Z"
   },
   "saramin:55947678": {
     "sites": [],
@@ -113265,11 +113265,11 @@
     "closed": false,
     "locationNote": "공개 페이지에서 정확한 근무지 좌표를 확인하지 못했습니다.",
     "factsVersion": 5,
-    "salary": "월급 245 만원 (주 40시간) 급여 근무 시간 주 40시간 기준 최저임금은 2,156,880원 입니다. (단, 이는 연장,야간,휴일 수당이 제외된 금액일 수 있습니다.) 닫기",
-    "employment": "계약직",
+    "salary": "월급 270 만원 (주 40시간) 급여 근무 시간 주 40시간 기준 최저임금은 2,156,880원 입니다. (단, 이는 연장,야간,휴일 수당이 제외된 금액일 수 있습니다.) 닫기",
+    "employment": "계약직1년",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-12-29T07:26:45.585Z"
+    "checkedAt": "2026-12-30T06:52:16.060Z"
   },
   "work24:VALIDATION:K172112612290039": {
     "sites": [],
@@ -114208,5 +114208,392 @@
     "education": "고졸 이상",
     "conditions": [],
     "checkedAt": "2026-12-29T23:48:46.406Z"
+  },
+  "work24:VALIDATION:KF11522612300002": {
+    "sites": [],
+    "address": "충청남도 홍성군 홍북읍 신대로 86 (내포신도시 반도유보라 마크에디션)",
+    "closed": false,
+    "locationNote": "공개 상세공고에서 이 지역의 정확한 근무예정지 좌표를 확인하지 못했습니다.",
+    "factsVersion": 5,
+    "salary": "월급 181만원 ~ 181만원 이하",
+    "employment": "기간의 정함이 있는 근로계약 · 3개월 (계약기간 만료 후 상용직 전환 검토)",
+    "education": "학력무관",
+    "conditions": [],
+    "checkedAt": "2026-12-30T06:52:07.197Z"
+  },
+  "work24:VALIDATION:K172222612300023": {
+    "sites": [],
+    "address": "충청남도 홍성군 금마면 충서로 2176",
+    "closed": false,
+    "locationNote": "공개 상세공고에서 이 지역의 정확한 근무예정지 좌표를 확인하지 못했습니다.",
+    "factsVersion": 5,
+    "salary": "시급 10,700원 이상",
+    "employment": "기간의 정함이 없는 근로계약",
+    "education": "고졸~대졸(2~3년)",
+    "conditions": [],
+    "checkedAt": "2026-12-30T06:52:08.272Z"
+  },
+  "work24:VALIDATION:K172222612300018": {
+    "sites": [
+      {
+        "address": "충청남도 홍성군 홍성읍 조양로247번길 9, 8층 (롯데마트, 홍성터미널)",
+        "lat": 36.60103899717759,
+        "lng": 126.67631788575,
+        "source": "고용24 근무예정지",
+        "confirmedAt": "2026-12-30T06:52:09.465Z"
+      }
+    ],
+    "address": "충청남도 홍성군 홍성읍 조양로247번길 9, 8층 (롯데마트, 홍성터미널)",
+    "closed": false,
+    "locationNote": "",
+    "factsVersion": 5,
+    "salary": "연봉 4,200만원 ~ 4,800만원 이하",
+    "employment": "기간의 정함이 없는 근로계약",
+    "education": "학력무관",
+    "conditions": [],
+    "checkedAt": "2026-12-30T06:52:09.495Z"
+  },
+  "work24:VALIDATION:K172222612300016": {
+    "sites": [],
+    "address": "충청남도 홍성군 장곡면 홍남동로550번길 18-1",
+    "closed": false,
+    "locationNote": "공개 상세공고에서 이 지역의 정확한 근무예정지 좌표를 확인하지 못했습니다.",
+    "factsVersion": 5,
+    "salary": "시급 10,700원 이상",
+    "employment": "기간의 정함이 없는 근로계약",
+    "education": "고졸~대졸(4년)",
+    "conditions": [],
+    "checkedAt": "2026-12-30T06:52:10.682Z"
+  },
+  "work24:VALIDATION:K172222612300008": {
+    "sites": [],
+    "address": "충청남도 홍성군 홍북읍 청사로 36, 사랑약국 (승우빌딩)",
+    "closed": false,
+    "locationNote": "공개 상세공고에서 이 지역의 정확한 근무예정지 좌표를 확인하지 못했습니다.",
+    "factsVersion": 5,
+    "salary": "시급 11,000원 ~ 11,000원 이하",
+    "employment": "기간의 정함이 없는 근로계약(시간(선택)제)",
+    "education": "학력무관",
+    "conditions": [],
+    "checkedAt": "2026-12-30T06:52:11.870Z"
+  },
+  "work24:VALIDATION:KF11522612300001": {
+    "sites": [],
+    "address": "충청남도 홍성군 홍북읍 홍북로 510",
+    "closed": false,
+    "locationNote": "공개 상세공고에서 이 지역의 정확한 근무예정지 좌표를 확인하지 못했습니다.",
+    "factsVersion": 5,
+    "salary": "월급 220만원 이상",
+    "employment": "기간의 정함이 없는 근로계약",
+    "education": "학력무관",
+    "conditions": [],
+    "checkedAt": "2026-12-30T06:52:13.077Z"
+  },
+  "work24:CJK:52149280": {
+    "sites": [],
+    "address": "",
+    "closed": false,
+    "locationNote": "공개 상세공고에서 이 지역의 정확한 근무예정지 좌표를 확인하지 못했습니다.",
+    "factsVersion": 5,
+    "salary": "-",
+    "employment": "정규직",
+    "education": "학력무관",
+    "conditions": [],
+    "checkedAt": "2026-12-30T06:52:14.105Z"
+  },
+  "work24:VALIDATION:K172222612300017": {
+    "sites": [
+      {
+        "address": "충청남도 예산군 청사로192번길 20, 에드가프라자1차",
+        "lat": 36.661617285214604,
+        "lng": 126.680217670404,
+        "source": "고용24 근무예정지",
+        "confirmedAt": "2026-12-30T06:52:15.473Z"
+      }
+    ],
+    "address": "충청남도 예산군 청사로192번길 20, 에드가프라자1차",
+    "closed": false,
+    "locationNote": "",
+    "factsVersion": 5,
+    "salary": "월급 277만원 ~ 277만원 이하",
+    "employment": "기간의 정함이 있는 근로계약 · 6개월",
+    "education": "학력무관",
+    "conditions": [],
+    "checkedAt": "2026-12-30T06:52:15.500Z"
+  },
+  "saramin:55964540": {
+    "sites": [
+      {
+        "address": "(32226) 충남 홍성군 법원로 47, 새아스프라자 3층",
+        "lat": 36.5995509905771,
+        "lng": 126.647733764533,
+        "source": "사람인 근무지",
+        "confirmedAt": "2026-12-30T06:52:21.739Z"
+      }
+    ],
+    "address": "(32226) 충남 홍성군 법원로 47, 새아스프라자 3층",
+    "closed": false,
+    "locationNote": "",
+    "factsVersion": 5,
+    "salary": "면접 후 결정",
+    "employment": "계약직1년",
+    "education": "학력무관",
+    "conditions": [],
+    "checkedAt": "2026-12-30T06:52:21.756Z"
+  },
+  "saramin:55960741": {
+    "sites": [
+      {
+        "address": "(32200) 충남 홍성군 갈산면 내포로 1607-24",
+        "lat": 36.6328456233374,
+        "lng": 126.539173559987,
+        "source": "사람인 근무지",
+        "confirmedAt": "2026-12-30T06:52:23.363Z"
+      }
+    ],
+    "address": "(32200) 충남 홍성군 갈산면 내포로 1607-24",
+    "closed": false,
+    "locationNote": "",
+    "factsVersion": 5,
+    "salary": "면접 후 결정",
+    "employment": "계약직(정규직전환가능)3개월",
+    "education": "학력무관",
+    "conditions": [],
+    "checkedAt": "2026-12-30T06:52:23.380Z"
+  },
+  "saramin:55963003": {
+    "sites": [],
+    "address": "",
+    "closed": false,
+    "locationNote": "공개 페이지에서 정확한 근무지 좌표를 확인하지 못했습니다.",
+    "factsVersion": 5,
+    "salary": "면접 후 결정",
+    "employment": "정규직(수습기간)3개월",
+    "education": "학력무관",
+    "conditions": [],
+    "checkedAt": "2026-12-30T06:52:24.489Z"
+  },
+  "saramin:55962967": {
+    "sites": [
+      {
+        "address": "충남 예산군 예산읍 궁평리 39-4",
+        "lat": 36.7445118017269,
+        "lng": 126.849426865805,
+        "source": "사람인 근무지",
+        "confirmedAt": "2026-12-30T06:52:26.187Z"
+      }
+    ],
+    "address": "충남 예산군 예산읍 궁평리 39-4",
+    "closed": false,
+    "locationNote": "",
+    "factsVersion": 5,
+    "salary": "면접 후 결정",
+    "employment": "정규직",
+    "education": "고졸 이상",
+    "conditions": [],
+    "checkedAt": "2026-12-30T06:52:26.202Z"
+  },
+  "saramin:55962834": {
+    "sites": [
+      {
+        "address": "충남 예산군 삽교읍 효림리 552",
+        "lat": 36.6720554983598,
+        "lng": 126.753343573823,
+        "source": "사람인 근무지",
+        "confirmedAt": "2026-12-30T06:52:27.778Z"
+      }
+    ],
+    "address": "충남 예산군 삽교읍 효림리 552",
+    "closed": false,
+    "locationNote": "",
+    "factsVersion": 5,
+    "salary": "면접 후 결정",
+    "employment": "정규직(수습기간)3개월",
+    "education": "학력무관",
+    "conditions": [
+      {
+        "id": "shift",
+        "label": "교대 근무",
+        "evidence": "2교대 생산직 채용",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55962834"
+      }
+    ],
+    "checkedAt": "2026-12-30T06:52:27.795Z"
+  },
+  "saramin:55960571": {
+    "sites": [
+      {
+        "address": "충남 예산군 삽교읍 효림리 515",
+        "lat": 36.67378262068782,
+        "lng": 126.75274348035835,
+        "source": "사람인 근무지",
+        "confirmedAt": "2026-12-30T06:52:29.257Z"
+      }
+    ],
+    "address": "충남 예산군 삽교읍 효림리 515",
+    "closed": false,
+    "locationNote": "",
+    "factsVersion": 5,
+    "salary": "시급 10,810 원",
+    "employment": "정규직(수습기간)3개월",
+    "education": "학력무관",
+    "conditions": [
+      {
+        "id": "shift",
+        "label": "교대 근무",
+        "evidence": "2교대근무)",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55960571"
+      }
+    ],
+    "checkedAt": "2026-12-30T06:52:29.275Z"
+  },
+  "jobkorea:50617164": {
+    "sites": [],
+    "address": "",
+    "closed": false,
+    "multiArea": false,
+    "locationNote": "공개 상세공고에서 이 지역의 정확한 근무지 좌표를 확인하지 못했습니다.",
+    "title": "[근무차량지원] CJ대한통운 택배기사 초보가능 소화물위주",
+    "company": "굿앤피플컴퍼니",
+    "expiresAt": "2027-12-29T06:00:00.000Z",
+    "experience": "경력무관",
+    "factsVersion": 5,
+    "salary": "연봉 6,000~7,000만원",
+    "employment": "FULL_TIME · CONTRACTOR",
+    "education": "학력무관",
+    "conditions": [],
+    "checkedAt": "2026-12-30T06:52:43.932Z"
+  },
+  "jobkorea:50617845": {
+    "sites": [],
+    "address": "충청남도 홍성군 구항면 백야로246번길 435 장양리 구항",
+    "closed": false,
+    "multiArea": false,
+    "locationNote": "공개 상세공고에서 이 지역의 정확한 근무지 좌표를 확인하지 못했습니다.",
+    "title": "(평일5일근무) 배송기사/창고관리 정직원 모집합니다.",
+    "company": "(주)중앙체인",
+    "expiresAt": "2027-12-29T06:00:00.000Z",
+    "experience": "신입·경력",
+    "factsVersion": 5,
+    "salary": "월급 275만원",
+    "employment": "FULL_TIME · PART_TIME",
+    "education": "학력무관",
+    "conditions": [],
+    "checkedAt": "2026-12-30T06:52:47.170Z"
+  },
+  "jobkorea:50617013": {
+    "sites": [],
+    "address": "경기 광명시 신기로 21 (일직동, 대호엠스퀘어) (GS스틸타워) 11층 1103호",
+    "closed": false,
+    "multiArea": false,
+    "locationNote": "공개 상세공고에서 이 지역의 정확한 근무지 좌표를 확인하지 못했습니다.",
+    "title": "[기업물류] 5톤 화물차 납품기사 / 장기근무 가능",
+    "company": "㈜건국물류",
+    "expiresAt": "2027-03-29T14:59:00.000Z",
+    "experience": "경력무관",
+    "factsVersion": 5,
+    "salary": "연봉 450~8,000만원",
+    "employment": "FULL_TIME · CONTRACTOR · CONTRACTOR",
+    "education": "학력무관",
+    "conditions": [],
+    "checkedAt": "2026-12-30T06:52:51.030Z"
+  },
+  "jobkorea:WN:5818072": {
+    "sites": [],
+    "address": "충청남도 홍성군 홍북읍 홍북로 510",
+    "closed": false,
+    "locationNote": "공개 상세공고에서 이 지역의 정확한 근무예정지 좌표를 확인하지 못했습니다.",
+    "factsVersion": 5,
+    "salary": "월급 220만원 이상",
+    "employment": "기간의 정함이 없는 근로계약",
+    "education": "학력무관",
+    "conditions": [],
+    "checkedAt": "2026-12-30T06:52:54.086Z",
+    "originId": "work24:VALIDATION:KF11522612300001",
+    "originUrl": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=KF11522612300001&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet",
+    "originEvidence": "공개 제휴 원문 링크",
+    "originSourceCheckedAt": "2026-12-30T06:52:54.086Z"
+  },
+  "jobkorea:WN:5818353": {
+    "sites": [
+      {
+        "address": "충청남도 홍성군 홍성읍 조양로247번길 9, 8층 (롯데마트, 홍성터미널)",
+        "lat": 36.60103899717759,
+        "lng": 126.67631788575,
+        "source": "고용24 근무예정지",
+        "confirmedAt": "2026-12-30T06:52:09.465Z"
+      }
+    ],
+    "address": "충청남도 홍성군 홍성읍 조양로247번길 9, 8층 (롯데마트, 홍성터미널)",
+    "closed": false,
+    "locationNote": "",
+    "factsVersion": 5,
+    "salary": "연봉 4,200만원 ~ 4,800만원 이하",
+    "employment": "기간의 정함이 없는 근로계약",
+    "education": "학력무관",
+    "conditions": [],
+    "checkedAt": "2026-12-30T06:52:57.533Z",
+    "originId": "work24:VALIDATION:K172222612300018",
+    "originUrl": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=K172222612300018&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet",
+    "originEvidence": "공개 제휴 원문 링크",
+    "originSourceCheckedAt": "2026-12-30T06:52:57.533Z"
+  },
+  "jobkorea:50617305": {
+    "sites": [],
+    "address": "충남 예산군 형제고개로 967 (예산리) 예산시장 내 1970홍성딸기모찌",
+    "closed": false,
+    "multiArea": false,
+    "locationNote": "공개 상세공고에서 이 지역의 정확한 근무지 좌표를 확인하지 못했습니다.",
+    "title": "[예산시장] 1970홍성딸기모찌 점장 모집 - 떡·디저트 매장 운영 관리자",
+    "company": "예산샌드",
+    "expiresAt": "2027-01-30T14:59:00.000Z",
+    "experience": "경력무관",
+    "factsVersion": 5,
+    "salary": "회사 내규에 따름(면접 후 결정)",
+    "employment": "FULL_TIME",
+    "education": "학력무관",
+    "conditions": [],
+    "checkedAt": "2026-12-30T06:53:01.746Z"
+  },
+  "jobkorea:50616676": {
+    "sites": [],
+    "address": "경기 광명시 신기로 21 (일직동, 대호엠스퀘어) (GS스틸타워) 11층 1103호",
+    "closed": false,
+    "multiArea": false,
+    "locationNote": "공개 상세공고에서 이 지역의 정확한 근무지 좌표를 확인하지 못했습니다.",
+    "title": "[건국물류] 5톤 윙바디 화물기사 / 직접 채용 및 관리",
+    "company": "㈜건국물류",
+    "expiresAt": "2027-03-29T14:59:00.000Z",
+    "experience": "경력무관",
+    "factsVersion": 5,
+    "salary": "연봉 450~8,000만원",
+    "employment": "FULL_TIME · CONTRACTOR · CONTRACTOR",
+    "education": "학력무관",
+    "conditions": [],
+    "checkedAt": "2026-12-30T06:53:04.933Z"
+  },
+  "jobkorea:WN:5818630": {
+    "sites": [
+      {
+        "address": "충청남도 예산군 청사로192번길 20, 에드가프라자1차",
+        "lat": 36.661617285214604,
+        "lng": 126.680217670404,
+        "source": "고용24 근무예정지",
+        "confirmedAt": "2026-12-30T06:52:15.473Z"
+      }
+    ],
+    "address": "충청남도 예산군 청사로192번길 20, 에드가프라자1차",
+    "closed": false,
+    "locationNote": "",
+    "factsVersion": 5,
+    "salary": "월급 277만원 ~ 277만원 이하",
+    "employment": "기간의 정함이 있는 근로계약 · 6개월",
+    "education": "학력무관",
+    "conditions": [],
+    "checkedAt": "2026-12-30T06:53:08.083Z",
+    "originId": "work24:VALIDATION:K172222612300017",
+    "originUrl": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=K172222612300017&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet",
+    "originEvidence": "공개 제휴 원문 링크",
+    "originSourceCheckedAt": "2026-12-30T06:53:08.083Z"
   }
 }
