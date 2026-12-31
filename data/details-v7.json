@@ -6943,7 +6943,7 @@
         "lat": 36.6290285453726,
         "lng": 126.529380660051,
         "source": "사람인 근무지",
-        "confirmedAt": "2026-12-30T21:10:49.175Z"
+        "confirmedAt": "2026-12-31T17:23:58.482Z"
       }
     ],
     "address": "(32200) 충남 홍성군 갈산면 산단로 467 일진전기 홍성공장",
@@ -6954,7 +6954,7 @@
     "employment": "계약직2년",
     "education": "고졸 이상",
     "conditions": [],
-    "checkedAt": "2026-12-30T21:10:49.190Z"
+    "checkedAt": "2026-12-31T17:23:58.494Z"
   },
   "saramin:55234868": {
     "sites": [
@@ -51643,7 +51643,7 @@
         "lat": 36.4914378530546,
         "lng": 126.614117176146,
         "source": "사람인 근무지",
-        "confirmedAt": "2026-12-30T21:05:21.072Z"
+        "confirmedAt": "2026-12-31T17:23:56.022Z"
       }
     ],
     "address": "(32210) 충남 홍성군 은하면 충서로 77",
@@ -51654,7 +51654,7 @@
     "employment": "정규직(수습기간)3개월",
     "education": "대졸(2,3년)이상(예정자가능)",
     "conditions": [],
-    "checkedAt": "2026-12-30T21:05:21.088Z"
+    "checkedAt": "2026-12-31T17:23:56.034Z"
   },
   "saramin:55467366": {
     "sites": [
@@ -51715,7 +51715,7 @@
         "lat": 36.5943836449361,
         "lng": 126.678019081478,
         "source": "사람인 근무지",
-        "confirmedAt": "2026-12-30T21:05:23.918Z"
+        "confirmedAt": "2026-12-31T17:23:57.333Z"
       }
     ],
     "address": "(32233) 충남 홍성군 홍성읍 조양로246번길 62",
@@ -51726,7 +51726,7 @@
     "employment": "정규직(수습기간)3개월",
     "education": "고졸 이상",
     "conditions": [],
-    "checkedAt": "2026-12-30T21:05:23.932Z"
+    "checkedAt": "2026-12-31T17:23:57.343Z"
   },
   "saramin:55466792": {
     "sites": [
@@ -53905,18 +53905,18 @@
         "lat": 36.76510148677375,
         "lng": 126.72600497385663,
         "source": "사람인 근무지",
-        "confirmedAt": "2026-12-30T21:07:34.831Z"
+        "confirmedAt": "2026-12-31T17:24:57.082Z"
       }
     ],
     "address": "(32400) 충남 예산군 고덕면 예당산단5길 30",
     "closed": false,
     "locationNote": "",
     "factsVersion": 5,
-    "salary": "월급 250 만원 (주 40시간) 급여 근무 시간 주 40시간 기준 최저임금은 2,156,880원 입니다. (단, 이는 연장,야간,휴일 수당이 제외된 금액일 수 있습니다.) 닫기",
+    "salary": "월급 250 만원 (주 40시간) 급여 근무 시간 주 40시간 기준 최저임금은 2,236,300원 입니다. (단, 이는 연장,야간,휴일 수당이 제외된 금액일 수 있습니다.) 닫기",
     "employment": "정규직계약직(기간제/정규직 전환가능)",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-12-30T21:07:34.846Z"
+    "checkedAt": "2026-12-31T17:24:57.093Z"
   },
   "saramin:55478379": {
     "sites": [
@@ -53945,7 +53945,7 @@
         "lat": 36.765141630534174,
         "lng": 126.72621987280915,
         "source": "사람인 근무지",
-        "confirmedAt": "2026-12-30T21:07:36.140Z"
+        "confirmedAt": "2026-12-31T17:24:58.277Z"
       }
     ],
     "address": "충남 예산군 고덕면 오추리 853",
@@ -53956,7 +53956,7 @@
     "employment": "정규직(수습기간)-3개월계약직(정규직 전환가능)",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-12-30T21:07:36.154Z"
+    "checkedAt": "2026-12-31T17:24:58.288Z"
   },
   "jobkorea:WN:5717613": {
     "sites": [],
@@ -54544,7 +54544,7 @@
     "employment": "정규직(수습기간)3개월",
     "education": "대졸(4년)이상",
     "conditions": [],
-    "checkedAt": "2026-12-30T21:07:37.417Z"
+    "checkedAt": "2026-12-31T17:24:59.484Z"
   },
   "saramin:55488191": {
     "sites": [],
@@ -57168,7 +57168,7 @@
         "lat": 36.6912263250381,
         "lng": 126.83755885289,
         "source": "사람인 근무지",
-        "confirmedAt": "2026-12-30T21:07:30.014Z"
+        "confirmedAt": "2026-12-31T17:24:55.624Z"
       }
     ],
     "address": "(32432) 충남 예산군 예산읍 금오대로 94 예산종합병원",
@@ -57179,7 +57179,7 @@
     "employment": "정규직(수습기간)3개월",
     "education": "대졸(4년)이상(예정자가능)",
     "conditions": [],
-    "checkedAt": "2026-12-30T21:07:30.029Z"
+    "checkedAt": "2026-12-31T17:24:55.634Z"
   },
   "saramin:55507180": {
     "sites": [],
@@ -58245,7 +58245,7 @@
     "employment": "정규직(수습기간)-3개월계약직(정규직 전환가능)-3개월",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-12-30T21:15:50.344Z"
+    "checkedAt": "2026-12-31T17:24:54.453Z"
   },
   "saramin:55515685": {
     "sites": [
@@ -59231,7 +59231,7 @@
     "employment": "정규직",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-12-30T21:12:17.776Z"
+    "checkedAt": "2026-12-31T17:24:07.282Z"
   },
   "saramin:55527652": {
     "sites": [],
@@ -70617,24 +70617,22 @@
         "lat": 36.767890510499996,
         "lng": 126.72564559570002,
         "source": "사람인 근무지",
-        "confirmedAt": "2026-12-29T23:50:39.206Z"
+        "confirmedAt": "2026-12-31T07:08:32.759Z"
       }
     ],
     "address": "충남 예산군 고덕면 예당산단4길 62",
     "closed": false,
-    "locationNote": "공개 상세공고에서 이 지역의 정확한 근무예정지 좌표를 확인하지 못했습니다.",
+    "locationNote": "",
     "factsVersion": 5,
-    "salary": "-",
+    "salary": "면접 후 결정",
     "employment": "정규직",
-    "education": "고졸",
+    "education": "고졸 이상",
     "conditions": [],
-    "checkedAt": "2026-12-29T23:54:43.871Z",
+    "checkedAt": "2026-12-31T17:23:25.061Z",
     "originId": "saramin:55626763",
     "originUrl": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55626763",
     "originEvidence": "공개 제휴 원문 링크",
-    "originSourceCheckedAt": "2026-12-31T06:58:59.101Z",
-    "affiliateError": "사람인에 연결하지 못했습니다 (UND_ERR_CONNECT_TIMEOUT, 3회 시도). 잠시 후 다시 조회해 주세요.",
-    "parentCheckedAt": "2026-12-31T06:58:59.101Z"
+    "originSourceCheckedAt": "2026-12-31T17:23:25.061Z"
   },
   "work24:CJK:51822560": {
     "sites": [],
@@ -79541,7 +79539,7 @@
         "lat": 36.6044049589752,
         "lng": 126.565898523176,
         "source": "사람인 근무지",
-        "confirmedAt": "2026-12-30T21:04:55.508Z"
+        "confirmedAt": "2026-12-31T17:23:50.833Z"
       }
     ],
     "address": "(32201) 충남 홍성군 갈산면 갈산로 227-63",
@@ -79552,7 +79550,7 @@
     "employment": "정규직(수습기간)3개월",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-12-30T21:04:55.523Z"
+    "checkedAt": "2026-12-31T17:23:50.843Z"
   },
   "saramin:55729995": {
     "sites": [
@@ -79636,7 +79634,7 @@
     "employment": "정규직(수습기간)3개월",
     "education": "고졸 이상",
     "conditions": [],
-    "checkedAt": "2026-12-30T21:04:57.849Z"
+    "checkedAt": "2026-12-31T17:23:52.211Z"
   },
   "saramin:55728178": {
     "sites": [
@@ -79645,7 +79643,7 @@
         "lat": 36.6037888501099,
         "lng": 126.664884476392,
         "source": "사람인 근무지",
-        "confirmedAt": "2026-12-30T21:04:59.077Z"
+        "confirmedAt": "2026-12-31T17:23:53.279Z"
       }
     ],
     "address": "(32222) 충남 홍성군 홍성읍 월계천길 264",
@@ -79656,7 +79654,7 @@
     "employment": "정규직(수습기간)3개월",
     "education": "학력무관(예정자가능)",
     "conditions": [],
-    "checkedAt": "2026-12-30T21:04:59.093Z"
+    "checkedAt": "2026-12-31T17:23:53.290Z"
   },
   "saramin:55727779": {
     "sites": [],
@@ -80054,7 +80052,7 @@
         "lat": 36.5667356644651,
         "lng": 126.6533852832,
         "source": "사람인 근무지",
-        "confirmedAt": "2026-12-30T21:05:12.278Z"
+        "confirmedAt": "2026-12-31T17:23:54.932Z"
       }
     ],
     "address": "(32214) 충남 홍성군 구항면 충서로966번길 41-66",
@@ -80072,7 +80070,7 @@
         "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55703814"
       }
     ],
-    "checkedAt": "2026-12-30T21:05:12.293Z"
+    "checkedAt": "2026-12-31T17:23:54.942Z"
   },
   "saramin:55702997": {
     "sites": [
@@ -81699,7 +81697,7 @@
     "closed": false,
     "locationNote": "공개 페이지에서 정확한 근무지 좌표를 확인하지 못했습니다.",
     "factsVersion": 5,
-    "salary": "월급 300 만원 (주 40시간) 급여 근무 시간 주 40시간 기준 최저임금은 2,156,880원 입니다. (단, 이는 연장,야간,휴일 수당이 제외된 금액일 수 있습니다.) 닫기",
+    "salary": "월급 300 만원 (주 40시간) 급여 근무 시간 주 40시간 기준 최저임금은 2,236,300원 입니다. (단, 이는 연장,야간,휴일 수당이 제외된 금액일 수 있습니다.) 닫기",
     "employment": "정규직계약직",
     "education": "학력무관",
     "conditions": [
@@ -81710,7 +81708,7 @@
         "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55731590"
       }
     ],
-    "checkedAt": "2026-12-30T21:07:01.173Z"
+    "checkedAt": "2026-12-31T17:24:50.827Z"
   },
   "saramin:55731059": {
     "sites": [
@@ -81791,7 +81789,7 @@
         "lat": 36.693972757052,
         "lng": 126.656394481322,
         "source": "사람인 근무지",
-        "confirmedAt": "2026-12-30T21:07:03.391Z"
+        "confirmedAt": "2026-12-31T17:24:52.074Z"
       }
     ],
     "address": "(32406) 충남 예산군 덕산면 온천단지3로 45-7 스플라스 리솜",
@@ -81802,7 +81800,7 @@
     "employment": "정규직(수습기간)-3개월계약직(정규직 전환가능)-1년",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-12-30T21:07:03.404Z"
+    "checkedAt": "2026-12-31T17:24:52.084Z"
   },
   "saramin:55728988": {
     "sites": [],
@@ -83870,7 +83868,7 @@
         "lat": 36.6621835955282,
         "lng": 126.77290896151,
         "source": "사람인 근무지",
-        "confirmedAt": "2026-12-30T21:07:26.813Z"
+        "confirmedAt": "2026-12-31T17:24:53.217Z"
       }
     ],
     "address": "(32447) 충남 예산군 응봉면 충서로 250 보령제약",
@@ -83881,7 +83879,7 @@
     "employment": "정규직(수습기간)3개월",
     "education": "대졸(2,3년)이상",
     "conditions": [],
-    "checkedAt": "2026-12-30T21:07:26.828Z"
+    "checkedAt": "2026-12-31T17:24:53.229Z"
   },
   "saramin:55644244": {
     "sites": [],
@@ -85251,7 +85249,7 @@
         "lat": 36.6048878921898,
         "lng": 126.566571120676,
         "source": "사람인 근무지",
-        "confirmedAt": "2026-12-30T21:04:51.663Z"
+        "confirmedAt": "2026-12-31T17:23:48.618Z"
       }
     ],
     "address": "(32201) 충남 홍성군 갈산면 갈산로 227-63",
@@ -85262,7 +85260,7 @@
     "employment": "정규직(수습기간)3개월",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-12-30T21:04:51.677Z"
+    "checkedAt": "2026-12-31T17:23:48.630Z"
   },
   "work24:VALIDATION:K172222612020035": {
     "sites": [],
@@ -85283,14 +85281,14 @@
         "lat": 36.5515931151837,
         "lng": 126.57063648251,
         "source": "사람인 근무지",
-        "confirmedAt": "2026-12-30T21:04:52.903Z"
+        "confirmedAt": "2026-12-31T17:23:49.685Z"
       }
     ],
     "address": "(32209) 충남 홍성군 은하면 구성남로 386",
     "closed": false,
     "locationNote": "",
     "factsVersion": 5,
-    "salary": "시급 10,320 원",
+    "salary": "시급 10,320원 이상 (면접 후 협의)",
     "employment": "정규직(수습기간)-3개월계약직",
     "education": "학력무관",
     "conditions": [
@@ -85307,7 +85305,7 @@
         "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55744677"
       }
     ],
-    "checkedAt": "2026-12-30T21:04:52.929Z"
+    "checkedAt": "2026-12-31T17:23:49.696Z"
   },
   "saramin:55744143": {
     "sites": [
@@ -86095,7 +86093,7 @@
         "lat": 36.6498286013041,
         "lng": 126.7610616713,
         "source": "사람인 근무지",
-        "confirmedAt": "2026-12-30T21:06:53.559Z"
+        "confirmedAt": "2026-12-31T17:24:46.062Z"
       }
     ],
     "address": "(32446) 충남 예산군 응봉면 응봉로 50-10",
@@ -86113,7 +86111,7 @@
         "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55742062"
       }
     ],
-    "checkedAt": "2026-12-30T21:06:53.573Z"
+    "checkedAt": "2026-12-31T17:24:46.073Z"
   },
   "saramin:55742005": {
     "sites": [
@@ -86122,7 +86120,7 @@
         "lat": 36.6647705349658,
         "lng": 126.676818881855,
         "source": "사람인 근무지",
-        "confirmedAt": "2026-12-30T21:06:54.761Z"
+        "confirmedAt": "2026-12-31T17:24:47.250Z"
       }
     ],
     "address": "(32416) 충남 예산군 삽교읍 예학로 81",
@@ -86133,7 +86131,7 @@
     "employment": "정규직(수습기간)-3개월계약직(정규직 전환가능)-3개월",
     "education": "대졸(2,3년)이상",
     "conditions": [],
-    "checkedAt": "2026-12-30T21:06:54.775Z"
+    "checkedAt": "2026-12-31T17:24:47.259Z"
   },
   "saramin:55741346": {
     "sites": [],
@@ -86154,7 +86152,7 @@
         "lat": 36.7014188737332,
         "lng": 126.78773081047,
         "source": "사람인 근무지",
-        "confirmedAt": "2026-12-30T21:06:56.996Z"
+        "confirmedAt": "2026-12-31T17:24:48.427Z"
       }
     ],
     "address": "(32424) 충남 예산군 오가면 원천길 27-7",
@@ -86165,7 +86163,7 @@
     "employment": "정규직(수습기간)3개월",
     "education": "대졸(4년)이상",
     "conditions": [],
-    "checkedAt": "2026-12-30T21:06:57.011Z"
+    "checkedAt": "2026-12-31T17:24:48.438Z"
   },
   "saramin:55740883": {
     "sites": [
@@ -86174,7 +86172,7 @@
         "lat": 36.7014188737332,
         "lng": 126.78773081047,
         "source": "사람인 근무지",
-        "confirmedAt": "2026-12-30T21:06:58.557Z"
+        "confirmedAt": "2026-12-31T17:24:49.628Z"
       }
     ],
     "address": "(32424) 충남 예산군 오가면 원천길 27-7",
@@ -86185,7 +86183,7 @@
     "employment": "정규직(수습기간)3개월",
     "education": "대졸(2,3년)이상",
     "conditions": [],
-    "checkedAt": "2026-12-30T21:06:58.572Z"
+    "checkedAt": "2026-12-31T17:24:49.638Z"
   },
   "jobkorea:ALBAMON:120604559": {
     "sites": [
@@ -87403,7 +87401,7 @@
         "lat": 36.6127284766157,
         "lng": 126.674468486004,
         "source": "사람인 근무지",
-        "confirmedAt": "2026-12-30T21:04:41.927Z"
+        "confirmedAt": "2026-12-31T17:23:44.588Z"
       }
     ],
     "address": "(32217) 충남 홍성군 홍성읍 대내길 97 홍성한국병원",
@@ -87414,7 +87412,7 @@
     "employment": "정규직",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-12-30T21:04:41.941Z"
+    "checkedAt": "2026-12-31T17:23:44.598Z"
   },
   "saramin:55755285": {
     "sites": [
@@ -87453,7 +87451,7 @@
     "employment": "계약직(정규직전환가능)1년",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-12-30T21:04:45.571Z"
+    "checkedAt": "2026-12-31T17:23:46.252Z"
   },
   "saramin:55753443": {
     "sites": [
@@ -87462,7 +87460,7 @@
         "lat": 36.5721487297807,
         "lng": 126.53080938052,
         "source": "사람인 근무지",
-        "confirmedAt": "2026-12-30T21:04:48.456Z"
+        "confirmedAt": "2026-12-31T17:23:47.309Z"
       }
     ],
     "address": "(32204) 충남 홍성군 서부면 와룡로126번길 90",
@@ -87473,7 +87471,7 @@
     "employment": "정규직(수습기간)3개월",
     "education": "고졸 이상",
     "conditions": [],
-    "checkedAt": "2026-12-30T21:04:48.471Z"
+    "checkedAt": "2026-12-31T17:23:47.320Z"
   },
   "saramin:55753415": {
     "sites": [
@@ -87762,7 +87760,7 @@
     "employment": "정규직",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-12-29T23:49:30.933Z"
+    "checkedAt": "2026-12-31T17:25:33.385Z"
   },
   "saramin:55759900": {
     "sites": [],
@@ -87943,7 +87941,7 @@
         "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55757572"
       }
     ],
-    "checkedAt": "2026-12-30T21:06:44.213Z"
+    "checkedAt": "2026-12-31T17:24:42.534Z"
   },
   "saramin:55757358": {
     "sites": [],
@@ -87964,18 +87962,18 @@
         "lat": 36.708912829038184,
         "lng": 126.82411166428807,
         "source": "사람인 근무지",
-        "confirmedAt": "2026-12-30T21:06:45.468Z"
+        "confirmedAt": "2026-12-31T17:24:43.777Z"
       }
     ],
     "address": "(32419) 충남 예산군 신원탄중길 216-48",
     "closed": false,
     "locationNote": "",
     "factsVersion": 5,
-    "salary": "월급 400 만원 (주 48시간) 급여 근무 시간 주 48시간 기준 최저임금은 2,507,760원 입니다. (단, 이는 연장,야간,휴일 수당이 제외된 금액일 수 있습니다.) 닫기",
+    "salary": "월급 400 만원 (주 48시간) 급여 근무 시간 주 48시간 기준 최저임금은 2,600,100원 입니다. (단, 이는 연장,야간,휴일 수당이 제외된 금액일 수 있습니다.) 닫기",
     "employment": "정규직(수습기간)3개월",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-12-30T21:06:45.478Z"
+    "checkedAt": "2026-12-31T17:24:43.788Z"
   },
   "saramin:55756881": {
     "sites": [],
@@ -87987,7 +87985,7 @@
     "employment": "정규직(수습기간)3개월",
     "education": "대졸(2,3년)이상(예정자가능)",
     "conditions": [],
-    "checkedAt": "2026-12-30T21:06:46.610Z"
+    "checkedAt": "2026-12-31T17:24:44.973Z"
   },
   "saramin:55755191": {
     "sites": [],
@@ -88340,7 +88338,7 @@
         "lat": 36.6730759392172,
         "lng": 126.862759280827,
         "source": "사람인 근무지",
-        "confirmedAt": "2026-12-30T21:06:43.050Z"
+        "confirmedAt": "2026-12-31T17:24:41.168Z"
       }
     ],
     "address": "(32439) 충남 예산군 예산읍 차동로 1451",
@@ -88351,7 +88349,7 @@
     "employment": "정규직(수습기간)3개월",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-12-30T21:06:43.065Z"
+    "checkedAt": "2026-12-31T17:24:41.179Z"
   },
   "saramin:55763080": {
     "sites": [],
@@ -88967,7 +88965,7 @@
         "lat": 36.60101510615,
         "lng": 126.667346877991,
         "source": "사람인 근무지",
-        "confirmedAt": "2026-12-30T21:04:38.963Z"
+        "confirmedAt": "2026-12-31T17:23:42.301Z"
       }
     ],
     "address": "(32231) 충남 홍성군 홍성천길 214, 4층",
@@ -88978,7 +88976,7 @@
     "employment": "정규직",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-12-30T21:04:38.977Z"
+    "checkedAt": "2026-12-31T17:23:42.311Z"
   },
   "work24:VALIDATION:KF11522612040001": {
     "sites": [],
@@ -88999,7 +88997,7 @@
         "lat": 36.60101510615,
         "lng": 126.667346877991,
         "source": "사람인 근무지",
-        "confirmedAt": "2026-12-30T21:04:39.947Z"
+        "confirmedAt": "2026-12-31T17:23:43.377Z"
       }
     ],
     "address": "(32231) 충남 홍성군 홍성천길 214, 4동 401층",
@@ -89010,7 +89008,7 @@
     "employment": "프리랜서",
     "education": "대졸(4년)이상",
     "conditions": [],
-    "checkedAt": "2026-12-30T21:04:39.961Z"
+    "checkedAt": "2026-12-31T17:23:43.388Z"
   },
   "work24:VALIDATION:K150012612040050": {
     "sites": [
@@ -89784,7 +89782,7 @@
     "employment": "계약직3개월",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-12-30T21:06:37.170Z"
+    "checkedAt": "2026-12-31T17:24:37.642Z"
   },
   "saramin:55773391": {
     "sites": [],
@@ -89915,18 +89913,18 @@
         "lat": 36.73852569160001,
         "lng": 126.8304259856,
         "source": "사람인 근무지",
-        "confirmedAt": "2026-12-30T21:06:38.544Z"
+        "confirmedAt": "2026-12-31T17:24:38.936Z"
       }
     ],
     "address": "충남 예산군 신암면 추사로 146-8",
     "closed": false,
     "locationNote": "",
     "factsVersion": 5,
-    "salary": "연봉 4,370 만원 (주 40시간) 급여 근무 시간 주 40시간 기준 최저임금은 25,882,560원 입니다. (단, 이는 연장,야간,휴일 수당이 제외된 금액일 수 있습니다.) 닫기",
+    "salary": "연봉 4,370 만원 (주 40시간) 급여 근무 시간 주 40시간 기준 최저임금은 26,835,600원 입니다. (단, 이는 연장,야간,휴일 수당이 제외된 금액일 수 있습니다.) 닫기",
     "employment": "정규직(수습기간)3개월",
     "education": "대졸(4년)이상",
     "conditions": [],
-    "checkedAt": "2026-12-30T21:06:38.559Z"
+    "checkedAt": "2026-12-31T17:24:38.947Z"
   },
   "saramin:55769263": {
     "sites": [
@@ -89935,7 +89933,7 @@
         "lat": 36.73852569160001,
         "lng": 126.8304259856,
         "source": "사람인 근무지",
-        "confirmedAt": "2026-12-30T21:06:41.475Z"
+        "confirmedAt": "2026-12-31T17:24:40.121Z"
       }
     ],
     "address": "충남 예산군 신암면 추사로 146-8",
@@ -89946,7 +89944,7 @@
     "employment": "정규직(수습기간)3개월",
     "education": "고졸 이상",
     "conditions": [],
-    "checkedAt": "2026-12-30T21:06:41.490Z"
+    "checkedAt": "2026-12-31T17:24:40.133Z"
   },
   "saramin:55768936": {
     "sites": [
@@ -91798,18 +91796,18 @@
         "lat": 36.6494848817513,
         "lng": 126.667179235528,
         "source": "사람인 근무지",
-        "confirmedAt": "2026-12-30T21:04:37.690Z"
+        "confirmedAt": "2026-12-31T17:23:40.924Z"
       }
     ],
     "address": "(32272) 충남 홍성군 홍북읍 용봉로 17 대방 디에트르",
     "closed": false,
     "locationNote": "",
     "factsVersion": 5,
-    "salary": "일급 110,000 원 (일 7시간) 급여 근무 시간 일 7시간 기준 최저임금은 72,240원 입니다. (단, 이는 연장,야간,휴일 수당이 제외된 금액일 수 있습니다.) 닫기",
+    "salary": "일급 110,000 원 (일 7시간) 급여 근무 시간 일 7시간 기준 최저임금은 74,900원 입니다. (단, 이는 연장,야간,휴일 수당이 제외된 금액일 수 있습니다.) 닫기",
     "employment": "계약직11개월",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-12-30T21:04:37.706Z"
+    "checkedAt": "2026-12-31T17:23:40.934Z"
   },
   "jobkorea:50506640": {
     "sites": [],
@@ -92219,7 +92217,7 @@
     "employment": "계약직(무기계약직)1년",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-12-30T21:06:23.178Z"
+    "checkedAt": "2026-12-31T17:24:29.008Z"
   },
   "saramin:55784907": {
     "sites": [],
@@ -92227,7 +92225,7 @@
     "closed": false,
     "locationNote": "공개 페이지에서 정확한 근무지 좌표를 확인하지 못했습니다.",
     "factsVersion": 5,
-    "salary": "월급 375 만원 (주 52시간) 급여 근무 시간 주 52시간 기준 최저임금은 2,693,520원 입니다. (단, 이는 연장,야간,휴일 수당이 제외된 금액일 수 있습니다.) 닫기",
+    "salary": "월급 375 만원 (주 52시간) 급여 근무 시간 주 52시간 기준 최저임금은 2,792,700원 입니다. (단, 이는 연장,야간,휴일 수당이 제외된 금액일 수 있습니다.) 닫기",
     "employment": "계약직(정규직전환가능)3개월",
     "education": "학력무관",
     "conditions": [
@@ -92244,7 +92242,7 @@
         "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55784907"
       }
     ],
-    "checkedAt": "2026-12-30T21:06:26.116Z"
+    "checkedAt": "2026-12-31T17:24:30.058Z"
   },
   "saramin:55784107": {
     "sites": [],
@@ -92289,7 +92287,7 @@
         "lat": 36.7645384597474,
         "lng": 126.724012144125,
         "source": "사람인 근무지",
-        "confirmedAt": "2026-12-30T21:06:27.307Z"
+        "confirmedAt": "2026-12-31T17:24:31.253Z"
       }
     ],
     "address": "(32400) 충남 예산군 고덕면 예당산단5길 6",
@@ -92300,7 +92298,7 @@
     "employment": "정규직",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-12-30T21:06:27.322Z"
+    "checkedAt": "2026-12-31T17:24:31.263Z"
   },
   "saramin:55781442": {
     "sites": [
@@ -92309,7 +92307,7 @@
         "lat": 36.674303040500014,
         "lng": 126.7482357247,
         "source": "사람인 근무지",
-        "confirmedAt": "2026-12-30T21:06:28.531Z"
+        "confirmedAt": "2026-12-31T17:24:32.439Z"
       }
     ],
     "address": "(32415) 충남 예산군 삽교읍 산단3길 16",
@@ -92320,7 +92318,7 @@
     "employment": "정규직(수습기간)3개월",
     "education": "고졸 이상",
     "conditions": [],
-    "checkedAt": "2026-12-30T21:06:28.546Z"
+    "checkedAt": "2026-12-31T17:24:32.449Z"
   },
   "saramin:55781306": {
     "sites": [
@@ -92329,7 +92327,7 @@
         "lat": 36.764509298696126,
         "lng": 126.7271136406022,
         "source": "사람인 근무지",
-        "confirmedAt": "2026-12-30T21:06:30.992Z"
+        "confirmedAt": "2026-12-31T17:24:34.141Z"
       }
     ],
     "address": "(32400) 충남 예산군 고덕면 예당산단6길 77 (유)대솔아이엔티",
@@ -92340,7 +92338,7 @@
     "employment": "계약직(정규직전환가능)6개월",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-12-30T21:06:31.006Z"
+    "checkedAt": "2026-12-31T17:24:34.152Z"
   },
   "saramin:55780984": {
     "sites": [
@@ -92381,7 +92379,7 @@
         "lat": 36.74531762934,
         "lng": 126.700670538941,
         "source": "사람인 근무지",
-        "confirmedAt": "2026-12-30T21:06:33.511Z"
+        "confirmedAt": "2026-12-31T17:24:35.295Z"
       }
     ],
     "address": "충남 예산군 고덕면 852 (예당일반산업단지 내",
@@ -92392,7 +92390,7 @@
     "employment": "정규직(수습기간)3개월",
     "education": "대졸(2,3년)이상(예정자가능)",
     "conditions": [],
-    "checkedAt": "2026-12-30T21:06:33.526Z"
+    "checkedAt": "2026-12-31T17:24:35.307Z"
   },
   "saramin:55776371": {
     "sites": [
@@ -92401,7 +92399,7 @@
         "lat": 36.6736177987989,
         "lng": 126.693060468585,
         "source": "사람인 근무지",
-        "confirmedAt": "2026-12-30T21:06:35.791Z"
+        "confirmedAt": "2026-12-31T17:24:36.400Z"
       }
     ],
     "address": "(32416) 충남 예산군 삽교읍 다락로 103-3 카페이리정미소",
@@ -92412,7 +92410,7 @@
     "employment": "아르바이트",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-12-30T21:06:35.805Z"
+    "checkedAt": "2026-12-31T17:24:36.410Z"
   },
   "saramin:55768743": {
     "sites": [],
@@ -93053,18 +93051,18 @@
         "lat": 36.6017210411625,
         "lng": 126.661389171054,
         "source": "사람인 근무지",
-        "confirmedAt": "2026-12-30T21:10:05.825Z"
+        "confirmedAt": "2026-12-31T17:23:37.122Z"
       }
     ],
     "address": "(32228) 충남 홍성군 홍성읍 아문길 27",
     "closed": false,
     "locationNote": "",
     "factsVersion": 5,
-    "salary": "월급 220 만원 (주 40시간) 급여 근무 시간 주 40시간 기준 최저임금은 2,156,880원 입니다. (단, 이는 연장,야간,휴일 수당이 제외된 금액일 수 있습니다.) 닫기",
+    "salary": "월급 220 만원 (주 40시간) 급여 근무 시간 주 40시간 기준 최저임금은 2,236,300원 입니다. (단, 이는 연장,야간,휴일 수당이 제외된 금액일 수 있습니다.) 닫기",
     "employment": "정규직",
     "education": "대졸(2,3년)이상(예정자가능)",
     "conditions": [],
-    "checkedAt": "2026-12-30T21:10:05.839Z"
+    "checkedAt": "2026-12-31T17:23:37.134Z"
   },
   "saramin:55797366": {
     "sites": [],
@@ -93128,18 +93126,18 @@
         "lat": 36.622072994109665,
         "lng": 126.72523309358336,
         "source": "사람인 근무지",
-        "confirmedAt": "2026-12-30T21:10:08.883Z"
+        "confirmedAt": "2026-12-31T17:23:38.656Z"
       }
     ],
     "address": "(32280) 충남 홍성군 충서로 2176",
     "closed": false,
     "locationNote": "",
     "factsVersion": 5,
-    "salary": "월급 350 만원 (주 40시간) 급여 근무 시간 주 40시간 기준 최저임금은 2,156,880원 입니다. (단, 이는 연장,야간,휴일 수당이 제외된 금액일 수 있습니다.) 닫기",
+    "salary": "월급 350 만원 (주 40시간) 급여 근무 시간 주 40시간 기준 최저임금은 2,236,300원 입니다. (단, 이는 연장,야간,휴일 수당이 제외된 금액일 수 있습니다.) 닫기",
     "employment": "정규직(수습기간)3개월",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-12-30T21:10:08.897Z"
+    "checkedAt": "2026-12-31T17:23:38.666Z"
   },
   "saramin:55795797": {
     "sites": [
@@ -93244,7 +93242,7 @@
         "lat": 36.5667356644651,
         "lng": 126.6533852832,
         "source": "사람인 근무지",
-        "confirmedAt": "2026-12-30T21:10:12.270Z"
+        "confirmedAt": "2026-12-31T17:23:39.724Z"
       }
     ],
     "address": "(32214) 충남 홍성군 구항면 충서로966번길 41-66",
@@ -93262,7 +93260,7 @@
         "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55794797"
       }
     ],
-    "checkedAt": "2026-12-30T21:10:12.284Z"
+    "checkedAt": "2026-12-31T17:23:39.735Z"
   },
   "work24:VALIDATION:KF11522612090002": {
     "sites": [],
@@ -93283,7 +93281,7 @@
         "lat": 36.7225255588619,
         "lng": 126.725662854451,
         "source": "사람인 근무지",
-        "confirmedAt": "2026-12-30T21:14:41.172Z"
+        "confirmedAt": "2026-12-31T17:24:22.866Z"
       }
     ],
     "address": "(32402) 충남 예산군 고덕면 삽교평야로 467",
@@ -93301,7 +93299,7 @@
         "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55797849"
       }
     ],
-    "checkedAt": "2026-12-30T21:14:41.185Z"
+    "checkedAt": "2026-12-31T17:24:22.876Z"
   },
   "work24:VALIDATION:K172112612090030": {
     "sites": [],
@@ -93339,7 +93337,7 @@
         "lat": 36.7129329454517,
         "lng": 126.833845935987,
         "source": "사람인 근무지",
-        "confirmedAt": "2026-12-30T21:14:42.867Z"
+        "confirmedAt": "2026-12-31T17:24:24.033Z"
       }
     ],
     "address": "(32423) 충남 예산군 예산읍 신례원로 26 예산명지병원",
@@ -93350,7 +93348,7 @@
     "employment": "정규직",
     "education": "학력무관(예정자가능)",
     "conditions": [],
-    "checkedAt": "2026-12-30T21:14:42.880Z"
+    "checkedAt": "2026-12-31T17:24:24.044Z"
   },
   "work24:VALIDATION:K172112612090019": {
     "sites": [],
@@ -93461,18 +93459,18 @@
         "lat": 36.6752425460684,
         "lng": 126.760059170231,
         "source": "사람인 근무지",
-        "confirmedAt": "2026-12-30T21:14:44.076Z"
+        "confirmedAt": "2026-12-31T17:24:25.256Z"
       }
     ],
     "address": "(32415) 충남 예산군 삽교읍 산단2길 166 (주)KFM",
     "closed": false,
     "locationNote": "",
     "factsVersion": 5,
-    "salary": "연봉 3,500 만원 (주 40시간) 급여 근무 시간 주 40시간 기준 최저임금은 25,882,560원 입니다. (단, 이는 연장,야간,휴일 수당이 제외된 금액일 수 있습니다.) 닫기",
+    "salary": "연봉 3,500 만원 (주 40시간) 급여 근무 시간 주 40시간 기준 최저임금은 26,835,600원 입니다. (단, 이는 연장,야간,휴일 수당이 제외된 금액일 수 있습니다.) 닫기",
     "employment": "정규직",
     "education": "학력무관(예정자가능)",
     "conditions": [],
-    "checkedAt": "2026-12-30T21:14:44.091Z"
+    "checkedAt": "2026-12-31T17:24:25.266Z"
   },
   "work24:CSI:55797036": {
     "sites": [
@@ -93524,7 +93522,7 @@
     "closed": false,
     "locationNote": "공개 페이지에서 정확한 근무지 좌표를 확인하지 못했습니다.",
     "factsVersion": 5,
-    "salary": "월급 340 만원 (주 52시간) 급여 근무 시간 주 52시간 기준 최저임금은 2,693,520원 입니다. (단, 이는 연장,야간,휴일 수당이 제외된 금액일 수 있습니다.) 닫기",
+    "salary": "월급 340 만원 (주 52시간) 급여 근무 시간 주 52시간 기준 최저임금은 2,792,700원 입니다. (단, 이는 연장,야간,휴일 수당이 제외된 금액일 수 있습니다.) 닫기",
     "employment": "정규직(수습기간)3개월",
     "education": "학력무관",
     "conditions": [
@@ -93541,7 +93539,7 @@
         "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55789245"
       }
     ],
-    "checkedAt": "2026-12-30T21:14:45.326Z"
+    "checkedAt": "2026-12-31T17:24:26.502Z"
   },
   "saramin:55786122": {
     "sites": [],
@@ -93549,7 +93547,7 @@
     "closed": false,
     "locationNote": "공개 페이지에서 정확한 근무지 좌표를 확인하지 못했습니다.",
     "factsVersion": 5,
-    "salary": "월급 370 만원 (주 52시간) 급여 근무 시간 주 52시간 기준 최저임금은 2,693,520원 입니다. (단, 이는 연장,야간,휴일 수당이 제외된 금액일 수 있습니다.) 닫기",
+    "salary": "월급 370 만원 (주 52시간) 급여 근무 시간 주 52시간 기준 최저임금은 2,792,700원 입니다. (단, 이는 연장,야간,휴일 수당이 제외된 금액일 수 있습니다.) 닫기",
     "employment": "정규직(수습기간)3개월",
     "education": "학력무관",
     "conditions": [
@@ -93560,7 +93558,7 @@
         "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55786122"
       }
     ],
-    "checkedAt": "2026-12-30T21:14:46.520Z"
+    "checkedAt": "2026-12-31T17:24:27.665Z"
   },
   "saramin:55780931": {
     "sites": [
@@ -94445,7 +94443,7 @@
         "lat": 36.6708265625397,
         "lng": 126.683866268462,
         "source": "사람인 근무지",
-        "confirmedAt": "2026-12-30T21:10:04.299Z"
+        "confirmedAt": "2026-12-31T17:23:35.557Z"
       }
     ],
     "address": "(32416) 충남 예산군 삽교읍 예목로 154",
@@ -94456,7 +94454,7 @@
     "employment": "계약직(정규직전환가능)",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-12-30T21:10:04.312Z"
+    "checkedAt": "2026-12-31T17:23:35.570Z"
   },
   "saramin:55801514": {
     "sites": [],
@@ -95178,7 +95176,7 @@
         "lat": 36.6290285453726,
         "lng": 126.529380660051,
         "source": "사람인 근무지",
-        "confirmedAt": "2026-12-30T21:09:57.767Z"
+        "confirmedAt": "2026-12-31T17:23:32.115Z"
       }
     ],
     "address": "(32200) 충남 홍성군 갈산면 산단로 467 일진전기 홍성공장",
@@ -95189,7 +95187,7 @@
     "employment": "정규직(수습기간)3개월",
     "education": "고졸 이상",
     "conditions": [],
-    "checkedAt": "2026-12-30T21:09:57.782Z"
+    "checkedAt": "2026-12-31T17:23:32.129Z"
   },
   "saramin:55807526": {
     "sites": [
@@ -95198,7 +95196,7 @@
         "lat": 36.6290285453726,
         "lng": 126.529380660051,
         "source": "사람인 근무지",
-        "confirmedAt": "2026-12-30T21:09:59.437Z"
+        "confirmedAt": "2026-12-31T17:23:33.896Z"
       }
     ],
     "address": "(32200) 충남 홍성군 갈산면 산단로 467 일진전기 홍성공장",
@@ -95209,7 +95207,7 @@
     "employment": "정규직(수습기간)3개월",
     "education": "고졸 이상",
     "conditions": [],
-    "checkedAt": "2026-12-30T21:09:59.451Z"
+    "checkedAt": "2026-12-31T17:23:33.910Z"
   },
   "saramin:55647888": {
     "sites": [
@@ -104412,7 +104410,7 @@
     "employment": "정규직(수습기간)3개월",
     "education": "대졸(2,3년)이상",
     "conditions": [],
-    "checkedAt": "2026-12-30T21:06:11.917Z"
+    "checkedAt": "2026-12-31T17:24:21.694Z"
   },
   "saramin:55878900": {
     "sites": [
@@ -104826,7 +104824,7 @@
     "employment": "계약직1년",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-12-30T21:07:51.783Z"
+    "checkedAt": "2026-12-31T17:25:10.323Z"
   },
   "saramin:55883246": {
     "sites": [],
@@ -104838,7 +104836,7 @@
     "employment": "계약직1년",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-12-30T21:07:53.377Z"
+    "checkedAt": "2026-12-31T17:25:11.389Z"
   },
   "saramin:55883271": {
     "sites": [],
@@ -104862,7 +104860,7 @@
     "employment": "계약직1년",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-12-30T21:07:50.647Z"
+    "checkedAt": "2026-12-31T17:25:09.186Z"
   },
   "saramin:55883261": {
     "sites": [],
@@ -104987,7 +104985,7 @@
     "employment": "정규직",
     "education": "고졸 이상",
     "conditions": [],
-    "checkedAt": "2026-12-30T21:06:10.301Z"
+    "checkedAt": "2026-12-31T17:24:20.497Z"
   },
   "saramin:55886318": {
     "sites": [],
@@ -104999,7 +104997,7 @@
     "employment": "정규직",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-12-31T07:08:53.568Z"
+    "checkedAt": "2026-12-31T17:25:12.685Z"
   },
   "saramin:55883668": {
     "sites": [],
@@ -105043,7 +105041,7 @@
     "employment": "계약직(정규직전환가능)",
     "education": "대졸(4년)이상",
     "conditions": [],
-    "checkedAt": "2026-12-30T21:06:06.239Z"
+    "checkedAt": "2026-12-31T17:24:17.922Z"
   },
   "saramin:55886858": {
     "sites": [],
@@ -105055,7 +105053,7 @@
     "employment": "정규직(수습기간)3개월",
     "education": "고졸 이상",
     "conditions": [],
-    "checkedAt": "2026-12-30T21:06:07.876Z"
+    "checkedAt": "2026-12-31T17:24:19.262Z"
   },
   "jobkorea:ALBAMON:120858461": {
     "sites": [
@@ -105259,18 +105257,18 @@
         "lat": 36.6560081360071,
         "lng": 126.67801945328,
         "source": "사람인 근무지",
-        "confirmedAt": "2026-12-30T21:04:32.123Z"
+        "confirmedAt": "2026-12-31T17:23:29.457Z"
       }
     ],
     "address": "(32263) 충남 홍성군 홍북읍 충남대로 64 NH농협충남통합본부",
     "closed": false,
     "locationNote": "",
     "factsVersion": 5,
-    "salary": "월급 363 만원 (주 40시간) 급여 근무 시간 주 40시간 기준 최저임금은 2,156,880원 입니다. (단, 이는 연장,야간,휴일 수당이 제외된 금액일 수 있습니다.) 닫기",
+    "salary": "월급 363 만원 (주 40시간) 급여 근무 시간 주 40시간 기준 최저임금은 2,236,300원 입니다. (단, 이는 연장,야간,휴일 수당이 제외된 금액일 수 있습니다.) 닫기",
     "employment": "파견직",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-12-30T21:04:32.138Z"
+    "checkedAt": "2026-12-31T17:23:29.468Z"
   },
   "work24:VALIDATION:K172222612210009": {
     "sites": [
@@ -105312,7 +105310,7 @@
         "lat": 36.6590416999343,
         "lng": 126.673057036952,
         "source": "사람인 근무지",
-        "confirmedAt": "2026-12-30T21:04:33.883Z"
+        "confirmedAt": "2026-12-31T17:23:31.108Z"
       }
     ],
     "address": "(32255) 충남 홍성군 홍북읍 충남대로 30",
@@ -105323,7 +105321,7 @@
     "employment": "정규직(수습기간)3개월",
     "education": "대졸(4년)이상",
     "conditions": [],
-    "checkedAt": "2026-12-30T21:04:33.897Z"
+    "checkedAt": "2026-12-31T17:23:31.118Z"
   },
   "work24:VALIDATION:K172222612210005": {
     "sites": [],
@@ -105670,24 +105668,22 @@
         "lat": 36.6691782646047,
         "lng": 126.754513546103,
         "source": "사람인 근무지",
-        "confirmedAt": "2026-12-29T23:50:31.083Z"
+        "confirmedAt": "2026-12-31T07:08:27.804Z"
       }
     ],
     "address": "충남 예산군 응봉면 주령리 406-1",
     "closed": false,
-    "locationNote": "공개 상세공고에서 이 지역의 정확한 근무예정지 좌표를 확인하지 못했습니다.",
+    "locationNote": "",
     "factsVersion": 5,
-    "salary": "-",
+    "salary": "면접 후 결정",
     "employment": "정규직",
-    "education": "고졸",
+    "education": "고졸 이상",
     "conditions": [],
-    "checkedAt": "2026-12-29T23:52:35.504Z",
+    "checkedAt": "2026-12-31T17:23:16.654Z",
     "originId": "saramin:55888135",
     "originUrl": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55888135",
     "originEvidence": "공개 제휴 원문 링크",
-    "originSourceCheckedAt": "2026-12-31T06:56:51.233Z",
-    "affiliateError": "사람인에 연결하지 못했습니다 (UND_ERR_CONNECT_TIMEOUT, 3회 시도). 잠시 후 다시 조회해 주세요.",
-    "parentCheckedAt": "2026-12-31T06:56:51.233Z"
+    "originSourceCheckedAt": "2026-12-31T17:23:16.654Z"
   },
   "saramin:55894657": {
     "sites": [
@@ -105716,24 +105712,22 @@
         "lat": 36.6693021288314,
         "lng": 126.752187542853,
         "source": "사람인 근무지",
-        "confirmedAt": "2026-12-29T23:50:29.454Z"
+        "confirmedAt": "2026-12-31T07:08:26.739Z"
       }
     ],
     "address": "(32446) 충남 예산군 응봉면 산단1길 66",
     "closed": false,
-    "locationNote": "공개 상세공고에서 이 지역의 정확한 근무예정지 좌표를 확인하지 못했습니다.",
+    "locationNote": "",
     "factsVersion": 5,
-    "salary": "-",
+    "salary": "면접 후 결정",
     "employment": "정규직",
-    "education": "대졸(2~3년)",
+    "education": "대졸(2,3년)이상",
     "conditions": [],
-    "checkedAt": "2026-12-29T23:52:36.688Z",
+    "checkedAt": "2026-12-31T17:23:17.865Z",
     "originId": "saramin:55888136",
     "originUrl": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55888136",
     "originEvidence": "공개 제휴 원문 링크",
-    "originSourceCheckedAt": "2026-12-31T06:56:52.389Z",
-    "affiliateError": "사람인에 연결하지 못했습니다 (UND_ERR_CONNECT_TIMEOUT, 3회 시도). 잠시 후 다시 조회해 주세요.",
-    "parentCheckedAt": "2026-12-31T06:56:52.389Z"
+    "originSourceCheckedAt": "2026-12-31T17:23:17.865Z"
   },
   "saramin:55893643": {
     "sites": [
@@ -105759,19 +105753,17 @@
     "sites": [],
     "address": "",
     "closed": false,
-    "locationNote": "공개 상세공고에서 이 지역의 정확한 근무예정지 좌표를 확인하지 못했습니다.",
+    "locationNote": "공개 페이지에서 정확한 근무지 좌표를 확인하지 못했습니다.",
     "factsVersion": 5,
-    "salary": "-",
-    "employment": "정규직",
-    "education": "학력무관",
+    "salary": "면접 후 결정",
+    "employment": "정규직(수습기간)3개월",
+    "education": "학력무관(예정자가능)",
     "conditions": [],
-    "checkedAt": "2026-12-29T23:52:37.906Z",
+    "checkedAt": "2026-12-31T17:23:19.076Z",
     "originId": "saramin:55888389",
     "originUrl": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55888389",
     "originEvidence": "공개 제휴 원문 링크",
-    "originSourceCheckedAt": "2026-12-31T06:56:53.605Z",
-    "affiliateError": "사람인에 연결하지 못했습니다 (UND_ERR_CONNECT_TIMEOUT, 3회 시도). 잠시 후 다시 조회해 주세요.",
-    "parentCheckedAt": "2026-12-31T06:56:53.605Z"
+    "originSourceCheckedAt": "2026-12-31T17:23:19.076Z"
   },
   "work24:CSI:55893643": {
     "sites": [
@@ -105780,24 +105772,22 @@
         "lat": 36.6795157525789,
         "lng": 126.821000414985,
         "source": "사람인 근무지",
-        "confirmedAt": "2026-12-29T23:50:16.392Z"
+        "confirmedAt": "2026-12-31T07:08:13.812Z"
       }
     ],
     "address": "(32427) 충남 예산군 오가면 예산산업단지로 85",
     "closed": false,
-    "locationNote": "공개 상세공고에서 이 지역의 정확한 근무예정지 좌표를 확인하지 못했습니다.",
+    "locationNote": "",
     "factsVersion": 5,
-    "salary": "-",
-    "employment": "정규직",
-    "education": "대졸(2~3년)",
+    "salary": "면접 후 결정",
+    "employment": "정규직(수습기간)3개월",
+    "education": "대졸(2,3년)이상(예정자가능)",
     "conditions": [],
-    "checkedAt": "2026-12-29T23:52:40.327Z",
+    "checkedAt": "2026-12-31T17:23:21.490Z",
     "originId": "saramin:55893643",
     "originUrl": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55893643",
     "originEvidence": "공개 제휴 원문 링크",
-    "originSourceCheckedAt": "2026-12-31T06:56:55.981Z",
-    "affiliateError": "사람인에 연결하지 못했습니다 (UND_ERR_CONNECT_TIMEOUT, 3회 시도). 잠시 후 다시 조회해 주세요.",
-    "parentCheckedAt": "2026-12-31T06:56:55.981Z"
+    "originSourceCheckedAt": "2026-12-31T17:23:21.490Z"
   },
   "saramin:55892346": {
     "sites": [],
@@ -105809,7 +105799,7 @@
     "employment": "정규직",
     "education": "대졸(2,3년)이상",
     "conditions": [],
-    "checkedAt": "2026-12-30T21:05:59.087Z"
+    "checkedAt": "2026-12-31T17:24:14.471Z"
   },
   "work24:CSI:55894657": {
     "sites": [
@@ -105818,24 +105808,22 @@
         "lat": 36.67378262068782,
         "lng": 126.75274348035835,
         "source": "사람인 근무지",
-        "confirmedAt": "2026-12-29T23:50:14.931Z"
+        "confirmedAt": "2026-12-31T07:08:12.367Z"
       }
     ],
     "address": "충남 예산군 삽교읍 효림리 515",
     "closed": false,
-    "locationNote": "공개 상세공고에서 이 지역의 정확한 근무예정지 좌표를 확인하지 못했습니다.",
+    "locationNote": "",
     "factsVersion": 5,
-    "salary": "-",
-    "employment": "정규직",
+    "salary": "시급 10,810 원",
+    "employment": "정규직(수습기간)3개월",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-12-29T23:52:41.478Z",
+    "checkedAt": "2026-12-31T17:23:22.669Z",
     "originId": "saramin:55894657",
     "originUrl": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55894657",
     "originEvidence": "공개 제휴 원문 링크",
-    "originSourceCheckedAt": "2026-12-31T06:56:57.179Z",
-    "affiliateError": "사람인에 연결하지 못했습니다 (UND_ERR_CONNECT_TIMEOUT, 3회 시도). 잠시 후 다시 조회해 주세요.",
-    "parentCheckedAt": "2026-12-31T06:56:57.179Z"
+    "originSourceCheckedAt": "2026-12-31T17:23:22.669Z"
   },
   "saramin:55891789": {
     "sites": [
@@ -105896,24 +105884,22 @@
         "lat": 36.694583887073996,
         "lng": 126.79423155428296,
         "source": "사람인 근무지",
-        "confirmedAt": "2026-12-29T23:50:11.719Z"
+        "confirmedAt": "2026-12-31T07:08:10.126Z"
       }
     ],
     "address": "(32424) 충남 예산군 원천오촌길 74",
     "closed": false,
-    "locationNote": "공개 상세공고에서 이 지역의 정확한 근무예정지 좌표를 확인하지 못했습니다.",
+    "locationNote": "",
     "factsVersion": 5,
-    "salary": "-",
-    "employment": "정규직",
-    "education": "학력무관",
+    "salary": "면접 후 결정",
+    "employment": "정규직(수습기간)3개월",
+    "education": "학력무관(예정자가능)",
     "conditions": [],
-    "checkedAt": "2026-12-29T23:52:42.680Z",
+    "checkedAt": "2026-12-31T17:23:23.852Z",
     "originId": "saramin:55895147",
     "originUrl": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55895147",
     "originEvidence": "공개 제휴 원문 링크",
-    "originSourceCheckedAt": "2026-12-31T06:56:58.388Z",
-    "affiliateError": "사람인에 연결하지 못했습니다 (UND_ERR_CONNECT_TIMEOUT, 3회 시도). 잠시 후 다시 조회해 주세요.",
-    "parentCheckedAt": "2026-12-31T06:56:58.388Z"
+    "originSourceCheckedAt": "2026-12-31T17:23:23.852Z"
   },
   "saramin:55891192": {
     "sites": [],
@@ -106041,7 +106027,7 @@
     "employment": "정규직",
     "education": "대졸(4년)이상",
     "conditions": [],
-    "checkedAt": "2026-12-30T21:06:00.657Z"
+    "checkedAt": "2026-12-31T17:24:15.661Z"
   },
   "saramin:55888150": {
     "sites": [
@@ -106153,7 +106139,7 @@
     "employment": "정규직",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-12-30T21:06:03.249Z"
+    "checkedAt": "2026-12-31T17:24:16.872Z"
   },
   "saramin:55775765": {
     "sites": [],
@@ -106650,7 +106636,7 @@
     "employment": "정규직",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-12-30T21:07:48.107Z"
+    "checkedAt": "2026-12-31T17:25:07.922Z"
   },
   "saramin:55899419": {
     "sites": [
@@ -106659,7 +106645,7 @@
         "lat": 36.6228919204083,
         "lng": 126.840147305801,
         "source": "사람인 근무지",
-        "confirmedAt": "2026-12-29T23:51:02.363Z"
+        "confirmedAt": "2026-12-31T17:25:34.682Z"
       }
     ],
     "address": "충청남도 예산군 신양면 당진영덕고속도로 34 예산(대전방향)휴게소",
@@ -106670,7 +106656,7 @@
     "employment": "정규직",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-12-29T23:51:02.381Z"
+    "checkedAt": "2026-12-31T17:25:34.692Z"
   },
   "saramin:55899406": {
     "sites": [],
@@ -106678,11 +106664,11 @@
     "closed": false,
     "locationNote": "공개 페이지에서 정확한 근무지 좌표를 확인하지 못했습니다.",
     "factsVersion": 5,
-    "salary": "연봉 2,683 만원",
+    "salary": "연봉 2,683만원 (면접 후 협의)",
     "employment": "계약직1년",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-12-30T21:16:07.416Z"
+    "checkedAt": "2026-12-31T17:25:06.710Z"
   },
   "saramin:55899412": {
     "sites": [],
@@ -106690,11 +106676,11 @@
     "closed": false,
     "locationNote": "공개 페이지에서 정확한 근무지 좌표를 확인하지 못했습니다.",
     "factsVersion": 5,
-    "salary": "연봉 2,683 만원",
+    "salary": "연봉 2,683만원 (면접 후 협의)",
     "employment": "정규직",
     "education": "고졸 이상",
     "conditions": [],
-    "checkedAt": "2026-12-29T23:51:03.638Z"
+    "checkedAt": "2026-12-31T17:25:35.827Z"
   },
   "saramin:55899410": {
     "sites": [],
@@ -106775,18 +106761,18 @@
         "lat": 36.6548644186431,
         "lng": 126.674438150977,
         "source": "사람인 근무지",
-        "confirmedAt": "2026-12-30T21:04:25.484Z"
+        "confirmedAt": "2026-12-31T17:23:27.024Z"
       }
     ],
     "address": "(32263) 충남 홍성군 홍북읍 상하천로 24-1 유앤아이 빌딩",
     "closed": false,
     "locationNote": "",
     "factsVersion": 5,
-    "salary": "연봉 3,700 만원 (주 40시간) 급여 근무 시간 주 40시간 기준 최저임금은 25,882,560원 입니다. (단, 이는 연장,야간,휴일 수당이 제외된 금액일 수 있습니다.) 닫기",
+    "salary": "연봉 3,700 만원 (주 40시간) 급여 근무 시간 주 40시간 기준 최저임금은 26,835,600원 입니다. (단, 이는 연장,야간,휴일 수당이 제외된 금액일 수 있습니다.) 닫기",
     "employment": "계약직(기간제)1년",
     "education": "대졸(4년)이상",
     "conditions": [],
-    "checkedAt": "2026-12-30T21:04:25.499Z"
+    "checkedAt": "2026-12-31T17:23:27.035Z"
   },
   "work24:VALIDATION:K172222612220010": {
     "sites": [
@@ -106867,49 +106853,45 @@
         "lat": 36.6033915950162,
         "lng": 126.668805285434,
         "source": "사람인 근무지",
-        "confirmedAt": "2026-12-29T23:48:50.194Z"
+        "confirmedAt": "2026-12-31T07:06:44.891Z"
       }
     ],
     "address": "(32221) 충남 홍성군 홍성읍 홍성천길 278",
     "closed": false,
-    "locationNote": "공개 상세공고에서 이 지역의 정확한 근무예정지 좌표를 확인하지 못했습니다.",
+    "locationNote": "",
     "factsVersion": 5,
-    "salary": "-",
+    "salary": "월급 216 만원 (주 40시간) 급여 근무 시간 주 40시간 기준 최저임금은 2,236,300원 입니다. (단, 이는 연장,야간,휴일 수당이 제외된 금액일 수 있습니다.) 닫기",
     "employment": "정규직",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-12-29T23:49:01.916Z",
+    "checkedAt": "2026-12-31T17:23:11.869Z",
     "originId": "saramin:55903701",
     "originUrl": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55903701",
     "originEvidence": "공개 제휴 원문 링크",
-    "originSourceCheckedAt": "2026-12-31T06:53:10.532Z",
-    "affiliateError": "사람인에 연결하지 못했습니다 (UND_ERR_CONNECT_TIMEOUT, 3회 시도). 잠시 후 다시 조회해 주세요.",
-    "parentCheckedAt": "2026-12-31T06:53:10.532Z"
+    "originSourceCheckedAt": "2026-12-31T17:23:11.869Z"
   },
   "work24:CSI:55890782": {
     "sites": [],
     "address": "",
     "closed": false,
-    "locationNote": "공개 상세공고에서 이 지역의 정확한 근무예정지 좌표를 확인하지 못했습니다.",
+    "locationNote": "공개 페이지에서 정확한 근무지 좌표를 확인하지 못했습니다.",
     "factsVersion": 5,
-    "salary": "-",
-    "employment": "정규직",
-    "education": "고졸",
+    "salary": "연봉 5,200 만원 (주 52시간) 급여 근무 시간 주 52시간 기준 최저임금은 33,512,400원 입니다. (단, 이는 연장,야간,휴일 수당이 제외된 금액일 수 있습니다.) 닫기",
+    "employment": "정규직(수습기간)3개월",
+    "education": "고졸 이상",
     "conditions": [
       {
         "id": "shift",
         "label": "교대 근무",
         "evidence": "2교대 생산직 사원 모집",
-        "url": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=55890782&infoTypeCd=CSI&infoTypeGroup=tb_workinfogubun"
+        "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55890782"
       }
     ],
-    "checkedAt": "2026-12-29T23:49:10.256Z",
+    "checkedAt": "2026-12-31T17:23:13.058Z",
     "originId": "saramin:55890782",
     "originUrl": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55890782",
     "originEvidence": "공개 제휴 원문 링크",
-    "originSourceCheckedAt": "2026-12-31T06:53:19.057Z",
-    "affiliateError": "사람인에 연결하지 못했습니다 (UND_ERR_CONNECT_TIMEOUT, 3회 시도). 잠시 후 다시 조회해 주세요.",
-    "parentCheckedAt": "2026-12-31T06:53:19.057Z"
+    "originSourceCheckedAt": "2026-12-31T17:23:13.058Z"
   },
   "saramin:55902437": {
     "sites": [
@@ -107021,11 +107003,11 @@
     "closed": false,
     "locationNote": "공개 페이지에서 정확한 근무지 좌표를 확인하지 못했습니다.",
     "factsVersion": 5,
-    "salary": "연봉 4,700 만원 (주 40시간) 급여 근무 시간 주 40시간 기준 최저임금은 25,882,560원 입니다. (단, 이는 연장,야간,휴일 수당이 제외된 금액일 수 있습니다.) 닫기",
+    "salary": "연봉 4,700 만원 (주 40시간) 급여 근무 시간 주 40시간 기준 최저임금은 26,835,600원 입니다. (단, 이는 연장,야간,휴일 수당이 제외된 금액일 수 있습니다.) 닫기",
     "employment": "계약직",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-12-30T21:04:28.995Z"
+    "checkedAt": "2026-12-31T17:23:28.419Z"
   },
   "work24:VALIDATION:K172112612220022": {
     "sites": [
@@ -107335,7 +107317,7 @@
     "employment": "정규직(수습기간)3개월",
     "education": "고졸 이상(예정자가능)",
     "conditions": [],
-    "checkedAt": "2026-12-30T21:05:57.106Z"
+    "checkedAt": "2026-12-31T17:24:13.286Z"
   },
   "saramin:55896149": {
     "sites": [],
@@ -107687,7 +107669,7 @@
     "employment": "계약직3개월",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-12-30T21:05:40.019Z"
+    "checkedAt": "2026-12-31T17:24:05.941Z"
   },
   "jobkorea:ALBAMON:120874701": {
     "sites": [],
@@ -107877,7 +107859,7 @@
     "employment": "계약직2개월",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-12-31T07:08:47.199Z"
+    "checkedAt": "2026-12-31T17:25:05.507Z"
   },
   "saramin:55910225": {
     "sites": [],
@@ -108445,24 +108427,41 @@
         "lat": 36.7965552908775,
         "lng": 126.698307226154,
         "source": "사람인 근무지",
-        "confirmedAt": "2026-12-29T23:48:48.945Z"
+        "confirmedAt": "2026-12-31T07:06:43.802Z"
       }
     ],
     "address": "(32401) 충남 예산군 고덕면 상몽산단2길 44",
     "closed": false,
-    "locationNote": "공개 상세공고에서 이 지역의 정확한 근무예정지 좌표를 확인하지 못했습니다.",
+    "locationNote": "",
     "factsVersion": 5,
-    "salary": "-",
+    "salary": "면접 후 결정",
     "employment": "정규직",
     "education": "학력무관",
-    "conditions": [],
-    "checkedAt": "2026-12-29T23:48:53.480Z",
+    "conditions": [
+      {
+        "id": "day",
+        "label": "주간 근무",
+        "evidence": "주간근무",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55914352"
+      },
+      {
+        "id": "night",
+        "label": "야간 근무",
+        "evidence": "야간근무주간근무",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55914352"
+      },
+      {
+        "id": "shift",
+        "label": "교대 근무",
+        "evidence": "2교대야간근무주간근무",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55914352"
+      }
+    ],
+    "checkedAt": "2026-12-31T17:23:09.484Z",
     "originId": "saramin:55914352",
     "originUrl": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55914352",
     "originEvidence": "공개 제휴 원문 링크",
-    "originSourceCheckedAt": "2026-12-31T06:53:02.978Z",
-    "affiliateError": "사람인에 연결하지 못했습니다 (UND_ERR_CONNECT_TIMEOUT, 3회 시도). 잠시 후 다시 조회해 주세요.",
-    "parentCheckedAt": "2026-12-31T06:53:02.978Z"
+    "originSourceCheckedAt": "2026-12-31T17:23:09.484Z"
   },
   "work24:CSI:55917757": {
     "sites": [
@@ -108471,24 +108470,22 @@
         "lat": 36.6559513252565,
         "lng": 126.67327276252,
         "source": "사람인 근무지",
-        "confirmedAt": "2026-12-29T23:48:47.642Z"
+        "confirmedAt": "2026-12-31T07:06:42.494Z"
       }
     ],
     "address": "(32263) 충남 홍성군 충남대로 24, 114호",
     "closed": false,
-    "locationNote": "공개 상세공고에서 이 지역의 정확한 근무예정지 좌표를 확인하지 못했습니다.",
+    "locationNote": "",
     "factsVersion": 5,
-    "salary": "-",
-    "employment": "정규직",
+    "salary": "면접 후 결정",
+    "employment": "정규직(수습기간)3개월",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-12-29T23:48:54.833Z",
+    "checkedAt": "2026-12-31T17:23:10.672Z",
     "originId": "saramin:55917757",
     "originUrl": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55917757",
     "originEvidence": "공개 제휴 원문 링크",
-    "originSourceCheckedAt": "2026-12-31T06:53:04.272Z",
-    "affiliateError": "사람인에 연결하지 못했습니다 (UND_ERR_CONNECT_TIMEOUT, 3회 시도). 잠시 후 다시 조회해 주세요.",
-    "parentCheckedAt": "2026-12-31T06:53:04.272Z"
+    "originSourceCheckedAt": "2026-12-31T17:23:10.672Z"
   },
   "work24:CJK:52138412": {
     "sites": [],
@@ -108645,24 +108642,29 @@
         "lat": 36.6748464920411,
         "lng": 126.752395516691,
         "source": "사람인 근무지",
-        "confirmedAt": "2026-12-29T23:49:47.847Z"
+        "confirmedAt": "2026-12-31T07:07:44.452Z"
       }
     ],
     "address": "(32415) 충남 예산군 삽교읍 산단3길 78 오성화학공업",
     "closed": false,
-    "locationNote": "공개 상세공고에서 이 지역의 정확한 근무예정지 좌표를 확인하지 못했습니다.",
+    "locationNote": "",
     "factsVersion": 5,
-    "salary": "-",
+    "salary": "면접 후 결정",
     "employment": "정규직",
-    "education": "고졸",
-    "conditions": [],
-    "checkedAt": "2026-12-29T23:52:17.013Z",
+    "education": "고졸 이상",
+    "conditions": [
+      {
+        "id": "day",
+        "label": "주간 근무",
+        "evidence": "주간근무생산포장",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55917483"
+      }
+    ],
+    "checkedAt": "2026-12-31T17:23:15.470Z",
     "originId": "saramin:55917483",
     "originUrl": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55917483",
     "originEvidence": "공개 제휴 원문 링크",
-    "originSourceCheckedAt": "2026-12-31T06:56:32.667Z",
-    "affiliateError": "사람인에 연결하지 못했습니다 (UND_ERR_CONNECT_TIMEOUT, 3회 시도). 잠시 후 다시 조회해 주세요.",
-    "parentCheckedAt": "2026-12-31T06:56:32.667Z"
+    "originSourceCheckedAt": "2026-12-31T17:23:15.470Z"
   },
   "work24:CJK:52070401": {
     "sites": [],
@@ -109181,24 +109183,22 @@
         "lat": 36.647980097491505,
         "lng": 126.76092256042601,
         "source": "사람인 근무지",
-        "confirmedAt": "2026-12-29T23:50:18.721Z"
+        "confirmedAt": "2026-12-31T07:08:16.205Z"
       }
     ],
     "address": "(32446) 충남 예산군 응봉로 50-42",
     "closed": false,
-    "locationNote": "공개 상세공고에서 이 지역의 정확한 근무예정지 좌표를 확인하지 못했습니다.",
+    "locationNote": "",
     "factsVersion": 5,
-    "salary": "-",
-    "employment": "정규직",
-    "education": "대졸(2~3년)",
+    "salary": "면접 후 결정",
+    "employment": "정규직(수습기간)3개월",
+    "education": "대졸(2,3년)이상",
     "conditions": [],
-    "checkedAt": "2026-12-29T23:52:39.116Z",
+    "checkedAt": "2026-12-31T17:23:20.249Z",
     "originId": "saramin:55891245",
     "originUrl": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55891245",
     "originEvidence": "공개 제휴 원문 링크",
-    "originSourceCheckedAt": "2026-12-31T06:56:54.794Z",
-    "affiliateError": "사람인에 연결하지 못했습니다 (UND_ERR_CONNECT_TIMEOUT, 3회 시도). 잠시 후 다시 조회해 주세요.",
-    "parentCheckedAt": "2026-12-31T06:56:54.794Z"
+    "originSourceCheckedAt": "2026-12-31T17:23:20.249Z"
   },
   "jobkorea:ALBAMON:120920676": {
     "sites": [
@@ -109496,7 +109496,7 @@
         "lat": 36.6588359645881,
         "lng": 126.663317861405,
         "source": "사람인 근무지",
-        "confirmedAt": "2026-12-30T21:05:54.204Z"
+        "confirmedAt": "2026-12-31T17:24:10.876Z"
       }
     ],
     "address": "(32416) 충남 예산군 삽교읍 산수길 16 충청남도육아종합지원센터",
@@ -109507,7 +109507,7 @@
     "employment": "계약직(기간제)",
     "education": "대졸(2,3년)이상",
     "conditions": [],
-    "checkedAt": "2026-12-30T21:05:54.213Z"
+    "checkedAt": "2026-12-31T17:24:10.887Z"
   },
   "saramin:55914152": {
     "sites": [
@@ -109558,7 +109558,7 @@
         "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55913665"
       }
     ],
-    "checkedAt": "2026-12-30T21:05:55.581Z"
+    "checkedAt": "2026-12-31T17:24:12.137Z"
   },
   "saramin:55913295": {
     "sites": [],
@@ -110132,7 +110132,7 @@
         "lat": 36.5995509905771,
         "lng": 126.647733764533,
         "source": "사람인 근무지",
-        "confirmedAt": "2026-12-30T21:09:11.793Z"
+        "confirmedAt": "2026-12-31T17:23:25.984Z"
       }
     ],
     "address": "(32226) 충남 홍성군 법원로 47",
@@ -110143,7 +110143,7 @@
     "employment": "계약직1년",
     "education": "학력무관(예정자가능)",
     "conditions": [],
-    "checkedAt": "2026-12-30T21:09:11.807Z"
+    "checkedAt": "2026-12-31T17:23:25.995Z"
   },
   "saramin:55924517": {
     "sites": [
@@ -110287,7 +110287,7 @@
     "employment": "계약직(정규직전환가능)3개월",
     "education": "고졸 이상",
     "conditions": [],
-    "checkedAt": "2026-12-30T21:13:13.114Z"
+    "checkedAt": "2026-12-31T17:24:09.843Z"
   },
   "saramin:55924753": {
     "sites": [
@@ -110419,7 +110419,7 @@
     "employment": "정규직",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-12-29T07:26:58.065Z"
+    "checkedAt": "2026-12-31T17:25:32.269Z"
   },
   "saramin:55928429": {
     "sites": [
@@ -110428,7 +110428,7 @@
         "lat": 36.6330985265199,
         "lng": 126.541240294051,
         "source": "사람인 근무지",
-        "confirmedAt": "2026-12-30T21:05:36.910Z"
+        "confirmedAt": "2026-12-31T17:24:03.668Z"
       }
     ],
     "address": "충청남도 홍성군 내포로 1607-82 (주)인천금속 홍성공장",
@@ -110439,7 +110439,7 @@
     "employment": "정규직",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-12-30T21:05:36.923Z"
+    "checkedAt": "2026-12-31T17:24:03.674Z"
   },
   "saramin:55929464": {
     "sites": [],
@@ -110523,7 +110523,7 @@
     "employment": "정규직",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-12-30T21:07:45.696Z"
+    "checkedAt": "2026-12-31T17:25:03.159Z"
   },
   "saramin:55929365": {
     "sites": [],
@@ -110547,7 +110547,7 @@
     "employment": "정규직",
     "education": "대졸(4년)이상",
     "conditions": [],
-    "checkedAt": "2026-12-30T21:07:46.751Z"
+    "checkedAt": "2026-12-31T17:25:04.193Z"
   },
   "saramin:55926947": {
     "sites": [],
@@ -110712,7 +110712,7 @@
         "lat": 36.6569935086234,
         "lng": 126.675557020735,
         "source": "사람인 근무지",
-        "confirmedAt": "2026-12-30T21:05:38.832Z"
+        "confirmedAt": "2026-12-31T17:24:04.868Z"
       }
     ],
     "address": "충청남도 홍성군 홍북읍 충남대로 45",
@@ -110723,7 +110723,7 @@
     "employment": "계약직9개월",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-12-30T21:05:38.845Z"
+    "checkedAt": "2026-12-31T17:24:04.878Z"
   },
   "saramin:55932976": {
     "sites": [],
@@ -111939,7 +111939,7 @@
     "employment": "정규직",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-12-30T21:06:41.929Z"
+    "checkedAt": "2026-12-31T17:23:02.131Z"
   },
   "saramin:55941495": {
     "sites": [],
@@ -112109,7 +112109,7 @@
         "lat": 36.6638801285873,
         "lng": 126.786285649944,
         "source": "사람인 근무지",
-        "confirmedAt": "2026-12-30T21:13:02.586Z"
+        "confirmedAt": "2026-12-31T17:24:08.408Z"
       }
     ],
     "address": "(32447) 충남 예산군 응봉면 제이산단2길 133",
@@ -112120,7 +112120,7 @@
     "employment": "정규직(수습기간)3개월",
     "education": "대졸(4년)이상",
     "conditions": [],
-    "checkedAt": "2026-12-30T21:13:02.600Z"
+    "checkedAt": "2026-12-31T17:24:08.419Z"
   },
   "saramin:55937227": {
     "sites": [
@@ -112193,24 +112193,22 @@
         "lat": 36.7284239870519,
         "lng": 126.719766081991,
         "source": "사람인 근무지",
-        "confirmedAt": "2026-12-29T23:49:37.692Z"
+        "confirmedAt": "2026-12-31T07:07:33.226Z"
       }
     ],
     "address": "(32402) 충남 예산군 고덕면 용리1길 79",
     "closed": false,
-    "locationNote": "공개 상세공고에서 이 지역의 정확한 근무예정지 좌표를 확인하지 못했습니다.",
+    "locationNote": "",
     "factsVersion": 5,
-    "salary": "-",
-    "employment": "정규직",
-    "education": "고졸",
+    "salary": "연봉 3,600 만원 (주 48시간) 급여 근무 시간 주 48시간 기준 최저임금은 31,201,200원 입니다. (단, 이는 연장,야간,휴일 수당이 제외된 금액일 수 있습니다.) 닫기",
+    "employment": "정규직(수습기간)3개월",
+    "education": "고졸 이상",
     "conditions": [],
-    "checkedAt": "2026-12-29T23:51:58.487Z",
+    "checkedAt": "2026-12-31T17:23:14.273Z",
     "originId": "saramin:55946375",
     "originUrl": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55946375",
     "originEvidence": "공개 제휴 원문 링크",
-    "originSourceCheckedAt": "2026-12-31T06:56:13.607Z",
-    "affiliateError": "사람인에 연결하지 못했습니다 (UND_ERR_CONNECT_TIMEOUT, 3회 시도). 잠시 후 다시 조회해 주세요.",
-    "parentCheckedAt": "2026-12-31T06:56:13.607Z"
+    "originSourceCheckedAt": "2026-12-31T17:23:14.273Z"
   },
   "saramin:55867589": {
     "sites": [],
@@ -112326,7 +112324,7 @@
     "employment": "계약직1년",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-12-30T21:07:44.601Z"
+    "checkedAt": "2026-12-31T17:25:01.947Z"
   },
   "saramin:55947618": {
     "sites": [],
@@ -113091,7 +113089,7 @@
         "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=51774405"
       }
     ],
-    "checkedAt": "2026-12-30T21:10:50.418Z"
+    "checkedAt": "2026-12-31T17:23:59.553Z"
   },
   "work24:VALIDATION:K172112612290054": {
     "sites": [
@@ -113820,7 +113818,7 @@
     "employment": "계약직1년",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-12-30T21:05:35.548Z"
+    "checkedAt": "2026-12-31T17:24:00.943Z"
   },
   "saramin:55958159": {
     "sites": [],
@@ -113832,7 +113830,7 @@
     "employment": "계약직1년",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-12-30T21:10:51.483Z"
+    "checkedAt": "2026-12-31T17:24:02.036Z"
   },
   "saramin:55958110": {
     "sites": [],
@@ -113868,7 +113866,7 @@
     "employment": "계약직1년",
     "education": "학력무관",
     "conditions": [],
-    "checkedAt": "2026-12-30T21:07:43.323Z"
+    "checkedAt": "2026-12-31T17:25:00.512Z"
   },
   "saramin:55958121": {
     "sites": [],
@@ -114972,7 +114970,7 @@
         "lat": 36.601007609045205,
         "lng": 126.67130287411898,
         "source": "고용24 근무예정지",
-        "confirmedAt": "2026-12-31T06:52:27.273Z"
+        "confirmedAt": "2026-12-31T17:23:01.086Z"
       }
     ],
     "address": "충청남도 홍성군 홍성읍 의사로 40, 장군빌딩 3층",
@@ -114983,7 +114981,7 @@
     "employment": "기간의 정함이 없는 근로계약",
     "education": "대졸(2~3년)~석사",
     "conditions": [],
-    "checkedAt": "2026-12-31T06:52:27.305Z"
+    "checkedAt": "2026-12-31T17:23:01.120Z"
   },
   "work24:VALIDATION:K172222612310003": {
     "sites": [
@@ -115577,5 +115575,359 @@
     "education": "고졸 이상",
     "conditions": [],
     "checkedAt": "2026-12-31T07:06:38.766Z"
+  },
+  "work24:VALIDATION:K172222612310019": {
+    "sites": [
+      {
+        "address": "충청남도 홍성군 구항면 충서로966번길 48",
+        "lat": 36.563053110802905,
+        "lng": 126.65325092914898,
+        "source": "고용24 근무예정지",
+        "confirmedAt": "2026-12-31T17:23:03.467Z"
+      }
+    ],
+    "address": "충청남도 홍성군 구항면 충서로966번길 48",
+    "closed": false,
+    "locationNote": "",
+    "factsVersion": 5,
+    "salary": "월급 400만원 이상",
+    "employment": "기간의 정함이 없는 근로계약",
+    "education": "학력무관",
+    "conditions": [],
+    "checkedAt": "2026-12-31T17:23:03.491Z"
+  },
+  "work24:VALIDATION:K172112612310034": {
+    "sites": [
+      {
+        "address": "충청남도 예산군 고덕면 예당산단2길 14-19, 영강",
+        "lat": 36.768870783309794,
+        "lng": 126.719785964028,
+        "source": "고용24 근무예정지",
+        "confirmedAt": "2026-12-31T17:23:04.685Z"
+      }
+    ],
+    "address": "충청남도 예산군 고덕면 예당산단2길 14-19, 영강",
+    "closed": false,
+    "locationNote": "",
+    "factsVersion": 5,
+    "salary": "시급 10,700원 ~ 10,700원 이하",
+    "employment": "기간의 정함이 없는 근로계약",
+    "education": "학력무관",
+    "conditions": [],
+    "checkedAt": "2026-12-31T17:23:04.705Z"
+  },
+  "work24:VALIDATION:KJAG002612310002": {
+    "sites": [
+      {
+        "address": "충청남도 예산군 청사로192번길 18, 지정보통신 감리사무실",
+        "lat": 36.6614414629841,
+        "lng": 126.679609707998,
+        "source": "고용24 근무예정지",
+        "confirmedAt": "2026-12-31T17:23:05.873Z"
+      }
+    ],
+    "address": "충청남도 예산군 청사로192번길 18, 지정보통신 감리사무실",
+    "closed": false,
+    "locationNote": "",
+    "factsVersion": 5,
+    "salary": "월급 240만원 ~ 240만원 이하",
+    "employment": "기간의 정함이 있는 근로계약 · 12개월",
+    "education": "고졸~대졸(4년)",
+    "conditions": [],
+    "checkedAt": "2026-12-31T17:23:05.889Z"
+  },
+  "work24:VALIDATION:K172112612310030": {
+    "sites": [
+      {
+        "address": "충청남도 예산군 효림송석길 130, 대성엔지니어링",
+        "lat": 36.67531435117709,
+        "lng": 126.76356598082599,
+        "source": "고용24 근무예정지",
+        "confirmedAt": "2026-12-31T17:23:07.077Z"
+      }
+    ],
+    "address": "충청남도 예산군 효림송석길 130, 대성엔지니어링",
+    "closed": false,
+    "locationNote": "",
+    "factsVersion": 5,
+    "salary": "연봉 3,000만원 ~ 3,600만원 이하 ( 상여금 별도 : 300%)",
+    "employment": "기간의 정함이 없는 근로계약",
+    "education": "학력무관",
+    "conditions": [],
+    "checkedAt": "2026-12-31T17:23:07.095Z"
+  },
+  "work24:CIN:2612310001740": {
+    "sites": [],
+    "address": "",
+    "closed": false,
+    "locationNote": "공개 상세공고에서 이 지역의 정확한 근무예정지 좌표를 확인하지 못했습니다.",
+    "factsVersion": 5,
+    "salary": "-",
+    "employment": "정규직",
+    "education": "대졸(4년)",
+    "conditions": [],
+    "checkedAt": "2026-12-31T17:23:08.108Z"
+  },
+  "saramin:55973630": {
+    "sites": [],
+    "address": "",
+    "closed": false,
+    "locationNote": "공개 페이지에서 정확한 근무지 좌표를 확인하지 못했습니다.",
+    "factsVersion": 5,
+    "salary": "면접 후 결정",
+    "employment": "정규직",
+    "education": "학력무관",
+    "conditions": [],
+    "checkedAt": "2026-12-31T17:25:13.860Z"
+  },
+  "saramin:55971322": {
+    "sites": [],
+    "address": "",
+    "closed": false,
+    "locationNote": "공개 페이지에서 정확한 근무지 좌표를 확인하지 못했습니다.",
+    "factsVersion": 5,
+    "salary": "면접 후 결정",
+    "employment": "정규직(수습기간)3개월",
+    "education": "학력무관",
+    "conditions": [
+      {
+        "id": "dorm",
+        "label": "기숙사 안내",
+        "evidence": "기숙사",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55971322"
+      },
+      {
+        "id": "bus",
+        "label": "통근버스 안내",
+        "evidence": "통근버스] 품질팀",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55971322"
+      }
+    ],
+    "checkedAt": "2026-12-31T17:25:14.998Z"
+  },
+  "saramin:55971213": {
+    "sites": [],
+    "address": "",
+    "closed": false,
+    "locationNote": "공개 페이지에서 정확한 근무지 좌표를 확인하지 못했습니다.",
+    "factsVersion": 5,
+    "salary": "면접 후 결정",
+    "employment": "정규직(수습기간)3개월",
+    "education": "학력무관",
+    "conditions": [
+      {
+        "id": "dorm",
+        "label": "기숙사 안내",
+        "evidence": "기숙사",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55971213"
+      },
+      {
+        "id": "bus",
+        "label": "통근버스 안내",
+        "evidence": "통근버스] 품질팀",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55971213"
+      }
+    ],
+    "checkedAt": "2026-12-31T17:25:16.193Z"
+  },
+  "saramin:55971072": {
+    "sites": [],
+    "address": "",
+    "closed": false,
+    "locationNote": "공개 페이지에서 정확한 근무지 좌표를 확인하지 못했습니다.",
+    "factsVersion": 5,
+    "salary": "면접 후 결정",
+    "employment": "정규직",
+    "education": "고졸 이상",
+    "conditions": [
+      {
+        "id": "dorm",
+        "label": "기숙사 안내",
+        "evidence": "기숙사",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55971072"
+      },
+      {
+        "id": "bus",
+        "label": "통근버스 안내",
+        "evidence": "통근버스",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55971072"
+      }
+    ],
+    "checkedAt": "2026-12-31T17:25:17.719Z"
+  },
+  "saramin:55976945": {
+    "sites": [],
+    "address": "충청남도 홍성군 구항면 충서로966번길 48",
+    "closed": false,
+    "locationNote": "공개 페이지에서 정확한 근무지 좌표를 확인하지 못했습니다.",
+    "factsVersion": 5,
+    "salary": "연봉 4,800 만원",
+    "employment": "정규직",
+    "education": "학력무관",
+    "conditions": [],
+    "checkedAt": "2026-12-31T17:25:18.696Z"
+  },
+  "saramin:55977407": {
+    "sites": [],
+    "address": "충청남도 홍성군 홍성읍 의사로 40 장군빌딩 3층",
+    "closed": false,
+    "locationNote": "공개 페이지에서 정확한 근무지 좌표를 확인하지 못했습니다.",
+    "factsVersion": 5,
+    "salary": "연봉 2,700 만원",
+    "employment": "정규직",
+    "education": "대졸(2,3년)이상",
+    "conditions": [],
+    "checkedAt": "2026-12-31T17:25:19.928Z"
+  },
+  "saramin:55975635": {
+    "sites": [],
+    "address": "",
+    "closed": false,
+    "locationNote": "공개 페이지에서 정확한 근무지 좌표를 확인하지 못했습니다.",
+    "factsVersion": 5,
+    "salary": "면접 후 결정",
+    "employment": "정규직(수습기간)3개월",
+    "education": "대졸(2,3년)이상(예정자가능)",
+    "conditions": [],
+    "checkedAt": "2026-12-31T17:25:21.107Z"
+  },
+  "saramin:55975549": {
+    "sites": [],
+    "address": "(32415) 충남 예산군 삽교읍 산단2길 ***",
+    "closed": false,
+    "locationNote": "공개 페이지에서 정확한 근무지 좌표를 확인하지 못했습니다.",
+    "factsVersion": 5,
+    "salary": "면접 후 결정",
+    "employment": "정규직",
+    "education": "고졸 이상",
+    "conditions": [],
+    "checkedAt": "2026-12-31T17:25:22.316Z"
+  },
+  "saramin:55975499": {
+    "sites": [
+      {
+        "address": "(32447) 충남 예산군 응봉면 충서로 254",
+        "lat": 36.6612868886607,
+        "lng": 126.773956054494,
+        "source": "사람인 근무지",
+        "confirmedAt": "2026-12-31T17:25:23.552Z"
+      }
+    ],
+    "address": "(32447) 충남 예산군 응봉면 충서로 254",
+    "closed": false,
+    "locationNote": "",
+    "factsVersion": 5,
+    "salary": "면접 후 결정",
+    "employment": "정규직(수습기간)3개월",
+    "education": "대졸(4년)이상",
+    "conditions": [],
+    "checkedAt": "2026-12-31T17:25:23.564Z"
+  },
+  "saramin:55974890": {
+    "sites": [
+      {
+        "address": "(32424) 충남 예산군 오가면 원천길 27-7",
+        "lat": 36.7014188737332,
+        "lng": 126.78773081047,
+        "source": "사람인 근무지",
+        "confirmedAt": "2026-12-31T17:25:24.748Z"
+      }
+    ],
+    "address": "(32424) 충남 예산군 오가면 원천길 27-7",
+    "closed": false,
+    "locationNote": "",
+    "factsVersion": 5,
+    "salary": "시급 12,300 원",
+    "employment": "정규직(수습기간)3개월",
+    "education": "학력무관",
+    "conditions": [],
+    "checkedAt": "2026-12-31T17:25:24.760Z"
+  },
+  "saramin:55971278": {
+    "sites": [],
+    "address": "",
+    "closed": false,
+    "locationNote": "공개 페이지에서 정확한 근무지 좌표를 확인하지 못했습니다.",
+    "factsVersion": 5,
+    "salary": "면접 후 결정",
+    "employment": "정규직",
+    "education": "학력무관",
+    "conditions": [
+      {
+        "id": "dorm",
+        "label": "기숙사 안내",
+        "evidence": "기숙사",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55971278"
+      }
+    ],
+    "checkedAt": "2026-12-31T17:25:25.854Z"
+  },
+  "saramin:55971172": {
+    "sites": [],
+    "address": "",
+    "closed": false,
+    "locationNote": "공개 페이지에서 정확한 근무지 좌표를 확인하지 못했습니다.",
+    "factsVersion": 5,
+    "salary": "면접 후 결정",
+    "employment": "정규직",
+    "education": "학력무관",
+    "conditions": [
+      {
+        "id": "dorm",
+        "label": "기숙사 안내",
+        "evidence": "기숙사",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55971172"
+      }
+    ],
+    "checkedAt": "2026-12-31T17:25:27.147Z"
+  },
+  "saramin:55971093": {
+    "sites": [],
+    "address": "",
+    "closed": false,
+    "locationNote": "공개 페이지에서 정확한 근무지 좌표를 확인하지 못했습니다.",
+    "factsVersion": 5,
+    "salary": "면접 후 결정",
+    "employment": "정규직",
+    "education": "학력무관",
+    "conditions": [
+      {
+        "id": "dorm",
+        "label": "기숙사 안내",
+        "evidence": "기숙사 #통근버스",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55971093"
+      },
+      {
+        "id": "bus",
+        "label": "통근버스 안내",
+        "evidence": "통근버스",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55971093"
+      }
+    ],
+    "checkedAt": "2026-12-31T17:25:28.301Z"
+  },
+  "saramin:55976899": {
+    "sites": [],
+    "address": "충청남도 예산군 삽교읍 산단2길 176",
+    "closed": false,
+    "locationNote": "공개 페이지에서 정확한 근무지 좌표를 확인하지 못했습니다.",
+    "factsVersion": 5,
+    "salary": "연봉 3,400 만원",
+    "employment": "정규직",
+    "education": "고졸 이상",
+    "conditions": [],
+    "checkedAt": "2026-12-31T17:25:29.727Z"
+  },
+  "saramin:55976921": {
+    "sites": [],
+    "address": "충청남도 예산군 고덕면 예당산단2길 14-19 영강",
+    "closed": false,
+    "locationNote": "공개 페이지에서 정확한 근무지 좌표를 확인하지 못했습니다.",
+    "factsVersion": 5,
+    "salary": "시급 10,700 원",
+    "employment": "정규직",
+    "education": "학력무관",
+    "conditions": [],
+    "checkedAt": "2026-12-31T17:25:30.728Z"
   }
 }
